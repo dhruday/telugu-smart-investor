@@ -3,7 +3,7 @@
 - Project: Telugu Smart Investor — Investment Opportunity Intelligence Engine
 - Repository: dhruday/telugu-smart-investor
 - Branch: main
-- Active status: RESEARCH
+- Active status: OWNER_RESEARCH_SCRIPT_APPROVAL
 - Active run ID: TSI-2026-12-11-006
 - Active topic: Proposed India SiC semiconductor materials opportunity, anchored by Carborundum Universal (CUMI) and Infineon strategic/technology/customer agreements.
 - Run date: 11 December 2026
@@ -13,13 +13,17 @@
 - Seven-bucket coverage: all seven scanned; equities limited due platform access; mutual funds, emerging sectors, themes, macro, IPOs and global-to-India completed using cited public evidence.
 - Candidate funnel: 16 candidates/ideas recorded; one primary candidate passed to panel review; other candidates retained as alternatives, watchlist or holds with reasons.
 - Primary proposal: CUMI–Infineon proposed USD 141m SiC wafer facility over five years; project approval and commercialisation remain conditional.
-- Preliminary Investment Opportunity Score: 84.0/100; simulated panel 5 Support, 2 Oppose, 1 Abstain.
+- Stage 1 preliminary Investment Opportunity Score: 84.0/100. Refreshed Stage 2 score: 76.75/100; simulated panel 5 Support, 2 Oppose, 1 Abstain. Valuation and project-economics risks reduced the score.
 - Attention & Discovery Score: N/A; auditable Google Trends and YouTube search-interest indicators unavailable; Discovery Priority Index not calculated.
 - Optional long-form concept: upstream SiC semiconductor materials opportunity; Long-form Content-Depth Score 8.0/10; proposed duration 7:20–7:50.
 - Owner Stage 1 topic/format approval: APPROVED on 11 Dec 2026, 8:07 PM IST; exact owner wording: “Yt Short”.
 - Approved format: YouTube Short only, 30–60 seconds. Instagram Reel and long-form YouTube video are excluded.
 - Stage 2 authorization: deep research and one YouTube Short draft script only. No production, packaging, publication, scheduling or distribution is authorized.
-- Next owner gate: OWNER_RESEARCH_SCRIPT_APPROVAL after the research brief, Short script, fact-check table and second-by-second retention audit are complete.
+- Stage 2 research artifact: research/2026-12-11-cumi-sic-stage-2.md.
+- Stage 2 platform re-check: research/2026-12-11-platform-recheck-006.md.
+- Stage 2 complete for owner review: research brief, 55-second YouTube Short draft, source/claim matrix, eight-persona review and 55-row second-by-second retention audit.
+- Active status: OWNER_RESEARCH_SCRIPT_APPROVAL. Owner review/approval of the exact Stage 2 artifact is pending.
+- Next permitted stage after explicit Stage 2 approval: Stage 3 production planning for YouTube Short only. No recording, packaging, publishing, scheduling or distribution is authorized.
 
 ## Superseded run
 - Run 005 — Patel Engineering / Bhutan Dorjilung hydropower L1 position: **SUPERSEDED FOR ACTIVE DISCOVERY** on 11 Dec 2026, 7:47 PM IST because it predated the mandatory seven-bucket scan. It was not factually rejected or owner-approved. Original artifacts remain unchanged; no Stage 2 work was authorized.
@@ -42,4 +46,4 @@
 ## Schedule
 - Daily discovery automation remains not configured; 5:00 PM IST schedule still requires explicit confirmation and successful creation.
 
-- Last updated: 2026-12-11 8:07 PM IST
+- Last updated: 2026-12-11 8:16 PM IST
