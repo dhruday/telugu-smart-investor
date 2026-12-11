@@ -3,8 +3,8 @@
 - Project: Telugu Smart Investor — Investment Opportunity Intelligence Engine
 - Repository: `dhruday/telugu-smart-investor`
 - Branch: `main`
-- Status: `PACKAGING`
-- Current stage: Stage 3 approved — Stage 4 packaging in progress
+- Status: `OWNER_FINAL_APPROVAL`
+- Current stage: Stage 4 complete — awaiting owner final package approval
 - Run ID: `TSI-2026-12-11-001`
 - Research cutoff: 11 December 2026, 5:38 PM IST
 - Candidate pool: 8 candidates screened; 3 finalists; 16–20 target not padded because the additional candidates did not meet the verification standard in this run.
@@ -14,10 +14,11 @@
 - Owner topic approval: APPROVED by owner on 11 December 2026; scope limited to Stage 2.
 - Research/script approval: APPROVED by owner on 11 December 2026; scope limited to Stage 3.
 - Creative approval: APPROVED by owner on 11 December 2026; scope limited to Stage 4.
-- Final package approval: Not requested.
-- Next permitted stage: Complete Stage 4 final package, then stop at `OWNER_FINAL_APPROVAL`.
+- Final package approval: Pending owner decision on `content/2026-12-11-bess-stage-4-final-package.md`.
+- Next permitted stage: Stage 5 final QC and records only after explicit owner approval of the final package.
 - Stage 2 deliverable: `research/2026-12-11-bess-stage-2.md`.
 - Stage 3 deliverable: `production/2026-12-11-bess-stage-3-plan.md`.
+- Stage 4 deliverable: `content/2026-12-11-bess-stage-4-final-package.md`.
 - Daily automation: Not configured; 5:00 PM IST remains pending explicit confirmation.
 
 ## Completed in this run
