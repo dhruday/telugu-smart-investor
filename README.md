@@ -53,7 +53,7 @@ The owner approves each topic and each subsequent stage. The optional long-form 
 - PANEL.md: eight simulated personas and voting protocol.
 - stages/: stage-specific instructions and approval gates, including publishing.
 - state/: current run, decision history, project history, approval log and publication log.
-- research/: source standards and candidate records.
+- research/: source standards, candidate records and asset-register template.
 - content/: approved scripts and creative deliverables.
 - IMPROVEMENT_POINTS.md: permanent owner-feedback log and next-video requirements.
 
