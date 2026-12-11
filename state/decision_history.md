@@ -100,3 +100,22 @@ All approval records are stored in state/approval_log.md. No approval is inferre
 - Attention score and Discovery Priority Index: N/A/not calculated because verifiable Google Trends and YouTube search-interest data were unavailable.
 - StockEdge High Volume and 52-Week High authenticated scans: not verified because logged-in dashboard access was unavailable. Public proxy scans were clearly labelled as proxies, not StockEdge results.
 - Owner topic/format decision: pending. No Stage 2 research or scripts are authorized.
+
+
+## Run 005 — superseded after seven-bucket rule
+- Date: 11 December 2026.
+- Patel Engineering / Bhutan Dorjilung L1 recommendation was created before the mandatory seven-bucket opportunity-universe scan was added.
+- On creation of run 006, run 005 was superseded for active discovery and preserved at its original research artifacts. This is a process supersession, not a factual rejection or owner decision. No Stage 2 approval was recorded.
+
+## Run 006 — seven-bucket fresh discovery
+- Date: 11 December 2026; research cutoff 7:47 PM IST, post-market.
+- Completed a seven-bucket opportunity map before ranking: Indian equities, mutual funds, emerging sectors, long-term themes, macro, IPOs and global developments affecting India.
+- Recorded 16 candidate ideas; screened and ranked across categories rather than letting a single company announcement determine the agenda.
+- Primary proposal: CUMI–Infineon proposed SiC substrate wafer manufacturing facility, supported by CUMI's 10 Dec 2026 exchange filing and Infineon's partner announcement.
+- Project facts: USD 141m planned capex over five years; proposed wholly owned CUMI subsidiary; Infineon technology-provider/anchor-customer role; project remains conditional on ISM 2.0 and state support, approvals, incorporation and qualification.
+- Preliminary Investment Opportunity Score: 84.0/100; simulated panel vote 5 Support, 2 Oppose, 1 Abstain. Material dissent: valuation, funding, project economics and qualification.
+- Attention score and Discovery Priority Index: N/A/not calculated because auditable Google Trends and YouTube search-interest indicators were unavailable.
+- Long-form Content-Depth Score: 8.0/10, proposed 7:20–7:50.
+- Platform limits: Screener public page partially accessible; StockEdge High Volume and 52-Week High authenticated scans NOT VERIFIED; Trendlyne inaccessible. Third-party high/volume screens are labelled proxies only.
+- Owner topic/format decision: pending. No Stage 2 research or scripts authorized.
+- Full artifacts: research/2026-12-11-daily-discovery-006.md and research/2026-12-11-platform-scan-006.md.
