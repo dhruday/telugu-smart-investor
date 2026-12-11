@@ -1,46 +1,42 @@
 # Stage 2 — Deep Research, Investment Analysis and Script Development
 
 ## Entry condition
-Proceed only when `state/current_run.md` and `state/approval_log.md` contain explicit owner approval for the selected topic. Verify topic identity and approval scope.
+Proceed only when state/current_run.md and state/approval_log.md contain explicit owner approval identifying the exact topic and format(s). Verify approval scope. Do not assume approval of a short-form topic includes approval for long-form, or vice versa.
 
-## Research dimensions (all ten)
-1. Why is this opportunity emerging now?
-2. Underlying investment thesis and how value may be created.
-3. Catalysts, their timing, probability and whether expectations may already be priced in.
-4. Companies, sectors, funds or categories that could benefit, with evidence of the transmission mechanism.
-5. Current valuation and fundamentals, where applicable; include timestamp and comparison context.
+## Research dimensions
+1. Why is the opportunity emerging now?
+2. Underlying investment thesis and value-creation mechanism.
+3. Catalysts, timing, probability and whether expectations may already be priced in.
+4. Companies, sectors, funds or categories that could benefit, with evidence of transmission mechanism.
+5. Current valuation and fundamentals, where applicable, with timestamp and comparison context.
 6. Potential upside drivers, expressed as scenarios rather than promises.
-7. Downside risks: valuation, business, market, macro, regulation, liquidity, governance and execution as relevant.
-8. Short-term versus long-term opportunity; define horizon and key dependencies.
+7. Downside risks: valuation, business, market, macro, regulation, liquidity, governance and execution.
+8. Short-term versus long-term opportunity; define horizon and dependencies.
 9. Thesis invalidation: what evidence or event would prove the thesis wrong?
-10. Source pack: primary sources, independent corroboration, publication dates, access timestamps and claim-to-source mapping.
+10. Source pack: primary sources, corroboration, publication dates, access timestamps and claim-to-source mapping.
+11. Audience-interest evidence: Google Trends, YouTube search-interest and relevant creator discussions, with limitations and no fabricated volumes.
 
 ## Research method
-- Prioritize official exchange filings, regulators, company filings, offer documents, audited statements, official fund disclosures, AMFI/RBI/government data and credible independent reporting.
-- Cross-check material facts. Distinguish facts, estimates, assumptions, panel views and unresolved questions.
-- Use date-stamped market/fund/valuation data. Never fabricate or silently extrapolate missing values.
-- For global events, explain the causal path to Indian investors rather than merely asserting impact.
-- Do not turn a thematic opportunity into a stock tip without company-specific evidence.
-- Explain why the opportunity may be underappreciated, if evidence supports that claim; do not assert “market is missing this” without proof.
+Prioritize official exchange filings, regulators, company filings, offer documents, audited statements, official fund disclosures, AMFI/RBI/government data and credible independent reporting. Cross-check material facts. Separate facts, estimates, assumptions, panel views and unresolved questions. Date-stamp market/fund/valuation data. Explain causal paths to Indian investors. Do not turn a theme into a stock tip without company-specific evidence. Independently verify claims raised by Money Pars or Day Trader; do not copy their creative work.
 
 ## Deliverables for owner review
-A. Research brief: executive thesis, why now, beneficiaries, valuation/fundamentals, catalysts, scenarios, risks, invalidation conditions and sources.
-B. Script pack:
-- Instagram Reel: exactly 30 seconds, time-coded, spoken natural Telugu-English.
+A. Research brief: thesis, why now, beneficiaries and non-beneficiaries, valuation/fundamentals, catalysts, scenarios, risks, invalidation and sources.
+B. Approved short-form scripts:
+- Instagram Reel: exactly 30 seconds, time-coded, natural spoken Telugu-English.
 - YouTube Short: 30–60 seconds, time-coded and independently paced.
-- Include spoken copy, on-screen text, visual/B-roll suggestions and pronunciation/term notes where useful.
-- First five seconds: strongest accurate curiosity hook. No greeting or long setup.
-- Middle: one central idea, plain-language explanation, relatable analogy/example and a clear payoff.
-- End: original, funny, topic-linked cinematic/movie-dialogue-style CTA that naturally combines Like + Subscribe. Do not copy recognizable copyrighted film dialogue. Vary CTA each episode.
-- Make it entertaining without exaggeration, fearmongering or misleading certainty.
-C. Suggested titles (platform-appropriate), thumbnail concept, Instagram caption, YouTube description, hashtags and concise educational disclaimer.
-D. Fact-check table mapping every factual script claim to a source.
+C. If and only if long-form format was explicitly approved: one YouTube video script with a maximum runtime of 8 minutes. Include a strong opening, logical chapters, sufficient depth, examples/data, beneficiary/non-beneficiary analysis, risks, clear verdict and ending. Do not stretch content to fill time.
+D. All scripts include spoken copy, on-screen text, visual/B-roll suggestions and pronunciation/term notes where useful. Every second must teach or engage.
+E. Titles, thumbnail concept, Instagram caption, YouTube description, hashtags and concise educational disclaimer appropriate to approved formats.
+F. Fact-check table mapping every material factual claim to a source.
+
+## Second-by-second retention audit
+For each script, provide a time-coded audit at one-second granularity. For every second identify the spoken idea, learning/evidence delivered, visual or engagement device, and reason to continue. Mark any dead, repetitive, confusing or overloaded second and revise it. A segment-level audit is not a substitute for this second-by-second check. Read IMPROVEMENT_POINTS.md and verify all active owner lessons.
 
 ## Script timing discipline
-Estimate spoken duration from word count and natural Telugu-English delivery; time-code sections. The Instagram script must fit 30 seconds when spoken at a clear, natural pace. Do not cram excessive facts. One core insight per short.
+Estimate spoken duration using natural Telugu-English delivery and actual word count. Confirm with a read-aloud timing pass where possible. The Reel must fit exactly 30 seconds; the Short must be 30–60 seconds; the long-form video must not exceed 8 minutes. Never cram facts or sacrifice clarity to meet a duration.
 
 ## Panel review
-Use the eight personas according to their expertise. Collect independent reviews before discussion. The risk manager checks downside and thesis integrity; the content personas check hook, clarity, entertainment and Telugu naturalness. Resolve factual objections before presentation.
+Collect independent persona reviews before discussion. Risk review checks thesis integrity and downside; content review checks hook, clarity, retention, entertainment and Telugu naturalness. Resolve factual objections before owner presentation. Panel scores are simulated perspectives, not actual audience testing.
 
 ## Owner approval gate
-Present the full research brief and draft scripts. Clearly list unresolved facts and dissent. Request explicit approval or revisions. Set state to `OWNER_RESEARCH_SCRIPT_APPROVAL` and stop. Do not create final creative assets or package/publish.
+Present the full research brief and scripts for the approved format(s), analytics-informed lessons if available, unresolved facts and dissent. Request explicit approval or revisions. Set state to OWNER_RESEARCH_SCRIPT_APPROVAL and stop. Do not create final creative assets or package/publish.
