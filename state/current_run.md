@@ -3,36 +3,26 @@
 - Project: Telugu Smart Investor — Investment Opportunity Intelligence Engine
 - Repository: `dhruday/telugu-smart-investor`
 - Branch: `main`
-- Status: `STAGE_5_QC_BLOCKED_CREATOR_TIMING`
-- Current stage: Stage 5 — factual/source QC and records updated; creator-side timing/export verification outstanding
-- Run ID: `TSI-2026-12-11-001`
-- Research cutoff: 11 December 2026, 5:38 PM IST
-- Candidate pool: 8 candidates screened; 3 finalists; target was not padded.
-- Selected topic: Grid-scale battery energy storage paired with utility solar in India, anchored by NLC India Renewables' 1,000 MW solar + 660 MW / 2,640 MWh BESS award.
-- Panel recommendation: 7 Support, 0 Oppose, 1 Abstain (eight simulated personas).
-- Aggregate score: 86.15 / 100.
-- Owner approvals: Stage 1, Stage 2, Stage 3 and Stage 4 final package all explicitly approved on 11 December 2026.
-- Stage 4 approved artifact: `content/2026-12-11-bess-stage-4-final-package.md`.
-- Dated archive: `content/2026-12-11/TSI-2026-12-11-001-final-package.md`.
-- Stage 5 factual checks: passed for the 236 GWh BESS projection, 92 GWh VGF split and NLC project award.
-- Outstanding QC: Instagram Reel exact 30-second spoken duration not verified; no recording/export was supplied. Final visual/audio/subtitle checks also require the rendered asset.
-- Next permitted action: creator records and times the approved Reel twice, then supplies timing/export details for remaining QC. If edits to locked script are needed, obtain owner approval before changing it.
-- Publishing/uploading/scheduling/distribution: not authorized and not performed.
-- Daily automation: Not configured; 5:00 PM IST remains pending explicit confirmation.
+- Active status: `OWNER_RESEARCH_SCRIPT_APPROVAL`
+- Active run ID: `TSI-2026-12-11-002`
+- Active topic: MTAR Technologies — proposed ₹1,000 crore Telangana expansion and precision-engineering growth opportunity.
+- Research cutoff: 11 December 2026, 6:33 PM IST.
+- Stage 1: Owner approved MTAR topic by saying “Proceed with mtar” on 11 December 2026.
+- Stage 2: Deep research, risk analysis, draft Instagram Reel and YouTube Short scripts, packaging concepts and fact-check matrix completed.
+- Stage 2 artifact: `research/2026-12-11-mtar-stage-2.md`.
+- Key finding: credible multi-sector growth and capacity-expansion story; ₹5,976.5 crore order book at 30 Sep 2026; Q2 FY27 revenue ₹406.8 crore (+200% YoY); proposed ₹1,000 crore five-year Telangana MoU; ₹45 crore first-article orders for SLB data-centre infrastructure components, qualification in progress.
+- Key caution: MoU is not confirmed revenue or orders; valuation is demanding; P/E data varies by provider/earnings basis; capex phasing/funding, customer concentration, qualification, execution and cash conversion need monitoring.
+- Panel: eight simulated independent perspectives; overall supportive with material Risk Manager caution. See Stage 2 artifact.
+- Owner Stage 2 approval: Pending.
+- Next permitted stage: Stage 3 production planning only after explicit owner approval of Stage 2 research/scripts.
+- No final production assets or publication/distribution have been authorized.
 
-## Stage 5 checks completed
-1. Read Stage 5 instructions and latest state/history/artifact files.
-2. Verified official PIB source for 236 GWh BESS requirement by 2031–32.
-3. Verified official PIB source for ₹14,500 crore VGF and 30/60/2 GWh composition.
-4. Verified NLC exchange disclosure reproduced with the attached filing for 1,000 MW solar + 660 MW / 2,640 MWh BESS LOA.
-5. Checked that the package labels the NLC figures as an award, not commissioning, and preserves material project-economics risks.
-6. Archived the approved package under a dated content folder.
-7. Updated approval, decision and project-history records.
+## Separate prior run — BESS
+- Run ID: `TSI-2026-12-11-001`.
+- Status: final package approved; creator-side exact 30-second Reel timing and render QC remain outstanding.
+- Its approval records and artifacts are preserved. This MTAR run does not alter them.
 
-## Remaining creator-side checks
-- Time the Instagram script in a natural spoken recording; confirm exactly 30 seconds.
-- Confirm YouTube Short duration remains 30–60 seconds.
-- Review final render for subtitles, safe zones, visual legibility, audio clipping, licensed footage/music and source-link validity.
-- Do not silently shorten or alter the approved script; request approval for wording changes.
+## Schedule
+- Daily automation remains not configured; 5:00 PM IST schedule still requires explicit confirmation and successful creation.
 
-- Last updated: 11 December 2026
+- Last updated: 2026-12-11
