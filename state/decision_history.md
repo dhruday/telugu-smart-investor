@@ -119,3 +119,13 @@ All approval records are stored in state/approval_log.md. No approval is inferre
 - Platform limits: Screener public page partially accessible; StockEdge High Volume and 52-Week High authenticated scans NOT VERIFIED; Trendlyne inaccessible. Third-party high/volume screens are labelled proxies only.
 - Owner topic/format decision: pending. No Stage 2 research or scripts authorized.
 - Full artifacts: research/2026-12-11-daily-discovery-006.md and research/2026-12-11-platform-scan-006.md.
+
+
+## Run 006 — owner format approval
+- Date/time: 11 December 2026, 8:07 PM IST.
+- Owner decision: “Yt Short”, given in response to the explicit format clarification.
+- Approved topic: CUMI–Infineon proposed India SiC semiconductor materials opportunity.
+- Approved format: YouTube Short only, 30–60 seconds. Instagram Reel and long-form YouTube video are excluded.
+- Authorized scope: Stage 2 deep research and draft YouTube Short script, including source mapping and second-by-second retention audit.
+- Not authorized: production, creative assets, packaging, publication, scheduling or distribution.
+- Active state transitions to RESEARCH; next gate is OWNER_RESEARCH_SCRIPT_APPROVAL.
