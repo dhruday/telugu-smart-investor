@@ -48,6 +48,32 @@ Every discovery run must deliberately inspect StockEdge's **High Volume** and **
 - If a scan is inaccessible, record it as unavailable/restricted; do not invent a list. If no candidate passes verification, report no qualifying opportunity.
 - The owner wants Telugu Smart Investor to deliver useful, independently researched ideas from accessible/public information—not depend on paid creator channels for supposedly exclusive tips. Reproduce the **research value**, not anyone's proprietary content: identify public signals early, explain the underlying thesis, show evidence and risks, and be transparent about data/access limits. Never bypass paywalls, copy paid scripts/reports, or claim access to private channel material.
 
+### 2.6 Broad investment-opportunity universe before topic selection — owner instruction (Active, Critical)
+
+**Owner feedback (11 December 2026):** “You diverted from our focus. Before researching consider all these: Indian equities and individual stocks; mutual funds and fund categories; emerging sectors and industries; long-term investment themes; macroeconomic developments creating investment opportunities; IPOs and newly emerging investment opportunities; global developments that could create opportunities in Indian markets.”
+
+**Root cause:** Recent discovery narrowed too quickly around a single company/project or immediate corporate headline instead of first scanning the complete Telugu Smart Investor investment-opportunity universe.
+
+**Mandatory corrective workflow for every fresh discovery run:**
+1. Before selecting or deeply researching any topic, create a seven-bucket opportunity map and scan every bucket:
+   - Indian equities and individual stocks.
+   - Mutual funds and fund categories.
+   - Emerging sectors and industries.
+   - Long-term investment themes.
+   - Macroeconomic developments creating investment opportunities in India.
+   - IPOs and newly emerging investment opportunities.
+   - Global developments that could create opportunities in Indian markets.
+2. Generate candidate ideas independently in each bucket where current evidence supports them. Do not force equal candidate counts or invent ideas to fill a bucket. Explicitly record “no qualifying opportunity found” or “not enough verified evidence” when appropriate.
+3. Look beyond today's headlines and price movers. Include structural, cyclical, policy-driven, valuation-driven, flow-driven and early-stage opportunities when evidence supports them. For funds, examine category/portfolio/flows/benchmark context; for themes and sectors, explain the value chain and investable route; for macro/global items, show the causal transmission into Indian assets or industries; for IPOs, verify official status, offer documents, pricing and risks.
+4. Only after all seven buckets have been scanned, deduplicate overlapping ideas, apply eligibility and risk filters, rank candidates, and choose the strongest topic based on investor usefulness, evidence, investability, timing and distinctiveness—not merely recency or a dramatic company announcement.
+5. The final discovery report must include a seven-row coverage matrix: bucket, searches/screens performed, candidate IDs or no-result, strongest lead, evidence/access gaps. Mark each bucket Complete, Limited or Not covered. A run must not be described as comprehensive if any bucket is Not covered; explain why and finish the missing scan before recommending a topic where practicable.
+6. The mandatory Screener, StockEdge High Volume, StockEdge 52-Week High and Trendlyne scans remain additional discovery inputs. They do not replace or narrow the seven-bucket universe. Likewise, creator discussions and trending signals are inputs, not the editorial agenda.
+7. Do not over-prioritize an individual stock merely because it has a fresh filing, price spike, high-volume signal or 52-week high. It must compete fairly against mutual-fund, sector, theme, macro, IPO and global-to-India opportunities.
+
+**Verification:** Before presenting a primary recommendation, confirm all seven buckets have a documented scan, candidates have been deduplicated against project history, and the selected idea is the strongest evidence-backed investor opportunity across the full universe. If the evidence does not support a strong winner, say so rather than forcing a stock/company topic.
+
+**Status:** Active — applies to every future Stage 1 discovery run until the owner explicitly changes it.
+
 ### 2.4 Separate scoring
 Show:
 - Investment Opportunity Score: existing 100-point panel score.
