@@ -64,7 +64,7 @@ Apply the component rubric, time window, missing-data rescaling and confidence r
 Do not present preliminary desk scores as final Investment Opportunity Scores. Do not imply that candidates outside the top five received full panel evaluation. A Risk Manager escalation is handled under PANEL.md and cannot be ignored because a candidate has a high score.
 
 ## Panel evaluation
-Each of the eight simulated personas independently records interest, dimension scores, rationale and final Support / Oppose / Abstain vote. Out-of-scope expertise is N/A. Present strongest support, strongest dissent, unresolved questions and changed votes with reasons. Do not imply statistical validity or real-world survey evidence.
+Each of the eight simulated personas independently records interest, rationale, key challenge and final Support / Oppose / Abstain vote. Formal numerical dimension ratings are supplied only by the named primary evaluator and cross-checker in PANEL.md; the other personas do not provide duplicate numerical ratings. Out-of-scope expertise is N/A. Present strongest support, strongest dissent, unresolved questions and changed votes with reasons. Do not imply statistical validity or real-world survey evidence.
 
 Run the Long-form Editorial Reviewer overlay separately for the proposed long-form candidate. Require a score / 10, 3–5 distinct learning points, evidence sufficiency, chapter outline, proposed runtime and risks of repetition. If it cannot support a useful video within 8 minutes, do not force a long-form recommendation; state that no suitable long-form topic was found.
 
