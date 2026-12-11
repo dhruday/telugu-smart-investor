@@ -5,14 +5,19 @@
 - Scope: all seven approved categories (Indian equities/stocks; mutual funds/categories; emerging sectors/industries; long-term themes; macro developments; IPOs/emerging opportunities; global developments affecting Indian markets).
 - Primary objective: investment opportunity research and intelligent content-topic discovery.
 - Daily discovery target: 16–20 credible candidates, subject to evidence quality; never pad.
-- Evaluation: eight permanent simulated personas, independent opinions/votes, discussion, transparent scoring and dissent.
-- Selection: exactly one topic recommendation for owner approval; no eligible topic is an acceptable outcome.
-- Analysis: all ten dimensions defined in Stage 2.
-- Primary formats: Instagram Reels (strictly 30 seconds) and YouTube Shorts (30–60 seconds). Long-form video deferred.
-- Creative standard: strong first-five-second curiosity hook; entertaining natural Telugu-English; original funny cinematic CTA linking Like + Subscribe.
+- Evaluation: eight permanent simulated voting personas, independent opinions/votes, discussion, transparent scoring and dissent. A separate Long-form Editorial Reviewer overlay assesses long-form suitability but is not a ninth voting persona.
+- Selection: one primary short-form topic and one optional YouTube video concept (maximum 8 minutes) are presented for owner consideration. Owner may approve either, both, reject or request changes. No eligible topic is an acceptable outcome.
+- Scoring: Investment Opportunity Score (100), Attention & Discovery Score (0–10), Discovery Priority Index (100) and Long-form Content-Depth Score (0–10) remain separate; none overrides eligibility, evidence, risk review or owner approval.
+- Analysis: all ten Stage 2 investment research dimensions.
+- Formats: Instagram Reels (exactly 30 seconds), YouTube Shorts (30–60 seconds), and optional YouTube video (maximum 8 minutes) only after explicit format-specific owner approval.
+- Creative standard: strong first-five-second curiosity hook; engaging natural Telugu-English; every second teaches or engages; clear verdict and beneficiary/non-beneficiary analysis where evidence supports it; original funny cinematic CTA linking Like + Subscribe.
+- Quality loop: read IMPROVEMENT_POINTS.md before every run; apply owner feedback and available analytics; complete second-by-second script audit for each approved format.
 - History: maintain selected, rejected, covered, deferred and reconsidered topics, with reasons.
-- Repository: `dhruday/telugu-smart-investor`, branch `main`.
+- Repository: dhruday/telugu-smart-investor, branch main.
 - Target schedule: 5:00 PM IST, pending explicit confirmation and successful automation setup.
+
+## Historical configuration note
+The original setup deferred long-form content. The owner later requested one optional YouTube topic per daily discovery run, suitable for a maximum 8-minute video. This later decision supersedes the earlier project-wide deferral. Earlier run approvals and artifact scopes remain unchanged.
 
 ## Run 001 — BESS
 - Date: 11 December 2026.
@@ -20,8 +25,8 @@
 - Stage 1 score: 86.15 / 100; simulated panel vote 7 Support, 0 Oppose, 1 Abstain.
 - Owner approvals for Stages 1–4 recorded.
 - Stage 5 factual/source checks passed; creator-side exact 30-second Reel timing and render QC remain outstanding.
-- Final package archived at `content/2026-12-11/TSI-2026-12-11-001-final-package.md`.
-- This run remains preserved and is not changed by the new MTAR run.
+- Final package archived at content/2026-12-11/TSI-2026-12-11-001-final-package.md.
+- This run remains preserved and is not changed by later project configuration updates.
 
 ## Run 002 — MTAR Technologies
 - Date: 11 December 2026.
@@ -32,11 +37,10 @@
 - Key figures: ₹5,976.5 crore order book at 30 Sep 2026; Q2 FY27 revenue ₹406.8 crore (+200% YoY); proposed ₹1,000 crore five-year Telangana MoU; ₹45 crore SLB first-article orders for data-centre infrastructure components, with qualification in progress.
 - Key risks: demanding valuation; MoU is not confirmed orders or revenue; capex funding/phasing not disclosed; customer concentration and qualification risks; execution, working capital and cash conversion; pledged promoter shares.
 - Owner Stage 2 approval: pending.
-- Full artifact: `research/2026-12-11-mtar-stage-2.md`.
+- Full artifact: research/2026-12-11-mtar-stage-2.md.
 
 ## Owner approvals
-All approval records are stored in `state/approval_log.md`. No approval is inferred beyond the exact scope recorded.
-
+All approval records are stored in state/approval_log.md. No approval is inferred beyond the exact scope recorded.
 
 ## Run 003 — Crude oil macro and sector opportunity
 - Date: 11 December 2026.
@@ -46,4 +50,4 @@ All approval records are stored in `state/approval_log.md`. No approval is infer
 - Panel: 7 Support, 0 Oppose, 1 Abstain. Risk Manager abstained due to short-term price volatility and unverified durable downtrend.
 - Key caution: Brent intraday snapshots differ; the Indian crude basket and landed cost must be checked separately. Currency, freight, taxes, retail pricing, inventory and product spreads can offset benefits.
 - Owner Stage 2 approval: pending.
-- Full artifact: `research/2026-12-11-crude-oil-stage-2.md`.
+- Full artifact: research/2026-12-11-crude-oil-stage-2.md.
