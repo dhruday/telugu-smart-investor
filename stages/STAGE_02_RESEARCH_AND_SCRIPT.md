@@ -38,5 +38,17 @@ Estimate spoken duration using natural Telugu-English delivery and actual word c
 ## Panel review
 Collect independent persona reviews before discussion. Risk review checks thesis integrity and downside; content review checks hook, clarity, retention, entertainment and Telugu naturalness. Resolve factual objections before owner presentation. Panel scores are simulated perspectives, not actual audience testing.
 
+## Long-form editorial review — mandatory when long-form is approved
+If the approved scope includes a YouTube video, the Long-form Editorial Reviewer overlay must review the completed research brief and complete long-form script before the owner approval request. This is a separate review, not a ninth panel vote. Record:
+- Suitability/content-depth score out of 10 and the rubric rationale.
+- Chapter-by-chapter purpose, distinct viewer takeaway and evidence supporting each chapter.
+- Whether the opening establishes a clear promise and each chapter advances the narrative.
+- Evidence density, examples/comparisons, counterarguments and beneficiary/non-beneficiary coverage.
+- Retention risks: slow sections, repetition, jargon, abrupt transitions and unsupported claims.
+- Estimated and read-aloud runtime; maximum 8 minutes, with no padding.
+- Specific revisions required and a final Pass / Revise / Reject recommendation.
+
+A long-form script cannot be presented as owner-ready while this review is missing or has unresolved critical objections. If long-form was not explicitly approved, mark this overlay N/A and do not create a long-form script.
+
 ## Owner approval gate
 Present the full research brief and scripts for the approved format(s), analytics-informed lessons if available, unresolved facts and dissent. Request explicit approval or revisions. Set state to OWNER_RESEARCH_SCRIPT_APPROVAL and stop. Do not create final creative assets or package/publish.
