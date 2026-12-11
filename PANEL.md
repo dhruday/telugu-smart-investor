@@ -1,6 +1,6 @@
 # Permanent Eight-Persona Panel
 
-These are stable simulated perspectives, not real people or actual audience research. Preserve each role and evaluation lens across runs. Each persona votes independently before seeing other personas' votes.
+These are stable simulated perspectives, not real people or actual audience research. Preserve each role and evaluation lens across runs. Each persona records an independent view before seeing other personas' responses.
 
 ## 1. Retail Investor — Practical Usefulness
 - Lens: ordinary Telugu-speaking retail investor with limited time and varying financial literacy.
@@ -53,7 +53,7 @@ This is a dedicated review function, not a ninth voting persona. It does not cha
 
 ## Anchored 0–5 dimension-rating scale
 
-Apply these anchors consistently to every Investment Opportunity Score dimension. Use half-points only when the evidence falls clearly between adjacent anchors. The evaluator must cite the evidence that justifies the selected anchor.
+Apply these anchors consistently to each formal Investment Opportunity Score dimension. Use half-points only when the evidence falls clearly between adjacent anchors. The named primary evaluator and cross-checker in the score table are the only formal raters for that dimension. The other six personas do not add duplicate numerical ratings; they provide independent interest, rationale, challenge and vote. The evaluator must cite the evidence that justifies the selected anchor.
 
 | Rating | Anchor | Interpretation |
 |---:|---|---|
@@ -99,10 +99,12 @@ Score only observable, timestamped signals from the previous 7 days unless the r
 
 - Google Trends interest and momentum: 0–3. Use relative index/direction and related or rising queries; record exact query, geography, period and export/screenshot or source URL.
 - YouTube search/discovery interest: 0–3. Use only an accessible search-interest indicator, query trend or documented platform signal. Do not infer search volume from video views.
-- Cross-platform corroboration and query momentum: 0–2. Award for independently corroborated growth across distinct sources/queries; avoid double-counting the same underlying Google/YouTube signal.
-- Relevant creator discussion: 0–2. Use recent relevant uploads from the two owner-designated channels, recording title, URL, publication date and topic relevance. This measures observed creator attention, not audience search volume or investment merit.
+- Cross-platform corroboration and query momentum: 0–2. Award only for an independent source family or genuinely distinct query signal that adds evidence beyond the Google Trends/YouTube inputs already scored. Do not re-score the same platform, query, dataset, creator upload or syndicated report under multiple components.
+- Relevant creator discussion: 0–2. Use recent relevant uploads from the two owner-designated channels, recording title, URL, publication date and topic relevance. This measures observed creator attention, not audience search volume or investment merit. Creator coverage is not cross-platform search corroboration.
 
-For each component, record the evidence and why its score was assigned. If a component is unavailable, mark N/A and calculate a provisional score by rescaling the available component points to 10: (earned available points ÷ available maximum points) × 10. Show coverage as available maximum / 10 and confidence (High: at least 8 points of component coverage with independent corroboration; Medium: 5–7.9; Low: below 5 or only one source family). If both Google Trends and YouTube discovery signals are unavailable, mark the overall Attention score N/A and do not calculate a Discovery Priority Index. Never assign zero for missing data. Creator discussion alone cannot establish search demand or validate a thesis. Do not compare scores with materially different coverage/confidence without a caveat.
+For every underlying signal, assign a unique Signal ID and record source family, original dataset/source, query or item, URL, geography, period, metric, checked time and limitations. Maintain a signal ledger for the candidate. Before scoring, group duplicate or syndicated observations by underlying source/dataset and count each evidence item once in the most appropriate component. If one source could fit multiple components, assign it once and explain the choice. Distinct platforms are not automatically independent if they reproduce the same source data.
+
+For each component, record evidence and why its score was assigned. If a component is unavailable, mark N/A and calculate a provisional score by rescaling available component points to 10: (earned available points ÷ available maximum points) × 10. Show coverage as available maximum / 10 and confidence (High: at least 8 points of component coverage with independent corroboration; Medium: 5–7.9; Low: below 5 or only one source family). If both Google Trends and YouTube discovery signals are unavailable, mark overall Attention N/A and do not calculate a Discovery Priority Index. Never assign zero for missing data. Creator discussion alone cannot establish search demand or validate a thesis. Do not compare scores with materially different coverage/confidence without a caveat.
 
 ## Risk Manager escalation and disqualification protocol
 
@@ -120,20 +122,21 @@ The coordinator maps the objection to the exact eligibility rule and asks the re
 
 ## Independence protocol
 1. Freeze the same candidate brief and evidence pack for all eight.
-2. Collect each persona's initial-interest classification and rationale independently.
-3. Collect independent scores and votes before displaying any other persona's response.
-4. Record all eight votes and explanations; do not edit them to manufacture consensus.
-5. Only then facilitate cross-persona challenge and rebuttal.
-6. Each persona may revise a vote only with a recorded reason; preserve initial and final votes.
-7. Count votes mechanically. If tied, allow one structured reconsideration and revote. If still tied, report the tie to the owner.
-8. A majority does not override mandatory evidence, legal, safety or financial-responsibility filters.
-9. Panel scores are subjective simulated judgments, not objective measurements or real audience data.
-10. Run the long-form editorial overlay separately from the eight-persona vote. Report its assessment independently; it cannot create or change a panel vote.
+2. Collect each persona's initial-interest classification and short rationale independently.
+3. Collect formal dimension ratings only from the named primary evaluator and cross-checker in the score table. Capture both ratings and evidence before discussion; use qualified alternates for N/A as specified.
+4. Collect all eight independent Support / Oppose / Abstain votes before displaying other personas' responses.
+5. Record all eight votes and explanations; do not edit them to manufacture consensus.
+6. Only then facilitate cross-persona challenge and rebuttal.
+7. Each persona may revise a vote only with a recorded reason; preserve initial and final votes.
+8. Count votes mechanically. If tied, allow one structured reconsideration and revote. If still tied, report the tie to the owner.
+9. A majority does not override mandatory evidence, legal, safety or financial-responsibility filters.
+10. Panel judgments are subjective simulated perspectives, not objective measurements or real audience data.
+11. Run the long-form editorial overlay separately from the eight-persona vote. It cannot create or change a panel vote or investment score.
 
 ## Required panel record per candidate
 - Persona name and interest: Interested / Potentially interested / Not personally interested.
 - Short independent rationale.
-- Relevant score (or N/A where the dimension is outside that persona's expertise).
+- Formal dimension rating(s) only if named as primary evaluator/cross-checker; otherwise N/A (not a zero and not a missing vote).
 - Vote: Support / Oppose / Abstain.
 - Key concern and evidence request.
 - Post-discussion vote and reason for any change.
