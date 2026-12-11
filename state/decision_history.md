@@ -24,6 +24,14 @@
 - Extended project-history schema for proposed/created/published formats, URLs, publication date, angle, reuse and new catalyst. Existing rows remain unchanged.
 - Verified owner-designated channels: Money Purse (@moneypurse) and DAY TRADER తెలుగు (@daytradertelugu); added their canonical URLs to the source registry.
 
+## Follow-up audit remediation — 11 December 2026
+- Added a consistent 19-column project-history CSV schema and normalized all existing records to that schema without changing their original 11-field values.
+- Added explicit state-transition requirements, exact approval scope and cross-file readback checks.
+- Added anchored rating definitions for 0–5 investment dimensions and 0–10 long-form content depth.
+- Defined Risk Manager escalation and mandatory-disqualifier adjudication with evidence, cross-check and hold/disqualify outcomes.
+- Added short-form final-export QC and a tiered discovery funnel with full panel review for up to five strongest eligible candidates.
+- Active run approvals and prior project records remain unchanged.
+
 ## Historical configuration note
 The original setup deferred long-form content. The owner later requested one optional YouTube topic per daily discovery run, suitable for a maximum 8-minute video. This later decision supersedes the earlier project-wide deferral. Earlier run approvals and artifact scopes remain unchanged.
 
