@@ -135,16 +135,16 @@ Interpretation: strong, fresh, evidence-backed topic for explaining a potential 
 
 These are simulated perspectives, not actual investor polling or independent real-world experts. Initial votes were recorded before discussion.
 
-| Persona | Initial view | Final vote | Main reasoning |
+| Persona | Initial view | Initial vote | Final vote | Main reasoning |
 |---|---|---|---|
-| Retail Investor | Interested | Support | ₹4,534 crore headline and 1,125 MW project are understandable; explain L1 versus final award clearly |
-| Fundamental Analyst | Potentially interested | Oppose | TTM sales growth is weak, promoter pledge is high, and the headline order value is not yet a confirmed contract or earnings |
-| Market Strategist | Interested | Support | Dated catalyst and regional hydropower investment create a timely infrastructure story; market reaction must not be confused with fundamentals |
-| Mutual Fund Specialist | Not personally interested | Abstain | Single-company contractor risk is too concentrated for a fund-category conclusion; no fund angle is recommended |
-| Sector Specialist | Interested | Support | Complex tunnelling/hydromechanical work is a specialist value-chain segment; project scale and regional power trade add explanatory value |
-| Risk Manager | Interested but cautious | Oppose | Material promoter pledge, award-allocation uncertainty, multi-year execution and working-capital risk; no mandatory disqualifier found, but these risks must lead the narrative |
-| YouTube Content Strategist | Interested | Support | Strong visual story: 1,125 MW project, three packages, L1 versus confirmed order; clear payoff in 30 seconds |
-| Telugu Audience Representative | Interested | Support | Can explain in simple Telugu-English using “tender lo lowest bidder” versus “final contract”; viewer learns not to treat order headlines as profit |
+| Retail Investor | Interested | Support | Support | ₹4,534 crore headline and 1,125 MW project are understandable; explain L1 versus final award clearly |
+| Fundamental Analyst | Potentially interested | Oppose | Oppose | TTM sales growth is weak, promoter pledge is high, and the headline order value is not yet a confirmed contract or earnings |
+| Market Strategist | Interested | Support | Support | Dated catalyst and regional hydropower investment create a timely infrastructure story; market reaction must not be confused with fundamentals |
+| Mutual Fund Specialist | Not personally interested | Abstain | Abstain | Single-company contractor risk is too concentrated for a fund-category conclusion; no fund angle is recommended |
+| Sector Specialist | Interested | Support | Support | Complex tunnelling/hydromechanical work is a specialist value-chain segment; project scale and regional power trade add explanatory value |
+| Risk Manager | Interested but cautious | Oppose | Oppose | Material promoter pledge, award-allocation uncertainty, multi-year execution and working-capital risk; no mandatory disqualifier found, but these risks must lead the narrative |
+| YouTube Content Strategist | Interested | Support | Support | Strong visual story: 1,125 MW project, three packages, L1 versus confirmed order; clear payoff in 30 seconds |
+| Telugu Audience Representative | Interested | Support | Support | Can explain in simple Telugu-English using “tender lo lowest bidder” versus “final contract”; viewer learns not to treat order headlines as profit |
 
 **Final vote: 5 Support, 2 Oppose, 1 Abstain.** No vote was changed after discussion. Risk Manager objections are classified as material risks requiring disclosure, not as a mandatory disqualifier. The owner retains final topic selection authority.
 
