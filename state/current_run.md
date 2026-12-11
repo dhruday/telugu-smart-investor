@@ -4,24 +4,28 @@
 - Repository: dhruday/telugu-smart-investor
 - Branch: main
 - Active status: OWNER_TOPIC_APPROVAL
-- Active run ID: TSI-2026-12-11-005
-- Active topic: Patel Engineering / Bhutan's 1,125 MW Dorjilung hydropower project — ₹4,534 crore L1 position for three packages; final award and allocation remain pending.
+- Active run ID: TSI-2026-12-11-006
+- Active topic: Proposed India SiC semiconductor materials opportunity, anchored by Carborundum Universal (CUMI) and Infineon strategic/technology/customer agreements.
 - Run date: 11 December 2026
-- Research cutoff: 11 December 2026, 7:30 PM IST (post-market)
-- Stage 1 artifact: research/2026-12-11-daily-discovery-005.md
-- Mandatory platform scan: research/2026-12-11-platform-scan-005.md
-- Discovery pool: 20 leads screened; 1 passed eligibility and received full simulated eight-persona review; 2 held for further verification.
-- Primary recommendation: Patel Engineering / Dorjilung hydropower L1 opportunity, Investment Opportunity Score 79.75/100; panel 5 Support, 2 Oppose, 1 Abstain.
-- Optional long-form concept: same hydropower theme, Long-form Content-Depth Score 8.0/10, proposed duration 7:20–7:50, maximum 8 minutes.
-- Attention & Discovery Score: N/A because verifiable Google Trends and YouTube search-interest data were unavailable; Discovery Priority Index not calculated.
+- Research cutoff: 11 December 2026, 7:47 PM IST (post-market)
+- Stage 1 artifact: research/2026-12-11-daily-discovery-006.md
+- Mandatory platform scan: research/2026-12-11-platform-scan-006.md
+- Seven-bucket coverage: all seven scanned; equities limited due platform access; mutual funds, emerging sectors, themes, macro, IPOs and global-to-India completed using cited public evidence.
+- Candidate funnel: 16 candidates/ideas recorded; one primary candidate passed to panel review; other candidates retained as alternatives, watchlist or holds with reasons.
+- Primary proposal: CUMI–Infineon proposed USD 141m SiC wafer facility over five years; project approval and commercialisation remain conditional.
+- Preliminary Investment Opportunity Score: 84.0/100; simulated panel 5 Support, 2 Oppose, 1 Abstain.
+- Attention & Discovery Score: N/A; auditable Google Trends and YouTube search-interest indicators unavailable; Discovery Priority Index not calculated.
+- Optional long-form concept: upstream SiC semiconductor materials opportunity; Long-form Content-Depth Score 8.0/10; proposed duration 7:20–7:50.
 - Owner Stage 1 topic/format approval: Pending.
-- Next permitted stage: Stage 2 research and scripts only after explicit owner approval of the exact topic and format(s).
+- Next permitted stage: Stage 2 research and draft scripts only after explicit owner approval of exact topic and format(s).
 - No Stage 2 research brief, script, production assets, package, publication, scheduling or distribution is authorized yet.
 
+## Superseded run
+- Run 005 — Patel Engineering / Bhutan Dorjilung hydropower L1 position: **SUPERSEDED FOR ACTIVE DISCOVERY** on 11 Dec 2026, 7:47 PM IST because it predated the mandatory seven-bucket scan. It was not factually rejected or owner-approved. Original artifacts remain unchanged; no Stage 2 work was authorized.
+- Archive/supersession note: archive/TSI-2026-12-11-005.md.
+
 ## Archived run
-- Run 004 — India's CBG scale-up / proposed Praj Industries–JK India eAgriTech JV: **ARCHIVED** at owner request on 11 Dec 2026, 7:30 PM IST. Stage 1 approval had been pending.
-- Archive note: archive/TSI-2026-12-11-004.md.
-- Original Stage 1 and platform-scan artifacts remain unchanged in research/. No research or approval history was deleted, and no approval was inferred.
+- Run 004 — India's CBG scale-up / proposed Praj Industries–JK India eAgriTech JV: **ARCHIVED** at owner request on 11 Dec 2026, 7:30 PM IST. Archive note: archive/TSI-2026-12-11-004.md. Original artifacts preserved.
 
 ## Preserved pending runs — not cancelled or approved
 - Run 003 — Crude oil macro opportunity: Stage 2 artifact research/2026-12-11-crude-oil-stage-2.md; owner Stage 2 approval remains pending. Preserved and paused.
@@ -29,14 +33,13 @@
 - Run 001 — BESS: Stages 1–4 owner approvals remain preserved; Stage 5 creator-side exact 30-second Reel timing and export QC remain outstanding.
 
 ## Project configuration and governance
-- Daily discovery proposes one primary short-form topic and one optional YouTube video concept (maximum 8 minutes).
-- Long-form suitability is scored separately from investment merit and audience attention.
-- Screener.in, StockEdge and Trendlyne remain mandatory discovery inputs. StockEdge High Volume and 52-Week High scans must be explicitly checked; access restrictions must be reported honestly.
+- All seven opportunity categories are mandatory before topic selection.
+- Screener.in, StockEdge and Trendlyne remain mandatory discovery inputs. StockEdge High Volume and 52-Week High scans were explicitly attempted but NOT VERIFIED in this run; Trendlyne was inaccessible; Screener public pages were partially accessible.
 - Public-data value principle applies: independent research from accessible public information; no paywall bypass, copied paid content or claims of private access.
-- Active improvement lessons and the eight-persona scoring/voting protocol were applied to run 005.
 - Stage 1 stops at OWNER_TOPIC_APPROVAL. No later stage is authorized without the required owner decision.
+- Approval log unchanged; no new owner approval was given.
 
 ## Schedule
-- Daily automation remains not configured; 5:00 PM IST schedule still requires explicit confirmation and successful creation.
+- Daily discovery automation remains not configured; 5:00 PM IST schedule still requires explicit confirmation and successful creation.
 
 - Last updated: 2026-12-11
