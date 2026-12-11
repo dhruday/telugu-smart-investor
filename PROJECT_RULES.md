@@ -9,16 +9,21 @@ Include Indian equities/stocks, mutual funds, emerging sectors, long-term themes
 ## Daily discovery outputs
 - Target 16–20 eligible candidates only when evidence supports that many.
 - Recommend one primary topic for short-form content (Instagram Reel / YouTube Short).
-- Additionally recommend one optional YouTube video topic with enough depth for a video of up to 8 minutes. It may be the same as or different from the short-form topic. Include why it merits a dedicated video, target viewer takeaway, evidence/catalyst, risks, suggested title angle and a compact segment outline.
-- The owner may approve either, both, reject or request changes. Do not begin long-form research/script production unless the owner explicitly approves that topic and format.
+- Additionally recommend one optional YouTube video topic with enough depth for a video of up to 8 minutes. It may be the same as or different from the short-form topic. Include why it merits a dedicated video, target viewer takeaway, evidence/catalyst, risks, suggested title angle and a compact chapter outline.
+- The owner may approve either, both, reject or request changes. Do not begin long-form research, scripting or production unless the owner explicitly approves that topic and format.
 
 ## Search and attention signals
 Collect Google Trends, available YouTube search-interest signals, related/rising queries and other reliable platform/search signals. Record query, geography, time window, metric/index, direction, date checked, source link and limitations. Do not invent absolute search volumes or imply access to unavailable private data.
 Review current, relevant public discussions from Money Pars and Day Trader. Confirm exact channel identity using canonical channel links before attributing content. If identity is ambiguous, report the ambiguity and ask the owner to confirm; do not guess. Capture title, URL, publication date, key discussion point and independent verification. These creators are discovery inputs, not evidence authorities. Never copy their scripts or creative execution.
 
 ## Scoring
-Keep the Investment Opportunity Score (the existing 100-point panel score) and Attention & Discovery Score (0–10) visible and separate.
-For discovery prioritization only, calculate a Discovery Priority Index = 85% of the Investment Opportunity Score + 15% of the Attention & Discovery Score converted to a 100-point scale. This index helps order research attention; it does not override eligibility filters, investment-quality judgment, risk review or owner approval. A high attention score cannot rescue a weak thesis. Explain missing signals and confidence; do not score unavailable data as zero.
+Keep these measures separate and visible:
+- Investment Opportunity Score: existing 100-point evidence and investment-quality panel score.
+- Attention & Discovery Score: 0–10 based on available search and creator-discussion evidence.
+- Discovery Priority Index: 85% of the Investment Opportunity Score + 15% of the Attention & Discovery Score converted to a 100-point scale. It orders discovery attention only and cannot override eligibility, investment quality, risk review or owner approval.
+- Long-form Content-Depth Score: 0–10, separate from investment merit and audience attention. It assesses whether a topic has enough distinct, evidenced insights, examples, counterarguments and narrative depth for a useful YouTube video of up to 8 minutes.
+
+A high attention or content-depth score cannot rescue a weak investment thesis. Mark unavailable signals N/A; never fabricate or silently score missing data as zero.
 
 ## Evidence standards
 Prefer primary sources: NSE, BSE, SEBI, AMFI, RBI, official government/regulator releases, company filings, investor presentations, audited reports, IPO offer documents and official data. Use credible financial journalism as secondary context.
@@ -36,7 +41,7 @@ Educational content only; not personalized financial advice. No guaranteed-retur
 - Maintain retention through a logical progression: hook, context, mechanism, evidence, implications, beneficiary/non-beneficiary map, risk and verdict.
 - End with a clear, calibrated verdict and a topic-linked original Like + Subscribe CTA. Do not copy copyrighted film dialogue.
 - Include on-screen text and visual cues where useful. Avoid clutter and misleading thumbnails/titles.
-- Provide a time-coded script and a second-by-second audit: each second must have a learning, evidence, visual, curiosity or transition purpose. Identify and fix dead seconds.
+- Provide a time-coded script and second-by-second audit for every approved format; each second must have a learning, evidence, visual, curiosity or transition purpose. Identify and fix dead seconds.
 - Map material factual claims to sources.
 
 ## Feedback and analytics loop
@@ -47,4 +52,4 @@ Where analytics are available, capture views, impressions, CTR (where applicable
 Every stage has a separate owner approval gate. No automatic progression on silence. Approved artifacts cannot be silently changed. Mandatory factual, legal, safety and privacy requirements cannot be overridden. Do not publish, schedule, distribute or execute investments without separate authorization.
 
 ## Simulated panel disclosure
-All eight panel personas are fictional analytical roles. Their scores and votes are structured simulated judgments, not actual surveys, focus groups, investment professionals or verified audience research.
+All eight panel personas are fictional analytical roles. Their scores and votes are structured simulated judgments, not actual surveys, focus groups, investment professionals or verified audience research. The Long-form Editorial Reviewer is a separate simulated format-review overlay, not a ninth voting persona.
