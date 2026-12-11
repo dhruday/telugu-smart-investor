@@ -6,6 +6,9 @@ Telugu Smart Investor is an investment-opportunity education channel for Telugu-
 ## Scope
 Include Indian equities/stocks, mutual funds, emerging sectors, long-term themes, macroeconomic developments, IPOs and global developments that may create opportunities in Indian markets. Do not force equal category representation.
 
+## Seven-bucket opportunity universe — mandatory before every topic selection
+Before selecting or deeply researching a topic, every discovery run must scan all seven categories: (1) Indian equities and individual stocks, (2) mutual funds and fund categories, (3) emerging sectors and industries, (4) long-term investment themes, (5) macroeconomic developments creating Indian investment opportunities, (6) IPOs and newly emerging investment opportunities, and (7) global developments that could create opportunities in Indian markets. Generate evidence-backed leads in each category where available; do not force equal counts. Record a seven-row coverage matrix with searches/screens, candidate IDs or no-result, strongest lead, evidence/access gaps and Complete/Limited/Not covered status. Only after this broad scan may candidates be deduplicated, screened and ranked across categories. Do not allow a single company filing, stock move, creator trend or mandatory platform scan to narrow the channel's agenda prematurely. Screener, StockEdge (including High Volume and 52-Week High) and Trendlyne remain additional inputs, not substitutes for the seven-bucket scan.
+
 ## Daily discovery outputs
 - Target 16–20 eligible candidates only when evidence supports that many.
 - Recommend one primary topic for short-form content (Instagram Reel / YouTube Short).
