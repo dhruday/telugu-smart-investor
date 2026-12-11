@@ -16,6 +16,9 @@ Proceed only when state/current_run.md and state/approval_log.md contain explici
 10. Source pack: primary sources, corroboration, publication dates, access timestamps and claim-to-source mapping.
 11. Audience-interest evidence: Google Trends, YouTube search-interest and relevant creator discussions, with limitations and no fabricated volumes.
 
+## Mandatory platform re-check during deep research
+For the approved topic, revisit the relevant Screener.in, StockEdge and Trendlyne screens/views before finalizing the research brief. The initial Stage 1 scan is not a substitute for topic-specific deep research. Record the exact query/screen, filters, data period, access status and checked time IST. Use the platforms to test the thesis, compare potential beneficiaries, identify contradictory signals and generate verification questions. If the topic is not stock-specific (for example, a macro or mutual-fund theme), record why a platform has no relevant direct view rather than forcing a stock result. Verify all material financial, price, volume, ownership, corporate-action and company claims against primary sources; cite the underlying source, not just an aggregator screenshot. Explicitly note differences between platforms and avoid double-counting the same underlying data.
+
 ## Research method
 Prioritize official exchange filings, regulators, company filings, offer documents, audited statements, official fund disclosures, AMFI/RBI/government data and credible independent reporting. Cross-check material facts. Separate facts, estimates, assumptions, panel views and unresolved questions. Date-stamp market/fund/valuation data. Explain causal paths to Indian investors. Do not turn a theme into a stock tip without company-specific evidence. Independently verify claims raised by Money Pars or Day Trader; do not copy their creative work.
 
