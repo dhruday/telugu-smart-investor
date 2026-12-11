@@ -1,6 +1,37 @@
 # Research Source Registry
 
-Use current, traceable sources. This is a starting registry, not a claim that every source is suitable for every assertion.
+Use current, traceable sources. This is a starting registry, not a claim that every source is suitable for every assertion. Source availability and feature access may vary by account, subscription, geography and time. Record what was actually accessible; never imply access to paid/private data that was not available.
+
+## Mandatory pre-research platform scan — every run
+
+Before selecting or deeply researching opportunities, check all three owner-designated investment research platforms below: **Screener.in, StockEdge and Trendlyne**. These are required discovery and analytical inputs, not substitutes for primary evidence. Attempt the relevant searches even when no obvious candidate is already known. Record the access outcome for each platform in the run's source log: accessible / partially accessible / unavailable / login or subscription restricted / technically inaccessible, with checked time (IST), relevant screen/query and any limitation. If unavailable, disclose it and continue with other credible sources; never fabricate a result or claim the platform was checked successfully.
+
+### Screener.in — company fundamentals and financial quality
+- Website: https://www.screener.in/
+- Use for: discovering companies and themes through financial filters; reviewing revenue, profit, margins, cash flow, balance sheet, debt, return ratios, valuation multiples, shareholding patterns and historical financial trends where available.
+- Capture: exact screen/query and filters, company, metric/value, period, unit, date checked, source page and any data lag or restatement caveat.
+- Use it to generate and triage stock ideas and to identify questions for deeper analysis. Verify material financial figures against company annual reports, quarterly results, exchange filings and investor presentations. Do not treat screen outputs or a low valuation multiple as proof of investment attractiveness.
+
+### StockEdge — market activity, technical/sector scans and idea discovery
+- Website: https://stockedge.com/
+- Use for: discovering unusual market activity, technical and price/volume scans, sector/industry trends, market breadth, stock/sector performance, corporate actions and available institutional-flow or market-statistics views. Use only features and data actually accessible in the current account/session.
+- Capture: exact scan/dashboard name, filters, universe, timeframe, metric, date/time checked, listed securities/themes, URL or reproducible navigation details, and access/data limitations.
+- Treat scans as idea-generation and market-context signals, not proof of fundamentals, future returns or causation. Confirm prices/volumes and corporate actions with exchange data; verify company-specific developments through official filings. Do not infer institutional activity or flow from an indicator unless its definition and source are visible.
+
+### Trendlyne — screening, ownership, estimates and market intelligence
+- Website: https://trendlyne.com/
+- Use for: discovering companies/themes through screeners; reviewing available financial/valuation metrics, shareholding and ownership changes, analyst estimates/consensus, corporate actions, technical indicators, alerts and sector/market dashboards.
+- Capture: exact screen/query, filters, company/theme, metric and definition, period, estimate date, source attribution where shown, checked time, URL and access/data limitations.
+- Treat analyst estimates, consensus, ownership summaries and derived indicators as secondary/aggregated data. Verify reported financials and ownership with exchange/company disclosures; identify estimate dates and dispersion, and do not present consensus as a guaranteed outcome or a primary-source fact.
+
+### Required cross-platform synthesis
+- Check all three platforms before discovery/research; record a separate outcome for each, including when the platform has no relevant result.
+- Do not force agreement. Explain where Screener, StockEdge and Trendlyne surface different signals, definitions, periods or candidates.
+- Use the platforms to generate ideas, identify trends, compare companies and form research questions. They are not independent corroboration merely because three sites display the same underlying exchange/company data.
+- Assign a Signal ID and deduplicate observations that trace to the same underlying dataset or announcement. Do not count the same price move, filing, ownership disclosure or syndicated estimate three times.
+- A signal found on one platform is a lead, not a verified fact. Map every material claim to its underlying primary source or credible independent corroboration before recommendation/publication.
+- Record a platform scan summary in each run's discovery/research artifact: platform, access status, checked time IST, screen/query, relevant findings or “no relevant result”, limitations, candidate IDs generated and follow-up verification source.
+- If a platform is unavailable or subscription-restricted, state that explicitly. Do not request or store passwords, OTPs, session cookies or other credentials.
 
 ## Primary Indian sources
 - NSE: https://www.nseindia.com/
