@@ -25,6 +25,14 @@
 - Production and packaging stages now support long-form only when separately approved.
 - These project-wide rule updates do not approve, reopen or advance this active crude-oil run. Its Stage 2 approval remains pending; only the previously approved 30-second Reel and 45–55-second Short are in scope for this run.
 
+## Project framework hardening — 11 December 2026
+- Closed the audit gaps with deterministic 100-point investment-score aggregation, evaluator ownership/cross-checks, and a reproducible 0–10 attention score with missing-data handling and confidence.
+- Added mandatory long-form editorial review at Stage 2 and final-render chapter-by-chapter long-form QC at Stage 5.
+- Added an analytics diagnosis protocol based on same-format, comparable-age baselines and hypothesis-driven next-video tests.
+- Extended project history with format-level tracking fields; existing run records are preserved.
+- Added the owner-designated Money Purse (@moneypurse) and DAY TRADER తెలుగు (@daytradertelugu) channels to the source registry after identity verification.
+- These framework changes do not alter this run's scope, research, Stage 2 approval status or next permitted stage.
+
 ## Preserved earlier runs
 - Run 001 — BESS: prior approval records and artifacts remain preserved; creator-side exact 30-second Reel timing and render QC remain outstanding.
 - Run 002 — MTAR Technologies: Stage 2 artifact research/2026-12-11-mtar-stage-2.md; owner Stage 2 approval remains pending. This run is archived, not deleted or implicitly approved by the new crude-oil instruction.
