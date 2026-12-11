@@ -16,6 +16,14 @@
 - Repository: dhruday/telugu-smart-investor, branch main.
 - Target schedule: 5:00 PM IST, pending explicit confirmation and successful automation setup.
 
+## Audit remediation — 11 December 2026
+- Added deterministic investment-score aggregation: seven weighted dimensions, named primary/cross-check evaluators, explicit N/A substitution and independent qualitative voting.
+- Added reproducible Attention & Discovery Score components, a 7-day default window, N/A rescaling, coverage/confidence and a rule against treating creator views as search volume.
+- Made the Long-form Editorial Reviewer overlay mandatory for approved long-form research/scripts before owner Stage 2 approval.
+- Added chapter-by-chapter final-render long-form QC and a structured analytics diagnosis-to-next-video test protocol.
+- Extended project-history schema for proposed/created/published formats, URLs, publication date, angle, reuse and new catalyst. Existing rows remain unchanged.
+- Verified owner-designated channels: Money Purse (@moneypurse) and DAY TRADER తెలుగు (@daytradertelugu); added their canonical URLs to the source registry.
+
 ## Historical configuration note
 The original setup deferred long-form content. The owner later requested one optional YouTube topic per daily discovery run, suitable for a maximum 8-minute video. This later decision supersedes the earlier project-wide deferral. Earlier run approvals and artifact scopes remain unchanged.
 
