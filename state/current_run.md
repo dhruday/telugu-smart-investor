@@ -50,3 +50,14 @@
 - Daily automation remains not configured; 5:00 PM IST schedule still requires explicit confirmation and successful creation.
 
 - Last updated: 2026-12-11
+
+## Framework remediation — publication governance and final audit — 11 December 2026
+- Added a formal Stage 6 for separately authorized publishing, public-post verification and post-publication monitoring; Stage 5 now advances to a publication-authorization gate rather than COMPLETED.
+- Separated research approval, content approval and platform/account/export-specific publication authorization. Added a dedicated publication log; no upload or scheduling is permitted without an exact authorization record.
+- Added mandatory freshness rechecks at Stage 5 and immediately before publication, with freeze/return-to-research rules for material changes.
+- Added source failure states and conflict/correction/withdrawal handling; material claims cannot rely solely on inaccessible or stale sources.
+- Added a production asset provenance and rights register requirement, including platform-specific music/licensing checks.
+- Clarified formal dimension evaluator ratings versus the other six personas' independent perspectives and votes.
+- Added unique Signal IDs and underlying-source deduplication to prevent double-counting attention signals.
+- Normalized the approval log into a consistent table with Run IDs and artifact-version fields; missing legacy versions are explicitly marked not recorded rather than guessed.
+- These framework changes do not change the active crude-oil run, its Stage 2 pending approval, approved formats or next permitted stage. No publication authorization is recorded.
