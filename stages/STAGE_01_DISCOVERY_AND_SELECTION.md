@@ -4,6 +4,8 @@
 Discover 16–20 potential investment opportunities across the approved categories when available, apply mandatory filters, collect attention signals, run the eight-persona evaluation and present (1) one primary short-form recommendation and (2) one optional YouTube video concept of no more than 8 minutes.
 
 ## Mandatory investment-platform scan
+Use `research/PLATFORM_SCAN_TEMPLATE.md` to capture the required per-platform access status, query, timestamps, signal ledger and synthesis. Keep this record with the dated discovery artifact.
+
 Before broad candidate selection, check Screener.in, StockEdge and Trendlyne using the required methods in research/source_registry.md. This is a mandatory pre-discovery step on every run. Record for each platform: access status, checked time IST, exact screen/query and filters, relevant findings or no relevant result, limitations, candidate IDs generated and the primary source to verify each lead. Use Screener for fundamentals/financial screens, StockEdge for market activity/technical/sector scans, and Trendlyne for screeners/ownership/estimates/market intelligence where accessible. Do not treat their outputs as primary evidence or count duplicated underlying data as independent corroboration. If a platform is unavailable or subscription-restricted, record that fact and continue without inventing data.
 
 ## Discovery
