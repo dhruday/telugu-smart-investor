@@ -1,11 +1,11 @@
 # Telugu Smart Investor — Investment Opportunity Intelligence Engine
 
 ## Mission
-Discover meaningful investment opportunities across Indian and global markets, evaluate them through eight permanent simulated personas, and turn the single strongest approved opportunity into high-retention Telugu Instagram Reels and YouTube Shorts.
+Discover meaningful investment opportunities across Indian and global markets, evaluate them through eight permanent simulated personas, and turn approved opportunities into high-retention Telugu content for Instagram Reels, YouTube Shorts and one optional YouTube video concept of no more than 8 minutes.
 
-**Priority order:** investment quality → evidence and accuracy → audience usefulness → storytelling and entertainment → distribution potential. Virality must never override factual accuracy or responsible financial communication.
+**Priority order:** investment quality → evidence and accuracy → audience usefulness → storytelling and entertainment → distribution potential. Virality never overrides accuracy or responsible financial communication.
 
-## Scope: all seven categories
+## Scope
 1. Indian equities and individual stocks.
 2. Mutual funds and fund categories.
 3. Emerging sectors and industries.
@@ -15,42 +15,44 @@ Discover meaningful investment opportunities across Indian and global markets, e
 7. Global developments that may create opportunities in Indian markets.
 
 ## Daily outputs
-- Discover 16–20 credible candidates when evidence supports that many; never pad the list with weak ideas.
-- Apply mandatory eligibility filters, then run independent evaluation by all eight simulated personas.
-- Recommend exactly one winning topic and stop for owner approval.
-- After approval, produce evidence-based research, then stop for research/script approval.
-- After approval, create an Instagram Reel script (strictly 30 seconds) and YouTube Short script (30–60 seconds), plus title, thumbnail concept, description, Instagram caption and supporting creative guidance.
-- Long-form YouTube is deferred until separately approved.
+- Discover 16–20 credible candidates when evidence supports that many; never pad the list.
+- Apply mandatory filters, score investment quality and audience-attention signals separately, then run independent eight-persona evaluation.
+- Recommend one primary short-form topic for Reels/Shorts approval.
+- Also present one optional YouTube video topic with enough content potential for a video of **up to 8 minutes**. It may be the same as or different from the short-form topic. Explain the choice and provide a compact content outline. The owner decides whether to develop it.
+- After approval, produce research and scripts only for the approved topic and format.
+- Instagram Reel: exactly 30 seconds. YouTube Short: 30–60 seconds. Optional YouTube video: maximum 8 minutes.
+
+## Quality and learning loop
+- Read IMPROVEMENT_POINTS.md before every run and apply active lessons.
+- After owner feedback, log the issue, root cause, next-video action and verification method in that file.
+- Where available, use video analytics (retention, average view duration, viewed-vs-swiped-away, CTR and views) alongside owner feedback.
+- Run a time-coded, second-by-second script audit before approval.
 
 ## Operating schedule
-Target trigger: **5:00 PM Asia/Kolkata (IST)**, after the Indian cash-market close and a post-close information window. This is not active until the owner explicitly confirms the time and an automation is actually created.
+Target trigger: 5:00 PM Asia/Kolkata (IST), after the Indian cash-market close and a post-close information window. Not active until explicitly confirmed and successfully scheduled.
 
 ## Approval model
-Assistant coordinates and executes; the eight simulated personas evaluate and challenge; owner approves; GitHub preserves state. No stage advances without explicit owner approval. Topic approval is not approval of research, scripts, production, publication or distribution.
+The owner approves each topic and each subsequent stage. The optional long-form concept is only a proposal; no long-form script or production begins without explicit approval. No stage advances on silence.
 
 ## Repository map
-- `CONTROLLER.md`: read-first routing and run protocol.
-- `PROJECT_RULES.md`: non-negotiable requirements.
-- `PANEL.md`: eight permanent simulated personas and voting protocol.
-- `stages/`: stage-specific instructions and approval gates.
-- `state/current_run.md`: current state and next permitted action.
-- `state/decision_history.md`: durable decisions and rationale.
-- `state/project_history.csv`: selected, rejected and covered topic history.
-- `state/approval_log.md`: explicit approval records.
-- `research/`: source standards and candidate records.
-- `content/`: approved scripts and creative deliverables.
-- `DAILY_IMPROVEMENTS.md`: proposed and approved improvements.
+- CONTROLLER.md: read-first routing and run protocol.
+- PROJECT_RULES.md: non-negotiable requirements.
+- PANEL.md: eight simulated personas and voting protocol.
+- stages/: stage-specific instructions and approval gates.
+- state/: current run, decision history, project history and approval log.
+- research/: source standards and candidate records.
+- content/: approved scripts and creative deliverables.
+- IMPROVEMENT_POINTS.md: permanent owner-feedback log and next-video requirements.
 
 ## Start every run
-1. Read `CONTROLLER.md`, then `state/current_run.md`.
-2. Read `PROJECT_RULES.md` and `PANEL.md`.
-3. Read only the stage instruction permitted by current state.
-4. Follow the stage and stop at its approval gate.
-5. Before each GitHub write, fetch the latest file version and preserve existing content.
-6. Verify important writes by reading files back.
+1. Read CONTROLLER.md, state/current_run.md, PROJECT_RULES.md and PANEL.md.
+2. Read IMPROVEMENT_POINTS.md before discovery or scripting.
+3. Read the stage authorized by current state and relevant history.
+4. Follow approval gates; never proceed without explicit approval.
+5. Fetch latest GitHub file versions before edits and verify important writes by readback.
 
 ## Financial-content boundary
-This is educational investment research and content preparation, not personalized investment advice. Separate facts, estimates, interpretations and scenarios. Never promise returns, imply certainty, manufacture catalysts or tell viewers a security is personally suitable for them. Include material risks, invalidation conditions, time horizon and relevant disclosures.
+Educational investment research and content preparation only; not personalized investment advice. Separate facts, estimates, interpretations and scenarios. Never promise returns, manufacture catalysts or tell viewers a security is personally suitable for them. Include material risks, invalidation conditions, time horizon and relevant disclosures.
 
 ## Setup status
-Repository: `dhruday/telugu-smart-investor`; default branch: `main`. Daily scheduling is not activated pending explicit confirmation of 5:00 PM IST.
+Repository: dhruday/telugu-smart-investor; default branch: main. Daily scheduling remains inactive pending explicit confirmation of 5:00 PM IST.
