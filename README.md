@@ -22,6 +22,9 @@ Discover meaningful investment opportunities across Indian and global markets, e
 - After approval, produce research and scripts only for the approved topic and format.
 - Instagram Reel: exactly 30 seconds. YouTube Short: 30–60 seconds. Optional YouTube video: maximum 8 minutes.
 
+## Scoring integrity
+Use PANEL.md for deterministic investment-score aggregation and attention-score normalization. Keep investment merit, observed attention, long-form content depth and panel votes separate. Missing evidence is N/A, never silently zero.
+
 ## Quality and learning loop
 - Read IMPROVEMENT_POINTS.md before every run and apply active lessons.
 - After owner feedback, log the issue, root cause, next-video action and verification method in that file.
