@@ -81,3 +81,22 @@ All approval records are stored in state/approval_log.md. No approval is inferre
 - Duplicate topics preserved rather than repeated: BESS (run 001), MTAR (run 002), crude oil/auto input-cost transmission (run 003).
 - Owner topic/format decision: pending. No Stage 2 research or scripts are authorized until exact topic and formats are approved.
 - Full discovery artifact: research/2026-12-11-daily-discovery-004.md.
+
+
+## Archive — Run 004
+- Date: 11 December 2026, 7:30 PM IST.
+- Owner instruction: “Okay run freshly”.
+- Run 004 (CBG scale-up / proposed Praj Industries–JK India eAgriTech JV) was archived, not deleted. Its Stage 1 owner decision remained pending; no approval was inferred.
+- Original research and platform-scan artifacts remain unchanged. Archive note: archive/TSI-2026-12-11-004.md.
+- New active discovery: TSI-2026-12-11-005.
+
+## Run 005 — Patel Engineering / Dorjilung hydropower
+- Date: 11 December 2026; research cutoff 7:30 PM IST, post-market.
+- Topic: Patel Engineering's L1 position for three civil and hydro-mechanical packages of Bhutan's 1,125 MW Dorjilung project, disclosed value ₹4,534 crore excluding taxes.
+- Important qualification: the NSE filing states that final award and package allocation will be determined by the employer. L1 status is not a confirmed final contract.
+- Stage 1 discovery: 20 leads screened; one passed eligibility and received full simulated eight-persona review; two held for verification.
+- Investment Opportunity Score: 79.75/100. Simulated panel: 5 Support, 2 Oppose, 1 Abstain. Material risks include promoter shares pledged at 66.82% of promoter holdings in the September 2026 Trendlyne snapshot, award allocation, working capital and multi-year execution.
+- Optional long-form editorial score: 8.0/10; proposed 7:20–7:50, subject to owner approval.
+- Attention score and Discovery Priority Index: N/A/not calculated because verifiable Google Trends and YouTube search-interest data were unavailable.
+- StockEdge High Volume and 52-Week High authenticated scans: not verified because logged-in dashboard access was unavailable. Public proxy scans were clearly labelled as proxies, not StockEdge results.
+- Owner topic/format decision: pending. No Stage 2 research or scripts are authorized.
