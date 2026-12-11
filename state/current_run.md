@@ -17,13 +17,13 @@
 - Attention & Discovery Score: N/A; auditable Google Trends and YouTube search-interest indicators unavailable; Discovery Priority Index not calculated.
 - Optional long-form concept: upstream SiC semiconductor materials opportunity; Long-form Content-Depth Score 8.0/10; proposed duration 7:20–7:50.
 - Owner Stage 1 topic/format approval: APPROVED on 11 Dec 2026, 8:07 PM IST; exact owner wording: “Yt Short”.
-- Approved format: YouTube Short only, 30–60 seconds. Instagram Reel and long-form YouTube video are excluded.
-- Stage 2 authorization: deep research and one YouTube Short draft script only. No production, packaging, publication, scheduling or distribution is authorized.
+- Approved formats: YouTube Short (30–60 seconds) and Instagram Reel (exactly 30 seconds). Long-form YouTube video remains excluded.
+- Stage 2 authorization: deep research and draft scripts for the YouTube Short and Instagram Reel only. No production, packaging, publication, scheduling or distribution is authorized.
 - Stage 2 research artifact: research/2026-12-11-cumi-sic-stage-2.md.
 - Stage 2 platform re-check: research/2026-12-11-platform-recheck-006.md.
-- Stage 2 complete for owner review: research brief, 55-second YouTube Short draft, source/claim matrix, eight-persona review and 55-row second-by-second retention audit.
+- Stage 2 complete for owner review: research brief, 55-second YouTube Short draft, 30-second Instagram Reel draft, source/claim matrix, eight-persona review and retention audits.
 - Active status: OWNER_RESEARCH_SCRIPT_APPROVAL. Owner review/approval of the exact Stage 2 artifact is pending.
-- Next permitted stage after explicit Stage 2 approval: Stage 3 production planning for YouTube Short only. No recording, packaging, publishing, scheduling or distribution is authorized.
+- Next permitted stage after explicit Stage 2 approval: Stage 3 production planning for YouTube Short and Instagram Reel only. No recording, packaging, publishing, scheduling or distribution is authorized.g, scheduling or distribution is authorized.
 
 ## Superseded run
 - Run 005 — Patel Engineering / Bhutan Dorjilung hydropower L1 position: **SUPERSEDED FOR ACTIVE DISCOVERY** on 11 Dec 2026, 7:47 PM IST because it predated the mandatory seven-bucket scan. It was not factually rejected or owner-approved. Original artifacts remain unchanged; no Stage 2 work was authorized.
@@ -46,4 +46,4 @@
 ## Schedule
 - Daily discovery automation remains not configured; 5:00 PM IST schedule still requires explicit confirmation and successful creation.
 
-- Last updated: 2026-12-11 8:16 PM IST
+- Last updated: 2026-12-11 (Instagram Reel format added after explicit owner request)
