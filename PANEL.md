@@ -51,6 +51,21 @@ This is a dedicated review function, not a ninth voting persona. It does not cha
 - Required output when a long-form topic is proposed: suitability score out of 10, rationale, recommended duration (never above 8 minutes), chapter outline and any content-depth gaps.
 - Mark the review N/A if no long-form topic is being proposed.
 
+## Anchored 0–5 dimension-rating scale
+
+Apply these anchors consistently to every Investment Opportunity Score dimension. Use half-points only when the evidence falls clearly between adjacent anchors. The evaluator must cite the evidence that justifies the selected anchor.
+
+| Rating | Anchor | Interpretation |
+|---:|---|---|
+| 0 | No usable support / contradicted | No credible evidence for the dimension, or available evidence materially contradicts the claim. Use only when the dimension is assessable and evidence is absent/contradictory; use N/A when genuinely not applicable. |
+| 1 | Very weak | Major gaps, weak causal logic, stale or low-quality support; substantial assumptions are required. |
+| 2 | Weak | Some relevant support exists, but important gaps, dependencies or unresolved objections materially reduce confidence. |
+| 3 | Adequate / mixed | Reasonable evidence and logic, but meaningful caveats, uncertainty or counterevidence remain. |
+| 4 | Strong | Multiple credible supporting facts, coherent causal logic and manageable disclosed uncertainties; only limited material gaps remain. |
+| 5 | Exceptional | Strong, current, independently corroborated evidence; clear mechanism, material relevance and no known unresolved critical weakness for that dimension. This is a demanding standard, not a default for popular topics. |
+
+Do not score popularity, panel enthusiasm or a compelling hook as evidence of investment merit. Apply the existing maximum 3/5 cap where key supporting evidence is materially unverified.
+
 ## Deterministic Investment Opportunity Score (100 points)
 
 Score each rubric dimension on a 0–5 scale, then convert it to its published weight using: (dimension rating ÷ 5) × dimension weight. The weighted sum is the final 100-point score. Use half-points when evidence supports the distinction. Each dimension has one primary evaluator and one independent cross-checker; the dimension rating is the arithmetic mean of those two ratings. Record both ratings and rationales. If either evaluator marks a dimension N/A, the coordinator must assign a qualified alternate from the panel and record the substitution; never silently treat N/A as zero.
@@ -67,6 +82,17 @@ Score each rubric dimension on a 0–5 scale, then convert it to its published w
 
 The coordinator checks arithmetic and evidence coverage, not subjective preference. A dimension cannot receive a score above 3/5 when its key supporting evidence is materially unverified; explain the cap. A mandatory eligibility failure disqualifies/holds the candidate regardless of score. Panel votes remain a separate qualitative decision: do not add votes to the score, average all eight votes into it, or use majority support to erase a Risk Manager disqualifier. Report score, votes, dissent and unresolved evidence separately. Abstention does not change the numeric score.
 
+## Anchored Long-form Content-Depth Score (0–10)
+
+Score five dimensions from 0–2, then sum them. This is editorial suitability only, not investment merit:
+- Distinct, non-repetitive insights (0–2): 0 = fewer than 2; 1 = 2–3; 2 = at least 4 clearly distinct insights.
+- Evidence availability (0–2): 0 = material claims lack verifiable sources; 1 = partial evidence or material gaps; 2 = each chapter has credible, current supporting evidence.
+- Explanatory value and examples (0–2): 0 = mostly headline summary; 1 = some mechanism/examples; 2 = explains mechanisms with useful data, examples or comparisons.
+- Counterarguments and risk depth (0–2): 0 = risks absent; 1 = risks named but shallow; 2 = meaningful counterarguments, downside and thesis invalidation.
+- Narrative and runtime fit (0–2): 0 = cannot sustain a coherent video without padding; 1 = uneven arc or repeated sections; 2 = clear progression with chapter-level payoff and a justified runtime within 8 minutes.
+
+A score of 8–10 indicates strong long-form potential, 6–7 conditional potential requiring a clear revision plan, and 0–5 insufficient depth; do not recommend long-form at 0–5. A high score cannot override missing evidence or owner approval.
+
 ## Attention & Discovery Score (0–10) — reproducible method
 
 Score only observable, timestamped signals from the previous 7 days unless the run explicitly states another comparable window. Use India geography for Google Trends and India/Telugu queries for YouTube/platform discovery. Compare each query with its own prior comparable period; do not compare raw index values across unrelated queries.
@@ -77,6 +103,20 @@ Score only observable, timestamped signals from the previous 7 days unless the r
 - Relevant creator discussion: 0–2. Use recent relevant uploads from the two owner-designated channels, recording title, URL, publication date and topic relevance. This measures observed creator attention, not audience search volume or investment merit.
 
 For each component, record the evidence and why its score was assigned. If a component is unavailable, mark N/A and calculate a provisional score by rescaling the available component points to 10: (earned available points ÷ available maximum points) × 10. Show coverage as available maximum / 10 and confidence (High: at least 8 points of component coverage with independent corroboration; Medium: 5–7.9; Low: below 5 or only one source family). If both Google Trends and YouTube discovery signals are unavailable, mark the overall Attention score N/A and do not calculate a Discovery Priority Index. Never assign zero for missing data. Creator discussion alone cannot establish search demand or validate a thesis. Do not compare scores with materially different coverage/confidence without a caveat.
+
+## Risk Manager escalation and disqualification protocol
+
+A Risk Manager objection is not an automatic veto merely because the persona opposes a candidate. The Risk Manager must label the concern as (A) material risk requiring disclosure, (B) unresolved evidence hold, or (C) proposed mandatory disqualifier, and provide the specific claim, source/evidence, affected eligibility rule, plausible harm and what evidence would resolve it.
+
+Mandatory disqualifier categories are limited to:
+- Fabricated, materially false or irreconcilably misleading central claim.
+- Material legal, regulatory, governance, fraud or sanctions concern that makes responsible coverage unsafe or the opportunity thesis untenable.
+- Material liquidity, solvency, leverage or counterparty risk that is omitted from or incompatible with the proposed thesis.
+- Promotional/conflicted content presented as independent analysis without adequate disclosure.
+- No credible primary or independently corroborated evidence for a central investment claim after reasonable verification.
+- A material safety, privacy, copyright or platform-policy issue that cannot be mitigated.
+
+The coordinator maps the objection to the exact eligibility rule and asks the relevant primary evaluator plus an independent cross-checker to review it. The Risk Manager may respond once with evidence-based rebuttal; preserve both positions. If the issue is substantiated, mark DISQUALIFIED and document the basis. If credible evidence is incomplete but potentially obtainable, mark HOLD_FOR_VERIFICATION and specify the evidence needed. If the issue is not substantiated or is mitigated, retain the candidate with the risk prominently disclosed. The coordinator records the determination and rationale; the owner has final selection authority but cannot waive factual, legal, safety or platform-policy requirements. Unresolved mandatory concerns cannot be recommended as eligible.
 
 ## Independence protocol
 1. Freeze the same candidate brief and evidence pack for all eight.
