@@ -8,6 +8,17 @@ Use `research/PLATFORM_SCAN_TEMPLATE.md` to capture the required per-platform ac
 
 Before broad candidate selection, check Screener.in, StockEdge and Trendlyne using the required methods in research/source_registry.md. This is a mandatory pre-discovery step on every run. Record for each platform: access status, checked time IST, exact screen/query and filters, relevant findings or no relevant result, limitations, candidate IDs generated and the primary source to verify each lead. Use Screener for fundamentals/financial screens, StockEdge for market activity/technical/sector scans, and Trendlyne for screeners/ownership/estimates/market intelligence where accessible. Do not treat their outputs as primary evidence or count duplicated underlying data as independent corroboration. If a platform is unavailable or subscription-restricted, record that fact and continue without inventing data.
 
+### Mandatory StockEdge opportunity scans: High Volume + 52-Week High
+
+Within the StockEdge step, explicitly inspect both **High Volume** and **52-Week High** scans (or the closest available equivalents) on every run. Record them in the dedicated section of `research/PLATFORM_SCAN_TEMPLATE.md`.
+
+- High Volume: look for abnormal volume relative to each stock's recent average where the metric is available; capture price change, traded value/liquidity, delivery data if available, timeframe and catalyst. If only absolute volume is available, label it accurately.
+- 52-Week High: capture fresh highs and the platform's near-high band, distance from high, date, volume confirmation, sector context and catalyst.
+- Cross-check potential candidates with Screener.in fundamentals, Trendlyne's relevant screens and primary NSE/BSE/company disclosures.
+- Investigate why the stock is moving. Check results, order wins, corporate actions, index inclusion, block/bulk activity, news, sector strength, promoter pledge/dilution, valuation, debt and governance as relevant.
+- A stock appearing in both scans receives investigation priority only; deduplicate the same underlying event. Neither screen is a buy signal. Reject or hold unverified spikes, thin liquidity, rumours and weak fundamentals.
+- If either scan is unavailable, record the access limitation and do not invent results.
+
 ## Discovery
 Search current market, policy, corporate, fund, IPO and global developments relevant to Indian investors. State research cutoff time and market session/holiday context. For each candidate capture:
 - Candidate ID, title and category.
