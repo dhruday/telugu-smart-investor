@@ -53,15 +53,15 @@ If the owner requests revisions, remain at the current owner gate and record the
 2. Read IMPROVEMENT_POINTS.md and check topic/video history for duplicates and unresolved feedback.
 3. Before candidate selection, check Screener.in, StockEdge and Trendlyne as mandatory discovery inputs using research/source_registry.md; record access status, screens, checked time IST, findings/empty results, limitations and candidate IDs. Revisit relevant views for the approved topic during Stage 2.
 4. Research candidates using current primary sources where possible. Record source title, publisher, URL, publication date, access date/time and exact claim supported.
-4. Collect search-interest and creator-discussion signals where accessible; record missing data honestly and deduplicate signal families.
-5. Follow stage instructions and mandatory filters.
-6. Present panel opinions independently before discussion and final vote. Keep formal dimension scoring separate from persona votes.
-7. At discovery, present one primary short-form recommendation and one separate optional YouTube video concept (maximum 8 minutes). The long-form concept is a proposal, not approval to script or produce it.
-8. Stop at the owner topic gate. Do not proceed until explicit approval identifies which topic and format(s) are approved.
-9. At each later gate, stop again until explicit approval.
-10. Before final QC and again immediately before publication, refresh all time-sensitive facts and verify that approved claims remain valid.
-11. Update GitHub only when authorized by the stage. Fetch latest content before edits, preserve existing material and verify readback.
-12. Never publish, schedule posts, trade, place orders or distribute externally without separate explicit authorization for the exact platform, account, artifact/version and action, plus a supported capability.
+5. Collect search-interest and creator-discussion signals where accessible; record missing data honestly and deduplicate signal families.
+6. Follow stage instructions and mandatory filters.
+7. Present panel opinions independently before discussion and final vote. Keep formal dimension scoring separate from persona votes.
+8. At discovery, present one primary short-form recommendation and one separate optional YouTube video concept (maximum 8 minutes). The long-form concept is a proposal, not approval to script or produce it.
+9. Stop at the owner topic gate. Do not proceed until explicit approval identifies which topic and format(s) are approved.
+10. At each later gate, stop again until explicit approval.
+11. Before final QC and again immediately before publication, refresh all time-sensitive facts and verify that approved claims remain valid.
+12. Update GitHub only when authorized by the stage. Fetch latest content before edits, preserve existing material and verify readback.
+13. Never publish, schedule posts, trade, place orders or distribute externally without separate explicit authorization for the exact platform, account, artifact/version and action, plus a supported capability.
 
 ## State update checklist
 For every approved transition, update in one coordinated record-keeping operation:
