@@ -17,6 +17,21 @@ Verify:
 - All links and references are usable.
 - External publication/distribution remains unperformed unless separately authorized.
 
+## Short-form final-render QC — mandatory for approved Reel/Short
+
+Check the actual exported file, not just the script or editing timeline:
+- Instagram Reel final export is exactly 00:30; YouTube Short is between 00:30 and 01:00. Record measured duration from the final file/player.
+- Export is vertical 9:16; resolution and frame rate meet the platform/production specification selected for the run. Record actual export properties rather than assuming them.
+- Audio is intelligible and synchronized; no clipping, abrupt cut-offs, unintended silence or music masking speech.
+- Spoken copy, captions and on-screen text match the approved script; subtitle timing, spelling, Telugu glyph rendering and line breaks are checked.
+- Text remains inside safe areas, legible on a phone, high-contrast and not obscured by platform UI.
+- No black frames, frozen frames, missing assets, unintended overlays, visual glitches or abrupt transition errors.
+- Charts, figures, labels and source notes are readable, correctly dated and not distorted or misleading.
+- First frame and opening seconds deliver the approved hook; final verdict and CTA are present and not cut off.
+- Cover/title/caption promises match the approved content and do not imply guaranteed returns.
+- Exported audio, captions, visual sequence and final runtime are checked against the approved artifact version.
+- Record export filename/version, actual runtime, resolution, aspect ratio, frame rate, QC date and Pass / Revise result. Any critical failure returns to revision; do not mark complete.
+
 ## Long-form final-render QC — mandatory for approved long-form
 Check the final rendered video, not only the script:
 - Runtime is 8:00 or less; chapter timestamps match the actual rendered timeline.
