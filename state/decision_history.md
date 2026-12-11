@@ -36,3 +36,14 @@
 
 ## Owner approvals
 All approval records are stored in `state/approval_log.md`. No approval is inferred beyond the exact scope recorded.
+
+
+## Run 003 — Crude oil macro and sector opportunity
+- Date: 11 December 2026.
+- Owner Stage 1 decision: “Proceed with crude oil topic”. This selects the previously watchlisted C04 topic for a separate run; it supersedes the BESS recommendation for this new run only and does not alter earlier run records.
+- Topic: impact of falling crude oil prices on India's import bill, inflation, currency and selected sector margins.
+- Stage 2 result: research brief, scenario analysis, risks, eight-persona review, draft Instagram Reel and YouTube Short scripts, packaging concepts and fact-check matrix completed.
+- Panel: 7 Support, 0 Oppose, 1 Abstain. Risk Manager abstained due to short-term price volatility and unverified durable downtrend.
+- Key caution: Brent intraday snapshots differ; the Indian crude basket and landed cost must be checked separately. Currency, freight, taxes, retail pricing, inventory and product spreads can offset benefits.
+- Owner Stage 2 approval: pending.
+- Full artifact: `research/2026-12-11-crude-oil-stage-2.md`.
