@@ -40,6 +40,12 @@ Also calculate:
 
 Do not combine the three scores into one opaque number. Keep investment merit, audience attention and long-form suitability separately visible.
 
+### Investment score calculation
+Apply the deterministic rubric and evaluator assignments in PANEL.md. Each dimension is rated 0–5 by its primary evaluator and cross-checker; average the two ratings and convert to the dimension's weight. Sum the seven weighted dimensions for the 100-point Investment Opportunity Score. Show dimension-level ratings, evaluator names, evidence and any score cap/substitution. The eight persona votes are reported separately and never mathematically alter the score.
+
+### Attention score calculation
+Apply the component rubric, time window, missing-data rescaling and confidence rules in PANEL.md. Show the four components, raw earned points, available maximum, normalized score (or N/A), evidence and confidence. Calculate Discovery Priority Index only when the Attention score is valid: 0.85 × Investment Opportunity Score + 0.15 × (Attention score × 10). Do not present a precise priority index when Google Trends and YouTube discovery are both unavailable.
+
 ## Panel evaluation
 Each of the eight simulated personas independently records interest, dimension scores, rationale and final Support / Oppose / Abstain vote. Out-of-scope expertise is N/A. Present strongest support, strongest dissent, unresolved questions and changed votes with reasons. Do not imply statistical validity or real-world survey evidence.
 
