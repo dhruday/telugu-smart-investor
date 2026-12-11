@@ -33,6 +33,15 @@
 - Added the owner-designated Money Purse (@moneypurse) and DAY TRADER తెలుగు (@daytradertelugu) channels to the source registry after identity verification.
 - These framework changes do not alter this run's scope, research, Stage 2 approval status or next permitted stage.
 
+## Framework remediation — follow-up audit
+- Repaired the project-history CSV to a consistent 19-column schema while preserving the original 11 fields of each historical record; added empty values for the new format-tracking fields.
+- Added explicit approval-state transitions and synchronized-record requirements to CONTROLLER.md.
+- Added anchored 0–5 Investment Opportunity Score ratings and an anchored 0–10 Long-form Content-Depth rubric.
+- Defined Risk Manager escalation categories, evidence requirements and adjudication; unresolved mandatory concerns block recommendation.
+- Added actual-export QC for Reels and Shorts, including runtime, aspect ratio, resolution, audio, captions, safe areas and artifact-version checks.
+- Added a tiered discovery funnel: screen all candidates, then full eight-persona evaluation for up to five strongest eligible candidates.
+- These framework changes do not alter the active crude-oil run, its approved formats, pending Stage 2 approval or next permitted stage.
+
 ## Preserved earlier runs
 - Run 001 — BESS: prior approval records and artifacts remain preserved; creator-side exact 30-second Reel timing and render QC remain outstanding.
 - Run 002 — MTAR Technologies: Stage 2 artifact research/2026-12-11-mtar-stage-2.md; owner Stage 2 approval remains pending. This run is archived, not deleted or implicitly approved by the new crude-oil instruction.
