@@ -3,8 +3,8 @@
 - Project: Telugu Smart Investor — Investment Opportunity Intelligence Engine
 - Repository: `dhruday/telugu-smart-investor`
 - Branch: `main`
-- Status: `RESEARCH`
-- Current stage: Stage 2 — deep research and script development
+- Status: `OWNER_RESEARCH_SCRIPT_APPROVAL`
+- Current stage: Stage 2 complete — awaiting owner research/script approval
 - Run ID: `TSI-2026-12-11-001`
 - Research cutoff: 11 December 2026, 5:38 PM IST
 - Candidate pool: 8 candidates screened; 3 finalists; 16–20 target not padded because the additional candidates did not meet the verification standard in this run.
@@ -12,10 +12,11 @@
 - Panel recommendation: 7 Support, 0 Oppose, 1 Abstain (eight simulated personas).
 - Aggregate score: 86.15 / 100.
 - Owner topic approval: APPROVED by owner on 11 December 2026; scope limited to Stage 2.
-- Research/script approval: Not requested.
+- Research/script approval: Pending owner decision on Stage 2 research and draft scripts.
 - Creative approval: Not requested.
 - Final package approval: Not requested.
-- Next permitted stage: Complete Stage 2 research and draft scripts; then stop at `OWNER_RESEARCH_SCRIPT_APPROVAL`.
+- Next permitted stage: Stage 3 production planning only after explicit owner approval of Stage 2 research/scripts.
+- Stage 2 deliverable: `research/2026-12-11-bess-stage-2.md`.
 - Daily automation: Not configured; 5:00 PM IST remains pending explicit confirmation.
 
 ## Completed in this run
