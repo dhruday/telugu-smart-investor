@@ -30,12 +30,21 @@ Use the exact evaluator assignments, 0–5 dimension ratings, weighted conversio
 
 Use the four-component Attention & Discovery Score rubric in PANEL.md, including its 7-day default window, evidence metadata, N/A rescaling, coverage and confidence. If both Google Trends and YouTube discovery indicators are unavailable, mark Attention N/A and omit Discovery Priority Index. Creator uploads/views are not search-volume proxies. Do not compare differently covered scores without qualification.
 
+## Evaluation funnel and risk escalation
+Apply the tiered funnel in stages/STAGE_01_DISCOVERY_AND_SELECTION.md: screen all candidates, then conduct full independent eight-persona review on up to five strongest eligible candidates. Clearly label preliminary desk scores versus final panel scores. Risk objections follow PANEL.md; an unresolved mandatory disqualifier or evidence hold blocks recommendation.
+
+## Scoring anchors
+Use PANEL.md's anchored 0–5 dimension scale and anchored 0–10 Long-form Content-Depth Score. Record evidence for each rating. Do not treat preliminary desk scores as final scores.
+
 ## Evidence standards
 Prefer primary sources: NSE, BSE, SEBI, AMFI, RBI, official government/regulator releases, company filings, investor presentations, audited reports, IPO offer documents and official data. Use credible financial journalism as secondary context.
 For important claims record source URL, publisher, title, publication date, access date/time and what it verifies. Distinguish facts, estimates, forecasts, opinions and simulated panel judgments. Timestamp market, valuation, fund and IPO data. Cross-check material claims where practicable. State uncertainty and conflicts. Never invent analyst targets, flows, returns, trends, feedback or catalysts.
 
 ## Analytics diagnosis
 Use same-format videos and comparable upload-age windows. Diagnose reach, CTR or viewed-vs-swiped-away, opening retention, mid-video drop-offs and engagement/conversion separately. Record a hypothesis, evidence, next-video test and verification metric; do not claim causation or apply universal benchmarks without a channel-specific baseline.
+
+## Approval-state governance
+Use the explicit state-transition table and recordkeeping checklist in CONTROLLER.md. Every approval must identify topic, format(s), artifact/version and scope. Revisions remain at the current gate. No transition occurs until the approval log and current state are updated and read back consistently.
 
 ## Financial responsibility
 Educational content only; not personalized financial advice. No guaranteed-return language, urgency manipulation or unsupported price predictions. Explain downside, volatility, liquidity, valuation, concentration, regulatory, execution and time-horizon risks as relevant. Include thesis invalidation. Do not confuse a good company with an attractive price. Disclose sponsorship, affiliate relationships or conflicts if present.
