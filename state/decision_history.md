@@ -129,3 +129,16 @@ All approval records are stored in state/approval_log.md. No approval is inferre
 - Authorized scope: Stage 2 deep research and draft YouTube Short script, including source mapping and second-by-second retention audit.
 - Not authorized: production, creative assets, packaging, publication, scheduling or distribution.
 - Active state transitions to RESEARCH; next gate is OWNER_RESEARCH_SCRIPT_APPROVAL.
+
+
+## Run 006 — Stage 2 research completed
+- Date: 11 December 2026; research checked through approximately 8:15 PM IST.
+- Approved scope: YouTube Short only, 30–60 seconds.
+- Stage 2 deliverables created: research/2026-12-11-cumi-sic-stage-2.md and research/2026-12-11-platform-recheck-006.md.
+- Research conclusion: CUMI–Infineon SiC wafer project is strategically credible due signed technology-transfer and qualified-wafer purchase agreements, but project execution remains conditional on ISM 2.0 and state support, approvals, project-company setup and customer qualification. No immediate revenue is guaranteed.
+- Refreshed Investment Opportunity Score: 76.75/100, down from Stage 1 preliminary 84.0 due valuation and unreported project economics. Simulated panel 5 Support, 2 Oppose, 1 Abstain; Fundamental Analyst and Risk Manager opposed.
+- Key valuation snapshot: Screener consolidated 11 Dec close ₹1,089; market cap ₹20,745cr; P/E 93.0; ROCE 10.5%; ROE 6.92%. These are date-specific aggregator metrics.
+- Platform re-check: Screener accessible; StockEdge JavaScript-gated, High Volume and 52-Week High NOT VERIFIED; Trendlyne technically inaccessible.
+- Search interest: Google Trends and YouTube search volume N/A; DPI not calculated. No relevant recent owner-designated creator upload verified in the prior 7-day search.
+- YouTube Short draft runtime estimate 55 seconds; creator read-aloud/export timing remains unverified.
+- State moved to OWNER_RESEARCH_SCRIPT_APPROVAL. No production, packaging or publishing authorization is implied.
