@@ -51,6 +51,8 @@ If the owner requests revisions, remain at the current owner gate and record the
 ## Run protocol
 1. Identify run date/time in Asia/Kolkata. For market-sensitive work, confirm market session/holiday and exact data timestamps.
 2. Read IMPROVEMENT_POINTS.md and check topic/video history for duplicates and unresolved feedback.
+
+2A. Before any candidate selection, complete the seven-bucket opportunity-universe scan in stages/STAGE_01_DISCOVERY_AND_SELECTION.md: Indian equities/individual stocks; mutual funds/fund categories; emerging sectors/industries; long-term themes; macro opportunities for India; IPOs/new opportunities; and global developments with an Indian-market transmission. Record coverage for all seven buckets. Only then rank and select a topic. The mandatory platform scans are additional inputs and cannot replace this broad scan.
 3. Before candidate selection, check Screener.in, StockEdge and Trendlyne as mandatory discovery inputs using research/source_registry.md; record access status, screens, checked time IST, findings/empty results, limitations and candidate IDs. Revisit relevant views for the approved topic during Stage 2.
 4. Research candidates using current primary sources where possible. Record source title, publisher, URL, publication date, access date/time and exact claim supported.
 5. Collect search-interest and creator-discussion signals where accessible; record missing data honestly and deduplicate signal families.
