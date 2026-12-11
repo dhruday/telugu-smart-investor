@@ -3,8 +3,8 @@
 - Project: Telugu Smart Investor — Investment Opportunity Intelligence Engine
 - Repository: `dhruday/telugu-smart-investor`
 - Branch: `main`
-- Status: `OWNER_RESEARCH_SCRIPT_APPROVAL`
-- Current stage: Stage 2 complete — awaiting owner research/script approval
+- Status: `OWNER_CREATIVE_APPROVAL`
+- Current stage: Stage 3 complete — awaiting owner creative approval
 - Run ID: `TSI-2026-12-11-001`
 - Research cutoff: 11 December 2026, 5:38 PM IST
 - Candidate pool: 8 candidates screened; 3 finalists; 16–20 target not padded because the additional candidates did not meet the verification standard in this run.
@@ -12,11 +12,12 @@
 - Panel recommendation: 7 Support, 0 Oppose, 1 Abstain (eight simulated personas).
 - Aggregate score: 86.15 / 100.
 - Owner topic approval: APPROVED by owner on 11 December 2026; scope limited to Stage 2.
-- Research/script approval: Pending owner decision on Stage 2 research and draft scripts.
-- Creative approval: Not requested.
+- Research/script approval: APPROVED by owner on 11 December 2026; scope limited to Stage 3.
+- Creative approval: Pending owner decision on Stage 3 storyboard and production plan.
 - Final package approval: Not requested.
-- Next permitted stage: Stage 3 production planning only after explicit owner approval of Stage 2 research/scripts.
+- Next permitted stage: Stage 4 packaging only after explicit owner approval of Stage 3 creative direction.
 - Stage 2 deliverable: `research/2026-12-11-bess-stage-2.md`.
+- Stage 3 deliverable: `production/2026-12-11-bess-stage-3-plan.md`.
 - Daily automation: Not configured; 5:00 PM IST remains pending explicit confirmation.
 
 ## Completed in this run
@@ -28,6 +29,6 @@
 6. Saved the full evidence pack and decision in `runs/2026-12-11-run-001.md`.
 
 ## Approval record
-Owner approved the selected BESS + solar opportunity on 11 December 2026. Approval authorizes Stage 2 only.
+Owner approved the selected BESS + solar opportunity on 11 December 2026 (Stage 2), then approved the Stage 2 research/scripts (Stage 3) on 11 December 2026. Stage 3 creative approval is pending.
 
 - Last updated: 2026-12-11
