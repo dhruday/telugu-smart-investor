@@ -3,6 +3,8 @@
 Use current, traceable sources. This is a starting registry, not a claim that every source is suitable for every assertion. Source availability and feature access may vary by account, subscription, geography and time. Record what was actually accessible; never imply access to paid/private data that was not available.
 
 ## Mandatory pre-research platform scan — every run
+Use `research/PLATFORM_SCAN_TEMPLATE.md` as the required record format for every run's Stage 1 scan and Stage 2 topic-specific re-check. Do not treat an informal statement that a site was “reviewed” as sufficient evidence.
+
 
 Before selecting or deeply researching opportunities, check all three owner-designated investment research platforms below: **Screener.in, StockEdge and Trendlyne**. These are required discovery and analytical inputs, not substitutes for primary evidence. Attempt the relevant searches even when no obvious candidate is already known. Record the access outcome for each platform in the run's source log: accessible / partially accessible / unavailable / login or subscription restricted / technically inaccessible, with checked time (IST), relevant screen/query and any limitation. If unavailable, disclose it and continue with other credible sources; never fabricate a result or claim the platform was checked successfully.
 
