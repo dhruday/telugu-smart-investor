@@ -18,3 +18,5 @@ Primary-source checks passed for the 236 GWh BESS planning projection, the ₹14
 - Each approval authorizes only the immediately stated next stage.
 - Final package approval authorizes QC and record keeping only.
 - Publishing, scheduling or distribution requires separate explicit authorization.
+
+| 11 Dec 2026 | Stage 1 — Topic selection | Crude oil price decline and its potential impact on Indian investors; new run `TSI-2026-12-11-003` | “Proceed with crude oil topic” | Authorizes Stage 2 deep research and draft script preparation only; no Stage 3 production, final assets, publishing, scheduling or distribution | OWNER_RESEARCH_SCRIPT_APPROVAL |
