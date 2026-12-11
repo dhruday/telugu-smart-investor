@@ -3,20 +3,25 @@
 - Project: Telugu Smart Investor — Investment Opportunity Intelligence Engine
 - Repository: dhruday/telugu-smart-investor
 - Branch: main
-- Active status: OWNER_RESEARCH_SCRIPT_APPROVAL
-- Active run ID: TSI-2026-12-11-003
-- Active topic: Crude oil price decline and its potential impact on Indian investors — sector winners, losers and the India macro transmission.
-- Owner Stage 1 decision: “Proceed with crude oil topic” on 11 December 2026.
-- Research cutoff: 11 December 2026, 6:38 PM IST.
-- Stage 2 artifact: research/2026-12-11-crude-oil-stage-2.md.
-- Stage 2: Deep research, risk analysis, draft 30-second Instagram Reel, 45–55-second YouTube Short, packaging concepts, fact-check matrix and simulated panel review completed.
-- Panel: 7 Support, 0 Oppose, 1 Abstain. Risk Manager abstained due to the short-term nature of the price move, currency/geopolitical reversal and company-specific margin uncertainty.
-- Core finding: Sustained lower crude can be a macro tailwind for India given high import dependence, and may benefit selected aviation, tyre, paint and chemical businesses. The move on 11 Dec is not enough to establish a durable downtrend. Rupee, freight, retail pricing, inventory and product spreads can offset the benefit.
-- Key evidence: Reuters reported Brent intraday around $84.87–$85.86 in separate snapshots on 11 Dec; RBI research confirms crude-price transmission into imported inflation and the external sector; PPAC is the primary source for Indian crude-basket and oil-import data.
-- Important limitation: PPAC's exact latest import-dependence table and Indian basket value should be extracted before publication. Draft uses RBI's official 88.2% FY2024-25 figure as the approximate import-dependence anchor.
-- Owner Stage 2 approval: Pending.
-- Next permitted stage: Stage 3 production planning only after explicit owner approval of Stage 2 research/scripts.
-- No final production assets, posting schedule, publication or distribution authorized.
+- Active status: OWNER_TOPIC_APPROVAL
+- Active run ID: TSI-2026-12-11-004
+- Active topic: India's Compressed Biogas (CBG) scale-up — GOBARdhan policy framework and the proposed Praj Industries / JK India eAgriTech 100 TPD JV.
+- Run date: 11 December 2026
+- Research cutoff: 11 December 2026, 7:14 PM IST (post-market)
+- Stage 1 artifact: research/2026-12-11-daily-discovery-004.md
+- Mandatory platform scan: research/2026-12-11-platform-scan-004.md
+- Discovery pool: 20 leads screened; 3 passed eligibility and received full simulated eight-persona review.
+- Primary recommendation: CBG scale-up, Investment Opportunity Score 81.25/100; panel 7 Support, 1 Oppose.
+- Optional long-form concept: same CBG theme, Long-form Content-Depth Score 9.0/10, maximum 8 minutes.
+- Attention & Discovery Score: N/A because verifiable Google Trends and YouTube search-interest data were unavailable; Discovery Priority Index not calculated.
+- Owner Stage 1 topic/format approval: Pending.
+- Next permitted stage: Stage 2 research and scripts only after explicit owner approval of the exact format(s).
+- No Stage 2 research brief, script, production assets, package, publication, scheduling or distribution is authorized yet.
+
+## Preserved pending runs — not cancelled or approved
+- Run 003 — Crude oil macro opportunity: Stage 2 artifact research/2026-12-11-crude-oil-stage-2.md; owner Stage 2 approval remains pending. It remains preserved and paused while this fresh discovery is reviewed.
+- Run 002 — MTAR Technologies: Stage 2 artifact research/2026-12-11-mtar-stage-2.md; owner Stage 2 approval remains pending. It remains preserved and paused.
+- Run 001 — BESS: Stages 1–4 owner approvals remain preserved; Stage 5 creator-side exact 30-second Reel timing and export QC remain outstanding.
 
 ## Project workflow update — 11 December 2026
 - Daily discovery now proposes one primary short-form topic and one optional YouTube video concept of up to 8 minutes.
