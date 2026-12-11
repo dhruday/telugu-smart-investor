@@ -3,6 +3,24 @@
 ## Objective
 Discover 16–20 potential investment opportunities across the approved categories when available, apply mandatory filters, collect attention signals, run the eight-persona evaluation and present (1) one primary short-form recommendation and (2) one optional YouTube video concept of no more than 8 minutes.
 
+## Mandatory seven-bucket opportunity-universe scan — do this before selecting a topic
+
+Before selecting or deeply researching any candidate, build and complete a seven-bucket scan. This is the first discovery filter; do not let one fresh corporate filing, one stock-price move, a trending creator topic or the platform scans define the entire agenda.
+
+| Required opportunity bucket | Minimum discovery lens | Required record |
+|---|---|---|
+| Indian equities and individual stocks | Company results, filings, order wins, valuation changes, ownership, earnings inflections, market/sector breadth and screened opportunities | Candidate IDs, dated catalyst, fundamentals/valuation, risks and primary evidence |
+| Mutual funds and fund categories | Category-level flows, portfolio/holdings changes, benchmark/style shifts, costs, risk, performance context and investor use case | Fund/category angle, AMFI/factsheet/official evidence, time horizon and risks; no return-chasing |
+| Emerging sectors and industries | Demand, policy, capacity, technology adoption, competition, supply-chain bottlenecks and value-chain economics | Sector thesis, investable routes, beneficiaries/non-beneficiaries and evidence gaps |
+| Long-term investment themes | Multi-year structural shifts, capex cycles, demographics, energy transition, digitisation, manufacturing, infrastructure and other evidence-backed themes | Structural driver, duration, milestones, valuation/expectation risk and ways to gain exposure |
+| Macroeconomic developments creating Indian opportunities | Rates, inflation, currency, commodities, liquidity, fiscal/monetary policy, trade and domestic demand | Transmission mechanism into Indian sectors/assets, beneficiaries, losers and what would invalidate the thesis |
+| IPOs and newly emerging opportunities | Official IPO pipeline, DRHP/RHP, issue terms, valuation, use of proceeds, business quality, anchor/offer data where public and listing risks | Official status and documents, valuation, peer context, risk factors and key dates |
+| Global developments that could create Indian-market opportunities | Global policy, supply chains, technology, commodities, geopolitics and cross-border capital/production shifts | Explicit causal link to Indian companies/sectors/funds/commodities; distinguish direct impact from speculation |
+
+For every bucket, record queries/sources/screens checked, checked time IST, candidate IDs or a clear no-result, best lead, access limitations and verification status. Mark coverage Complete / Limited / Not covered. Do not fabricate candidates or force equal representation. If a bucket is limited or not covered, state why and complete it before making a comprehensive recommendation when reasonably possible.
+
+Only after all seven buckets have been scanned: deduplicate ideas against each other and prior runs; apply pass/hold/reject filters; rank across all categories; then shortlist the strongest evidence-backed opportunity. A stock-specific catalyst must compete against the best mutual-fund, sector, theme, macro, IPO and global-to-India ideas. Screener, StockEdge (including High Volume and 52-Week High) and Trendlyne are additional mandatory inputs, not substitutes for this broader scan.
+
 ## Mandatory investment-platform scan
 Use `research/PLATFORM_SCAN_TEMPLATE.md` to capture the required per-platform access status, query, timestamps, signal ledger and synthesis. Keep this record with the dated discovery artifact.
 
