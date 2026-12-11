@@ -3,7 +3,18 @@
 ## Entry condition
 Proceed only after explicit owner approval of the complete final package for the selected format(s).
 
-## Final QC
+## Final QC and freshness gate
+Verify every final claim against the approved claim-to-source matrix and the latest available source. For each time-sensitive claim, record:
+- Last verified value/status and its source timestamp.
+- Freshness threshold selected for the claim type and why it is appropriate.
+- Re-check date/time IST and current source timestamp.
+- Whether the new evidence changes the approved thesis, number, risk, beneficiary map, title or script.
+
+Re-check relevant prices/market data, exchange filings, company announcements, macro releases, fund factsheets/portfolios, IPO status, regulator notices and source corrections as applicable. There is no universal freshness period: set a conservative threshold at research time based on volatility and release cadence. Re-check again immediately before publication in Stage 6.
+
+If a material fact changes, a source is corrected/withdrawn, or a claim falls outside its freshness threshold, freeze affected assets. Return the claim to Stage 2 research and the relevant owner approval gate before restoring it. If the original source is inaccessible, seek a primary or independent replacement; do not rely solely on a cached headline or unsupported summary. Record unresolved source conflicts and remove or qualify claims that cannot be reconciled. Critical unresolved facts mean QC FAIL / HOLD, not a conditional pass.
+
+## General QC
 Verify:
 - Factual claims match cited sources and timestamps.
 - No unsupported forecast, guaranteed return, misleading hook or hidden material risk.
@@ -16,6 +27,9 @@ Verify:
 - All owner revisions and locked content are respected.
 - All links and references are usable.
 - External publication/distribution remains unperformed unless separately authorized.
+
+## Asset provenance gate
+Before QC passes, every non-trivial image, video, audio track, chart, font, template and other production asset must have an entry in the run's asset register. Record asset ID, filename/use, creator/provider, original URL or generation method, retrieval/generation date, licence/permission evidence, permitted platforms and commercial-use scope, attribution requirement, modification, expiry/restrictions and final disposition. Mark generated assets as generated. Do not use assets with unknown or incompatible rights; do not assume music licensed for one platform is cleared for another. Verify charts and data visuals against source data and preserve source files where possible.
 
 ## Short-form final-render QC — mandatory for approved Reel/Short
 
@@ -67,6 +81,8 @@ Fetch latest versions before every edit. Update only relevant files:
 - state/approval_log.md: exact owner approvals and dates.
 - state/decision_history.md: winning topic, panel votes, dissent and owner decision.
 - state/project_history.csv: selected topic and status; retain rejected candidates and reasons. Append format_proposed, format_created, format_published, video_url, publication_date, content_angle, reused_topic and new_catalyst fields; preserve all existing rows and values.
+- state/publication_log.md: separate platform-specific publication permission and outcome.
+- The run's asset register: full provenance and rights for all production assets.
 - IMPROVEMENT_POINTS.md: owner feedback, analytics context, actions and next-video checks. Do not write to the obsolete DAILY_IMPROVEMENTS.md as the active feedback log.
 - Save approved deliverables under content/ using a dated run folder.
 
@@ -74,4 +90,4 @@ Fetch latest versions before every edit. Update only relevant files:
 After every GitHub write, read the file back and verify content. Do not claim records are updated unless readback confirms them.
 
 ## Completion
-Set state to COMPLETED only when final QC passes and records are verified. Publishing is a separate action requiring explicit authorization.
+Stage 5 QC pass advances only to OWNER_PUBLICATION_AUTHORIZATION. It does not mark the run COMPLETED and does not authorize upload, scheduling or distribution. Close the run only after Stage 6 publication outcome/owner-operated publication verification and the agreed monitoring record are complete.
