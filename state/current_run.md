@@ -3,33 +3,36 @@
 - Project: Telugu Smart Investor — Investment Opportunity Intelligence Engine
 - Repository: `dhruday/telugu-smart-investor`
 - Branch: `main`
-- Status: `OWNER_FINAL_APPROVAL`
-- Current stage: Stage 4 complete — awaiting owner final package approval
+- Status: `STAGE_5_QC_BLOCKED_CREATOR_TIMING`
+- Current stage: Stage 5 — factual/source QC and records updated; creator-side timing/export verification outstanding
 - Run ID: `TSI-2026-12-11-001`
 - Research cutoff: 11 December 2026, 5:38 PM IST
-- Candidate pool: 8 candidates screened; 3 finalists; 16–20 target not padded because the additional candidates did not meet the verification standard in this run.
-- Selected topic for owner consideration: Grid-scale battery energy storage paired with utility solar in India, anchored by NLC India Renewables' 1,000 MW solar + 660 MW / 2,640 MWh BESS award.
+- Candidate pool: 8 candidates screened; 3 finalists; target was not padded.
+- Selected topic: Grid-scale battery energy storage paired with utility solar in India, anchored by NLC India Renewables' 1,000 MW solar + 660 MW / 2,640 MWh BESS award.
 - Panel recommendation: 7 Support, 0 Oppose, 1 Abstain (eight simulated personas).
 - Aggregate score: 86.15 / 100.
-- Owner topic approval: APPROVED by owner on 11 December 2026; scope limited to Stage 2.
-- Research/script approval: APPROVED by owner on 11 December 2026; scope limited to Stage 3.
-- Creative approval: APPROVED by owner on 11 December 2026; scope limited to Stage 4.
-- Final package approval: Pending owner decision on `content/2026-12-11-bess-stage-4-final-package.md`.
-- Next permitted stage: Stage 5 final QC and records only after explicit owner approval of the final package.
-- Stage 2 deliverable: `research/2026-12-11-bess-stage-2.md`.
-- Stage 3 deliverable: `production/2026-12-11-bess-stage-3-plan.md`.
-- Stage 4 deliverable: `content/2026-12-11-bess-stage-4-final-package.md`.
+- Owner approvals: Stage 1, Stage 2, Stage 3 and Stage 4 final package all explicitly approved on 11 December 2026.
+- Stage 4 approved artifact: `content/2026-12-11-bess-stage-4-final-package.md`.
+- Dated archive: `content/2026-12-11/TSI-2026-12-11-001-final-package.md`.
+- Stage 5 factual checks: passed for the 236 GWh BESS projection, 92 GWh VGF split and NLC project award.
+- Outstanding QC: Instagram Reel exact 30-second spoken duration not verified; no recording/export was supplied. Final visual/audio/subtitle checks also require the rendered asset.
+- Next permitted action: creator records and times the approved Reel twice, then supplies timing/export details for remaining QC. If edits to locked script are needed, obtain owner approval before changing it.
+- Publishing/uploading/scheduling/distribution: not authorized and not performed.
 - Daily automation: Not configured; 5:00 PM IST remains pending explicit confirmation.
 
-## Completed in this run
-1. Read controller, state, project rules, panel, Stage 1 instructions and relevant history.
-2. Checked the prior project history; no previously covered or rejected topic was recorded.
-3. Researched and screened eight candidate topics using current sources.
-4. Evaluated three finalists using the weighted rubric and eight simulated panel perspectives.
-5. Preserved dissent, limitations and the owner approval gate.
-6. Saved the full evidence pack and decision in `runs/2026-12-11-run-001.md`.
+## Stage 5 checks completed
+1. Read Stage 5 instructions and latest state/history/artifact files.
+2. Verified official PIB source for 236 GWh BESS requirement by 2031–32.
+3. Verified official PIB source for ₹14,500 crore VGF and 30/60/2 GWh composition.
+4. Verified NLC exchange disclosure reproduced with the attached filing for 1,000 MW solar + 660 MW / 2,640 MWh BESS LOA.
+5. Checked that the package labels the NLC figures as an award, not commissioning, and preserves material project-economics risks.
+6. Archived the approved package under a dated content folder.
+7. Updated approval, decision and project-history records.
 
-## Approval record
-Owner approved the selected BESS + solar opportunity on 11 December 2026 (Stage 2), then approved the Stage 2 research/scripts (Stage 3) on 11 December 2026. Stage 3 creative direction approved by owner on 11 December 2026; Stage 4 packaging is now authorized.
+## Remaining creator-side checks
+- Time the Instagram script in a natural spoken recording; confirm exactly 30 seconds.
+- Confirm YouTube Short duration remains 30–60 seconds.
+- Review final render for subtitles, safe zones, visual legibility, audio clipping, licensed footage/music and source-link validity.
+- Do not silently shorten or alter the approved script; request approval for wording changes.
 
-- Last updated: 2026-12-11
+- Last updated: 11 December 2026
