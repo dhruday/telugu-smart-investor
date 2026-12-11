@@ -46,6 +46,18 @@ Apply the deterministic rubric and evaluator assignments in PANEL.md. Each dimen
 ### Attention score calculation
 Apply the component rubric, time window, missing-data rescaling and confidence rules in PANEL.md. Show the four components, raw earned points, available maximum, normalized score (or N/A), evidence and confidence. Calculate Discovery Priority Index only when the Attention score is valid: 0.85 × Investment Opportunity Score + 0.15 × (Attention score × 10). Do not present a precise priority index when Google Trends and YouTube discovery are both unavailable.
 
+## Tiered evaluation funnel
+
+1. **Broad discovery:** collect up to 16–20 candidates when evidence supports that many; do not pad.
+2. **Eligibility screen:** apply pass / hold / reject filters to every candidate. Record a reason and evidence for each outcome. Only PASS candidates proceed.
+3. **Initial desk score:** coordinator applies the published rubric using documented preliminary evidence. This is a screening estimate, not the final panel score.
+4. **Shortlist:** select up to five strongest eligible candidates for full panel review, considering investment score, evidence completeness, relevance and category diversity only where meaningful. If fewer than five pass, evaluate only those. Preserve the complete ranked list and rationale.
+5. **Full panel:** all eight personas independently evaluate each shortlisted candidate, with separate dimension evaluators/cross-checkers, votes, debate and dissent. Long-form overlay is applied separately to viable long-form candidates.
+6. **Final ranking:** calculate final rubric scores for shortlisted candidates after panel review; report any change from desk score and why.
+7. **Owner presentation:** recommend the strongest short-form topic and one optional long-form topic, which may be the same or different. If no candidate meets standards, say so.
+
+Do not present preliminary desk scores as final Investment Opportunity Scores. Do not imply that candidates outside the top five received full panel evaluation. A Risk Manager escalation is handled under PANEL.md and cannot be ignored because a candidate has a high score.
+
 ## Panel evaluation
 Each of the eight simulated personas independently records interest, dimension scores, rationale and final Support / Oppose / Abstain vote. Out-of-scope expertise is N/A. Present strongest support, strongest dissent, unresolved questions and changed votes with reasons. Do not imply statistical validity or real-world survey evidence.
 
