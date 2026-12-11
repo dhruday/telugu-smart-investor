@@ -320,6 +320,71 @@ CUMI and Infineon have signed agreements for a proposed $141 million SiC wafer f
 | F11 | P/E 93, ROCE 10.5%, price ₹1,089 at 11 Dec close | Screener consolidated page: https://www.screener.in/company/CARBORUNIV/consolidated/ | Snapshot valuation/return metrics | Aggregator metrics; date-specific and may update |
 | F12 | MeitY application acknowledgement is not project approval; fiscal support has eligibility and approval conditions | MeitY guidelines: https://www.meity.gov.in/static/uploads/2026/09/de8d313249b7c089419a23154e75236d.pdf | Policy process | Must not assume subsidy rate or eligibility for all capex |
 
-## 16. Owner review request
 
-Please review the research brief and the 55-second YouTube Short draft only. Approving this Stage 2 artifact would authorize Stage 3 production planning for the YouTube Short only. It would not authorize recording, publishing, scheduling or distribution.
+## 17. Instagram Reel draft — exactly 30 seconds
+
+**Format:** Instagram Reel, vertical 9:16, 30 seconds exactly.
+**Scope:** This is a script and editorial timing plan only. Actual spoken runtime and export duration require creator-side recording and QC.
+
+**Working title:** India’s chip story is moving upstream
+
+**Hook (0–3s):**
+“India lo chips gurinchi vintunnam… kani chips ki kavalsina material lo CUMI big move chesindi!”
+
+**Spoken script with timing**
+| Time | Spoken copy |
+|---|---|
+| 0–4s | “India lo chips gurinchi vintunnam… kani chips ki kavalsina material lo CUMI big move chesindi!” |
+| 4–9s | “Infineon tho kalisi, 141 million dollars tho Silicon Carbide wafer facility plan chesthondi.” |
+| 9–14s | “Infineon technology support istundi; qualified wafers ni purchase cheyadaniki agreement kuda undi.” |
+| 14–19s | “Ee material EVs, trains, fast chargers, renewables, AI data centres lo use avuthundi.” |
+| 19–24s | “Kaani ISM 2.0 funding, state support, approvals inka pending. Plant inka operational kaaledu.” |
+| 24–30s | “So, big semiconductor opportunity… but guaranteed earnings kaadu. Facts and risks kosam Telugu Smart Investor follow avvandi!” |
+
+**On-screen text**
+- 0–4s: “INDIA’S CHIP STORY — ONE STEP UPSTREAM”
+- 4–9s: “$141 MILLION • PROPOSED FACILITY”
+- 9–14s: “TECHNOLOGY + QUALIFIED-WAFER PURCHASE AGREEMENT”
+- 14–19s: “EV • RAIL • FAST CHARGING • RENEWABLES • AI DATA CENTRES”
+- 19–24s: “FUNDING & APPROVALS PENDING”
+- 24–30s: “OPPORTUNITY ≠ GUARANTEED EARNINGS” + Telugu Smart Investor logo
+
+**Visual / edit direction**
+- Open with a tight macro wafer shot and a fast punch-in on “CUMI”.
+- Show a clean value-chain animation: SiC wafer → power semiconductor device → EV/charger/renewables.
+- Use a blueprint or conceptual factory visual, never footage implying the plant is already built.
+- At 19 seconds, use a clear amber “PENDING” stamp; hold long enough to read.
+- End with the logo and one CTA. Avoid cluttered ticker symbols or buy/sell language.
+
+**Caption**
+India’s semiconductor story is moving beyond chip assembly. CUMI and Infineon have signed agreements for a proposed SiC wafer facility worth around $141 million. But funding approvals, project execution and wafer qualification are still ahead. A strategic step is not the same as guaranteed earnings.
+
+**Hashtags:** #TeluguSmartInvestor #CUMI #Infineon #Semiconductors #SiliconCarbide #IndianStockMarket
+
+**Disclaimer:** Educational content only. Not a buy/sell recommendation.
+
+### 30-second retention audit
+| Time | Purpose | Visual / retention device |
+|---|---|---|
+| 0–3s | Curiosity: chip materials, not another chip-factory headline | Macro wafer + “CUMI” punch-in |
+| 3–4s | Reveal the company | CUMI name lock |
+| 4–9s | Quantify the proposal | $141m / proposed / five-year context in graphic; do not imply approved funding |
+| 9–14s | Explain why Infineon matters | Technology + qualified purchase agreement flow |
+| 14–19s | Make the material relevant | Rapid application montage |
+| 19–24s | Deliver the essential caveat | Funding and approvals pending; blueprint visual |
+| 24–30s | Balanced verdict + CTA | “Opportunity ≠ guaranteed earnings” then channel logo |
+
+**Accuracy notes**
+- CUMI and Infineon announced the partnership and agreements on 10 Dec 2026. The facility is proposed, not operational.
+- The proposed investment is approximately USD 141 million. Do not say the government has approved or paid a subsidy.
+- The purchase agreement relates to qualified SiC wafers; it does not establish immediate revenue.
+- The script deliberately avoids a stock-price target, buy call or unsupported claim that every semiconductor/EV/data-centre company will benefit.
+
+Sources:
+- CUMI exchange filing: https://nsearchives.nseindia.in/corporate/CARBORUNIV_10122026193936_reg_30_sd.pdf
+- Infineon press release: https://www.infineon.com/press-release/2026/infpr202612-040
+
+
+## 18. Owner review request
+
+Please review the research brief, the 55-second YouTube Short draft and the 30-second Instagram Reel draft. Approving the Stage 2 artifact would authorize Stage 3 production planning for these two approved formats only. It would not authorize recording, publishing, scheduling or distribution.
