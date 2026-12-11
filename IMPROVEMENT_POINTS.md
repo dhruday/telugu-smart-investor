@@ -36,6 +36,18 @@ Consolidate Google Trends, available YouTube search-interest indicators, related
 ### 2.3 Money Pars and Day Trader scan
 Review relevant current public videos/discussions from Money Pars and Day Trader. Verify each channel's canonical identity before attributing content. If identity is ambiguous, ask the owner for channel links rather than guessing. Record title, channel URL, video URL, publication date, key point, investment theme, what is new, independent verification and relevance. If no relevant discussion is found, record that fact. Never copy scripts, thumbnails or creative execution.
 
+### 2.5 StockEdge high-volume and 52-week-high opportunity scan — owner instruction (Active)
+
+Every discovery run must deliberately inspect StockEdge's **High Volume** and **52-Week High** stock scans (or the closest currently available equivalent screens). Do not stop at a generic StockEdge market scan.
+
+- High Volume: identify stocks with unusually high traded volume versus their own recent average, not merely the largest absolute volume. Capture the scan's definition, relative/average volume if shown, traded value/liquidity, price change, delivery data if available, timeframe, date/time and catalyst/news context.
+- 52-Week High: identify stocks making or approaching fresh 52-week highs. Capture distance from the high, breakout/near-high status, volume confirmation, timeframe, sector context and relevant catalyst. Distinguish a genuine sustained breakout from a one-session spike or thinly traded move.
+- Cross-check candidates against Screener.in fundamentals and Trendlyne's relevant screens/ownership/estimates, then verify price/volume and corporate disclosures with NSE/BSE/company primary sources.
+- Treat high volume and 52-week highs as **idea-discovery signals, never automatic buy signals**. Investigate whether activity reflects earnings, order wins, corporate actions, news, index changes, block/bulk deals, speculation, operator activity or a temporary event. Check valuation, liquidity, debt, governance, promoter pledging, dilution, earnings quality and downside/invalidation as relevant.
+- Look for overlap: a stock appearing in both scans may deserve priority for investigation, but the same underlying volume/price event must be counted once in the signal ledger.
+- If a scan is inaccessible, record it as unavailable/restricted; do not invent a list. If no candidate passes verification, report no qualifying opportunity.
+- The owner wants Telugu Smart Investor to deliver useful, independently researched ideas from accessible/public information—not depend on paid creator channels for supposedly exclusive tips. Reproduce the **research value**, not anyone's proprietary content: identify public signals early, explain the underlying thesis, show evidence and risks, and be transparent about data/access limits. Never bypass paywalls, copy paid scripts/reports, or claim access to private channel material.
+
 ### 2.4 Separate scoring
 Show:
 - Investment Opportunity Score: existing 100-point panel score.
