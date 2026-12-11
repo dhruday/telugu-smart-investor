@@ -1,72 +1,51 @@
 # Stage 1 — Opportunity Discovery and Selection
 
 ## Objective
-Discover a diverse, evidence-backed pool of 16–20 potential investment opportunities across the seven approved categories, apply mandatory eligibility filters, conduct independent eight-persona evaluation and recommend exactly one winner for owner approval.
+Discover 16–20 potential investment opportunities across the approved categories when available, apply mandatory filters, collect attention signals, run the eight-persona evaluation and present (1) one primary short-form recommendation and (2) one optional YouTube video concept of no more than 8 minutes.
 
 ## Discovery
-Search current market, policy, corporate, fund, IPO and global developments relevant to Indian investors. Use the latest available information and state the research cutoff time. Check market calendar and distinguish market-hour data from post-close information.
-
-For each candidate capture:
+Search current market, policy, corporate, fund, IPO and global developments relevant to Indian investors. State research cutoff time and market session/holiday context. For each candidate capture:
 - Candidate ID, title and category.
-- What it is and central opportunity thesis.
-- Why it matters now / catalyst.
-- Who may benefit and the route by which value could accrue.
+- Central investment thesis and why it matters.
+- Why now / why today: dated catalyst, what changed and whether the news is genuinely new.
+- Potential beneficiaries and causal value-transmission route.
+- Potential non-beneficiaries or groups facing headwinds, where evidence supports it.
 - Potential impact and time horizon.
-- Feasibility for a short Telugu Reel/Short.
-- Evidence and source links with dates.
-- Weaknesses, risks and what could invalidate it.
-- Duplicate/history check and whether it is genuinely new.
+- Feasibility for a 30-second Reel and 30–60-second Short.
+- Evidence, source links, dates, risks and thesis invalidation.
+- Duplicate/history check.
 
-## Mandatory eligibility filters (pass/fail)
-Reject or hold for verification if:
-- The central claim cannot be supported by credible evidence.
-- The opportunity relies on rumor, unverified social posts or anonymous claims.
-- The supposed catalyst is misrepresented, stale or already fully resolved.
-- The thesis is materially misleading, promotional, conflicted or impossible to explain responsibly.
-- Critical market, fund, IPO or company data is unavailable or stale.
-- The idea is substantially duplicate of a recent covered/rejected topic without a material new catalyst.
-- A material governance, legal, liquidity or investor-protection issue makes responsible coverage impractical.
-- The opportunity cannot be explained with meaningful risks and uncertainty.
+## Search-interest and creator-discussion scan
+Before panel evaluation, consolidate available:
+- Google Trends India interest, related queries and rising/breakout queries.
+- YouTube search-interest indicators or other accessible YouTube trend evidence.
+- Other credible search/platform signals and audience questions.
+- Current relevant public videos from Money Pars and Day Trader.
 
-Record each failed candidate and exact reason in the history; do not erase it.
+For every signal record exact query/channel, URL, geography, time window, metric or relative index, direction, date/time checked and limitations. Verify the canonical identity of Money Pars and Day Trader before attributing a video. If channel identity cannot be confirmed, state that and ask the owner for the correct channel link; do not guess. Summarize the creator's point, then independently verify it using reliable sources. If no relevant current discussion or metric is available, mark N/A and explain.
 
-## Panel round 1 — interest
-Each persona independently marks every eligible candidate:
-- Interested
-- Potentially interested
-- Not personally interested
-and gives a brief reason. “Not personally interested” is not an automatic penalty or disqualification.
+## Eligibility filters (pass/fail)
+Reject or hold for verification if the central claim lacks credible evidence, relies on rumor, has a stale/misrepresented catalyst, is materially misleading/promotional/conflicted, relies on stale critical data, duplicates prior coverage without a material new catalyst, has material unresolved governance/legal/liquidity issues, or cannot be explained with meaningful risks and uncertainty. Record rejected candidates and reasons.
 
-## Panel round 2 — weighted scoring
-All eight may score clarity, usefulness and communication quality. Category-specific appeal is scored only by relevant personas; out-of-scope personas mark N/A rather than unfairly penalizing the candidate.
-
-Use these dimensions (100 total):
-- Investment thesis quality and evidence strength: 25
+## Scoring
+Retain the existing 100-point Investment Opportunity Score:
+- Investment thesis quality and evidence: 25
 - Investor usefulness and relevance: 20
 - Catalyst significance and timeliness: 15
 - Risk/reward clarity and downside transparency: 15
-- Long-term significance / durability: 10
-- Short-form explainability and storytelling potential: 10
+- Long-term significance/durability: 10
+- Short-form explainability/storytelling: 10
 - Distinctiveness versus recent coverage: 5
 
-For each dimension provide score 1–10 and evidence/rationale. Weighted total = sum(score ÷ 10 × weight). Panel scores are subjective simulated judgments. Report per-persona scores and aggregate transparently; do not imply statistical validity.
+Also calculate an Attention & Discovery Score out of 10 from available search and creator-discussion signals. Show component scores and data confidence; N/A must remain N/A, not zero. For discovery ordering only, calculate Discovery Priority Index = 0.85 × Investment Opportunity Score + 0.15 × (Attention & Discovery Score × 10). Keep all three figures visible. This index is not a recommendation or substitute for panel judgement. Eligibility and investment quality remain decisive; popularity cannot rescue a weak thesis.
 
-## Discussion and final vote
-- Show strongest supporting arguments and strongest dissent.
-- Invite challenge on thesis, valuation, catalyst, risks, category-specific relevance and content simplification.
-- Record responses and any changed votes with reasons.
-- Final vote: Support / Oppose / Abstain.
-- Count accurately. In case of tie, one reconsideration and revote; unresolved tie goes to owner.
-- Recommend exactly one topic only if it passes filters and the panel process. If no candidate qualifies, report no eligible topic.
+## Panel evaluation
+Each of the eight simulated personas independently records interest, dimension scores, rationale and final Support / Oppose / Abstain vote. Out-of-scope category expertise is N/A. Present strongest support, strongest dissent, unresolved questions and any changed votes with reasons. Do not imply statistical validity or real-world survey evidence.
 
-## Owner approval gate
+## Daily owner presentation
 Present:
-1. One recommended topic and category.
-2. Concise thesis, why now and evidence.
-3. Panel score breakdown and vote count.
-4. Independent dissent and unresolved questions.
-5. Key risks and what would invalidate thesis.
-6. Proposed short-form angle and why it matters to Telugu Smart Investor.
-7. Explicit request: Approve this topic / Reject / Request revision.
+1. One primary short-form topic recommendation, with thesis, why now, beneficiaries, risks, Investment Opportunity Score, Attention & Discovery Score, Discovery Priority Index, panel results and evidence.
+2. One optional YouTube video topic (maximum 8 minutes). It may be the same or a different candidate. Include why it deserves a dedicated video, target viewer learning, why now, evidence, likely beneficiaries/non-beneficiaries, risks, a proposed title angle and a timed segment outline that fits within 8 minutes.
+3. Clearly distinguish which topic/format the owner is being asked to approve. The owner may approve the short-form topic, the long-form topic, both, reject or request revision.
 
-Set state to `OWNER_TOPIC_APPROVAL`. Stop. Do not begin deep research or script drafting until explicit owner approval is recorded.
+Set state to OWNER_TOPIC_APPROVAL and stop. Do not begin deep research or script drafting until the owner explicitly approves the topic and format.
