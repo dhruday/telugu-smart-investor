@@ -67,3 +67,17 @@ All approval records are stored in state/approval_log.md. No approval is inferre
 - Key caution: Brent intraday snapshots differ; the Indian crude basket and landed cost must be checked separately. Currency, freight, taxes, retail pricing, inventory and product spreads can offset benefits.
 - Owner Stage 2 approval: pending.
 - Full artifact: research/2026-12-11-crude-oil-stage-2.md.
+
+
+## Run 004 — Fresh daily opportunity discovery — 11 December 2026
+- Research cutoff: 7:14 PM IST, post-market.
+- Screened 20 leads; 3 passed eligibility and received full simulated eight-persona review.
+- Mandatory Screener.in, StockEdge and Trendlyne scans were attempted. Screener and StockEdge were partially accessible; Trendlyne's accessible momentum screen was stale (last updated 2 Dec 2026). Access limitations are documented in research/2026-12-11-platform-scan-004.md.
+- Primary Stage 1 recommendation: India's CBG scale-up under the GOBARdhan scheme, anchored by the 10 Dec Praj Industries / JK India eAgriTech proposed 100 TPD JV. Investment Opportunity Score 81.25/100; simulated panel 7 Support, 1 Oppose. Risk Manager's execution/economics objection is preserved as a material risk, not a mandatory disqualifier.
+- Optional long-form concept: same CBG theme, Long-form Content-Depth Score 9.0/10, proposed runtime 7:30–7:50, maximum 8:00.
+- Runner-up: value-added dairy manufacturing / Milky Mist, score 73.25/100; panel 5 Support, 3 Oppose. Key concerns: P/E about 133, high capex and borrowing, future capacity not current earnings.
+- Third: Gland Pharma injectable site/product approvals, score 70.75/100; panel 5 Support, 2 Oppose, 1 Abstain. Approval does not establish commercial sales contribution.
+- Attention & Discovery Score and Discovery Priority Index are N/A/not calculated because Google Trends and YouTube search-interest indicators were unavailable. Creator coverage was scanned separately.
+- Duplicate topics preserved rather than repeated: BESS (run 001), MTAR (run 002), crude oil/auto input-cost transmission (run 003).
+- Owner topic/format decision: pending. No Stage 2 research or scripts are authorized until exact topic and formats are approved.
+- Full discovery artifact: research/2026-12-11-daily-discovery-004.md.
