@@ -51,7 +51,8 @@ If the owner requests revisions, remain at the current owner gate and record the
 ## Run protocol
 1. Identify run date/time in Asia/Kolkata. For market-sensitive work, confirm market session/holiday and exact data timestamps.
 2. Read IMPROVEMENT_POINTS.md and check topic/video history for duplicates and unresolved feedback.
-3. Research candidates using current primary sources where possible. Record source title, publisher, URL, publication date, access date/time and exact claim supported.
+3. Before candidate selection, check Screener.in, StockEdge and Trendlyne as mandatory discovery inputs using research/source_registry.md; record access status, screens, checked time IST, findings/empty results, limitations and candidate IDs. Revisit relevant views for the approved topic during Stage 2.
+4. Research candidates using current primary sources where possible. Record source title, publisher, URL, publication date, access date/time and exact claim supported.
 4. Collect search-interest and creator-discussion signals where accessible; record missing data honestly and deduplicate signal families.
 5. Follow stage instructions and mandatory filters.
 6. Present panel opinions independently before discussion and final vote. Keep formal dimension scoring separate from persona votes.
