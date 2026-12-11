@@ -3,7 +3,7 @@
 - Project: Telugu Smart Investor — Investment Opportunity Intelligence Engine
 - Repository: dhruday/telugu-smart-investor
 - Branch: main
-- Active status: OWNER_TOPIC_APPROVAL
+- Active status: RESEARCH
 - Active run ID: TSI-2026-12-11-006
 - Active topic: Proposed India SiC semiconductor materials opportunity, anchored by Carborundum Universal (CUMI) and Infineon strategic/technology/customer agreements.
 - Run date: 11 December 2026
@@ -16,9 +16,10 @@
 - Preliminary Investment Opportunity Score: 84.0/100; simulated panel 5 Support, 2 Oppose, 1 Abstain.
 - Attention & Discovery Score: N/A; auditable Google Trends and YouTube search-interest indicators unavailable; Discovery Priority Index not calculated.
 - Optional long-form concept: upstream SiC semiconductor materials opportunity; Long-form Content-Depth Score 8.0/10; proposed duration 7:20–7:50.
-- Owner Stage 1 topic/format approval: Pending.
-- Next permitted stage: Stage 2 research and draft scripts only after explicit owner approval of exact topic and format(s).
-- No Stage 2 research brief, script, production assets, package, publication, scheduling or distribution is authorized yet.
+- Owner Stage 1 topic/format approval: APPROVED on 11 Dec 2026, 8:07 PM IST; exact owner wording: “Yt Short”.
+- Approved format: YouTube Short only, 30–60 seconds. Instagram Reel and long-form YouTube video are excluded.
+- Stage 2 authorization: deep research and one YouTube Short draft script only. No production, packaging, publication, scheduling or distribution is authorized.
+- Next owner gate: OWNER_RESEARCH_SCRIPT_APPROVAL after the research brief, Short script, fact-check table and second-by-second retention audit are complete.
 
 ## Superseded run
 - Run 005 — Patel Engineering / Bhutan Dorjilung hydropower L1 position: **SUPERSEDED FOR ACTIVE DISCOVERY** on 11 Dec 2026, 7:47 PM IST because it predated the mandatory seven-bucket scan. It was not factually rejected or owner-approved. Original artifacts remain unchanged; no Stage 2 work was authorized.
@@ -36,10 +37,9 @@
 - All seven opportunity categories are mandatory before topic selection.
 - Screener.in, StockEdge and Trendlyne remain mandatory discovery inputs. StockEdge High Volume and 52-Week High scans were explicitly attempted but NOT VERIFIED in this run; Trendlyne was inaccessible; Screener public pages were partially accessible.
 - Public-data value principle applies: independent research from accessible public information; no paywall bypass, copied paid content or claims of private access.
-- Stage 1 stops at OWNER_TOPIC_APPROVAL. No later stage is authorized without the required owner decision.
-- Approval log unchanged; no new owner approval was given.
+- Stage 1 approval recorded in `state/approval_log.md`; Stage 2 is authorized for the YouTube Short format only.
 
 ## Schedule
 - Daily discovery automation remains not configured; 5:00 PM IST schedule still requires explicit confirmation and successful creation.
 
-- Last updated: 2026-12-11
+- Last updated: 2026-12-11 8:07 PM IST
