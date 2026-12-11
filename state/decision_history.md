@@ -142,3 +142,11 @@ All approval records are stored in state/approval_log.md. No approval is inferre
 - Search interest: Google Trends and YouTube search volume N/A; DPI not calculated. No relevant recent owner-designated creator upload verified in the prior 7-day search.
 - YouTube Short draft runtime estimate 55 seconds; creator read-aloud/export timing remains unverified.
 - State moved to OWNER_RESEARCH_SCRIPT_APPROVAL. No production, packaging or publishing authorization is implied.
+
+
+## Run 006 — Instagram Reel format added
+- Owner instruction: “Insta reel please”.
+- Date: 11 December 2026.
+- This explicitly adds Instagram Reel (exactly 30 seconds) to the previously approved YouTube Short (30–60 seconds).
+- Stage 2 Instagram Reel script and timing/retention plan added to `research/2026-12-11-cumi-sic-stage-2.md`.
+- No Stage 3 production, recording, packaging, publishing, scheduling or distribution permission is implied.
