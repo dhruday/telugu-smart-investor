@@ -18,6 +18,13 @@ Before selecting or deeply researching opportunities, check all three owner-desi
 - Website: https://stockedge.com/
 - Use for: discovering unusual market activity, technical and price/volume scans, sector/industry trends, market breadth, stock/sector performance, corporate actions and available institutional-flow or market-statistics views. Use only features and data actually accessible in the current account/session.
 - Capture: exact scan/dashboard name, filters, universe, timeframe, metric, date/time checked, listed securities/themes, URL or reproducible navigation details, and access/data limitations.
+- **Mandatory focused scans on every discovery run:** explicitly open StockEdge's **High Volume** and **52-Week High** scans (or the closest available equivalent). Do not consider the generic market scan complete without attempting both.
+  - **High Volume scan:** prioritize unusual volume relative to the stock's own recent average/normal baseline, not raw traded volume alone. Capture relative/average volume and scan threshold if displayed, traded value, price move, delivery quantity/percentage if available, timeframe, liquidity, date/time and any visible catalyst. If the platform only exposes absolute volume, label it as such and do not call it unusual without a baseline comparison.
+  - **52-Week High scan:** capture stocks at a fresh 52-week high or within the scan's stated proximity band, distance from high, date of high, volume confirmation, price/market-cap/liquidity context, sector strength and visible catalyst. Record the platform's exact definition and filter.
+  - **Opportunity triage:** prioritize candidates that show credible volume expansion and/or a 52-week-high breakout, then check fundamentals in Screener.in and relevant ownership/estimates/technical/sector views in Trendlyne. Verify prices, volumes and corporate actions against NSE/BSE data and company filings. Investigate earnings, order wins, results, corporate actions, index inclusion, block/bulk activity, news and sector catalysts.
+  - **False-positive checks:** reject or hold thinly traded spikes, one-session news spikes without follow-through, illiquid/low-float names, upper/lower-circuit distortions, manipulation/rumour risk, deteriorating fundamentals, excessive leverage, governance concerns, promoter pledge/dilution or valuations unsupported by growth. A 52-week high can indicate strength, but also elevated valuation or crowded positioning.
+  - A stock appearing in both scans can receive higher investigation priority, but deduplicate the same price/volume event under one Signal ID. Neither scan is a buy signal or proof of future returns.
+  - If either scan is unavailable/restricted, record that status and do not fabricate candidate names or data.
 - Treat scans as idea-generation and market-context signals, not proof of fundamentals, future returns or causation. Confirm prices/volumes and corporate actions with exchange data; verify company-specific developments through official filings. Do not infer institutional activity or flow from an indicator unless its definition and source are visible.
 
 ### Trendlyne — screening, ownership, estimates and market intelligence
@@ -34,6 +41,10 @@ Before selecting or deeply researching opportunities, check all three owner-desi
 - A signal found on one platform is a lead, not a verified fact. Map every material claim to its underlying primary source or credible independent corroboration before recommendation/publication.
 - Record a platform scan summary in each run's discovery/research artifact: platform, access status, checked time IST, screen/query, relevant findings or “no relevant result”, limitations, candidate IDs generated and follow-up verification source.
 - If a platform is unavailable or subscription-restricted, state that explicitly. Do not request or store passwords, OTPs, session cookies or other credentials.
+
+
+## Independent public-data value principle
+The channel should not depend on paid creator channels or paid-tip services to discover worthwhile ideas. Build comparable usefulness through independent screening of accessible/public market data, filings, company disclosures, fund disclosures and transparent analytical methods. This does not mean claiming to reproduce proprietary paid research or guaranteeing that every paid-channel idea can be independently identified. Never bypass paywalls, use leaked/private material, copy scripts/reports or claim exclusive/private access. Explain the evidence and limitations behind every idea.
 
 ## Primary Indian sources
 - NSE: https://www.nseindia.com/
