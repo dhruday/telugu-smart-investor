@@ -21,6 +21,13 @@ Use primary central-bank, regulator, exchange, statistical-agency, company and m
 ## Secondary context
 Use reputable financial publications and specialist research for context and independent corroboration. Clearly label commentary and opinion. Avoid treating headlines, social posts or influencer claims as primary evidence.
 
+## Owner-designated Telugu creator research channels
+Use these exact owner-provided canonical handles for public-content scanning. Verify the channel handle/title before attributing a video; if the handle redirects or changes, record the observed canonical URL and flag the change.
+- Money Purse { మనీ పర్స్ } — https://www.youtube.com/@moneypurse — owner-provided URL; verified public channel identity. Scan recent investment, stock, mutual-fund, sector and macro explainers relevant to the day's candidates.
+- DAY TRADER తెలుగు — https://www.youtube.com/@daytradertelugu — owner-provided URL; verified public channel identity. Scan recent investment, stock-market, personal-finance and macro explainers relevant to the day's candidates.
+
+For each relevant upload record video title, direct video URL, publication date, observed channel name/handle, topic/angle, key discussion point and independent fact-check result. Use these channels to discover audience-facing questions and content saturation, not as primary evidence for investment claims. Do not copy scripts, thumbnails or creative execution.
+
 ## Required citation metadata per claim
 - Claim ID and exact claim.
 - Source title and publisher.
