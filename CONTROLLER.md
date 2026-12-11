@@ -28,6 +28,20 @@ Never infer prior approval from chat context. Verify it in state/approval_log.md
 - FINAL_QC → stages/STAGE_05_FINAL_QC_AND_RECORDS.md
 - COMPLETED → do not repeat completed work; start a new run only through a fresh discovery record.
 
+## Approval-state transition contract
+
+Every state transition requires an explicit owner decision for the exact topic, format(s) and artifact version, recorded in both state/approval_log.md and state/current_run.md. An approval never authorizes a later stage than the next transition below.
+
+| Current state / gate | Required owner approval | Next state | Authorized work |
+|---|---|---|---|
+| OWNER_TOPIC_APPROVAL | Exact topic and format(s) selected | RESEARCH | Stage 2 research and draft scripts for approved formats only |
+| OWNER_RESEARCH_SCRIPT_APPROVAL | Exact research/script artifact(s) approved | PRODUCTION | Stage 3 planning for approved formats only |
+| OWNER_CREATIVE_APPROVAL | Exact storyboard/creative assets approved | PACKAGING | Stage 4 packaging for approved formats only |
+| OWNER_FINAL_APPROVAL | Exact final package/version approved | FINAL_QC | Stage 5 checks and record keeping only |
+| FINAL_QC | QC passes and records are verified | COMPLETED | Close run; publishing remains separately unauthorized |
+
+If the owner requests revisions, remain at the current owner gate and record the revision request; do not advance. If approval scope is ambiguous, includes conflicting formats, or references an outdated artifact version, remain at the gate and ask for clarification. If a material fact changes after approval, freeze the affected artifact and return it to the appropriate research or owner gate. Never change the active run state solely because a framework document was updated.
+
 ## Run protocol
 1. Identify run date/time in Asia/Kolkata. For market-sensitive work, confirm market session/holiday and exact data timestamps.
 2. Read IMPROVEMENT_POINTS.md and check topic/video history for duplicates and unresolved feedback.
@@ -40,6 +54,13 @@ Never infer prior approval from chat context. Verify it in state/approval_log.md
 9. At each later gate, stop again until explicit approval.
 10. Update GitHub only when authorized by the stage. Fetch latest content before edits, preserve existing material and verify readback.
 11. Never publish, schedule posts, trade, place orders or distribute externally without separate explicit authorization and supported capability.
+
+## State update checklist
+For every approved transition, update in one coordinated record-keeping operation:
+1. Append the exact owner wording, date/time IST, topic, format(s), artifact path/version and scope to state/approval_log.md.
+2. Update state/current_run.md with the new state, approved artifact version, formats authorized, next permitted stage and any unresolved conditions.
+3. Update state/decision_history.md and state/project_history.csv when the decision changes candidate selection or run status.
+4. Read back all changed files and verify they agree. If any write or verification fails, report the inconsistency and do not proceed to the next stage.
 
 ## Approval language
 Accept clear statements such as “Approved”, “Proceed with this topic”, or an unambiguous instruction naming the artifact and next stage. If multiple topic/format proposals are presented, approval must identify the selected one. Silence or ambiguous comments are not approval.
