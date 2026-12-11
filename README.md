@@ -31,6 +31,16 @@ Use PANEL.md for deterministic investment-score aggregation and attention-score 
 - Where available, use video analytics (retention, average view duration, viewed-vs-swiped-away, CTR and views) alongside owner feedback.
 - Run a time-coded, second-by-second script audit before approval.
 
+## Six-stage workflow
+1. Discovery and topic approval.
+2. Deep research and script approval.
+3. Production and creative approval.
+4. Packaging and final-package approval.
+5. Final export QC and records.
+6. Separately authorized publishing, publication verification and post-publication monitoring.
+
+Research approval, content approval and publication authorization are distinct. Stage 5 completion does not authorize uploading or scheduling. Publication requires an exact platform/account/export-specific owner authorization recorded in state/publication_log.md. If no supported publishing capability is available, the owner performs the upload using the verified checklist; the assistant must not imply it has published.
+
 ## Operating schedule
 Target trigger: 5:00 PM Asia/Kolkata (IST), after the Indian cash-market close and a post-close information window. Not active until explicitly confirmed and successfully scheduled.
 
@@ -41,8 +51,8 @@ The owner approves each topic and each subsequent stage. The optional long-form 
 - CONTROLLER.md: read-first routing and run protocol.
 - PROJECT_RULES.md: non-negotiable requirements.
 - PANEL.md: eight simulated personas and voting protocol.
-- stages/: stage-specific instructions and approval gates.
-- state/: current run, decision history, project history and approval log.
+- stages/: stage-specific instructions and approval gates, including publishing.
+- state/: current run, decision history, project history, approval log and publication log.
 - research/: source standards and candidate records.
 - content/: approved scripts and creative deliverables.
 - IMPROVEMENT_POINTS.md: permanent owner-feedback log and next-video requirements.
@@ -55,7 +65,7 @@ The owner approves each topic and each subsequent stage. The optional long-form 
 5. Fetch latest GitHub file versions before edits and verify important writes by readback.
 
 ## Financial-content boundary
-Educational investment research and content preparation only; not personalized investment advice. Separate facts, estimates, interpretations and scenarios. Never promise returns, manufacture catalysts or tell viewers a security is personally suitable for them. Include material risks, invalidation conditions, time horizon and relevant disclosures.
+Educational investment research and content preparation only; not personalized investment advice. Separate facts, estimates, interpretations and scenarios. Never promise returns or tell viewers a security is personally suitable for them. Include material risks, invalidation conditions, time horizon and relevant disclosures.
 
 ## Setup status
 Repository: dhruday/telugu-smart-investor; default branch: main. Daily scheduling remains inactive pending explicit confirmation of 5:00 PM IST.
