@@ -4,19 +4,41 @@
 - Repository: dhruday/telugu-smart-investor
 - Branch: main
 - Active status: OWNER_TOPIC_APPROVAL
-- Active run ID: TSI-2026-12-11-004
-- Active topic: India's Compressed Biogas (CBG) scale-up — GOBARdhan policy framework and the proposed Praj Industries / JK India eAgriTech 100 TPD JV.
+- Active run ID: TSI-2026-12-11-005
+- Active topic: Patel Engineering / Bhutan's 1,125 MW Dorjilung hydropower project — ₹4,534 crore L1 position for three packages; final award and allocation remain pending.
 - Run date: 11 December 2026
-- Research cutoff: 11 December 2026, 7:14 PM IST (post-market)
-- Stage 1 artifact: research/2026-12-11-daily-discovery-004.md
-- Mandatory platform scan: research/2026-12-11-platform-scan-004.md
-- Discovery pool: 20 leads screened; 3 passed eligibility and received full simulated eight-persona review.
-- Primary recommendation: CBG scale-up, Investment Opportunity Score 81.25/100; panel 7 Support, 1 Oppose.
-- Optional long-form concept: same CBG theme, Long-form Content-Depth Score 9.0/10, maximum 8 minutes.
+- Research cutoff: 11 December 2026, 7:30 PM IST (post-market)
+- Stage 1 artifact: research/2026-12-11-daily-discovery-005.md
+- Mandatory platform scan: research/2026-12-11-platform-scan-005.md
+- Discovery pool: 20 leads screened; 1 passed eligibility and received full simulated eight-persona review; 2 held for further verification.
+- Primary recommendation: Patel Engineering / Dorjilung hydropower L1 opportunity, Investment Opportunity Score 79.75/100; panel 5 Support, 2 Oppose, 1 Abstain.
+- Optional long-form concept: same hydropower theme, Long-form Content-Depth Score 8.0/10, proposed duration 7:20–7:50, maximum 8 minutes.
 - Attention & Discovery Score: N/A because verifiable Google Trends and YouTube search-interest data were unavailable; Discovery Priority Index not calculated.
 - Owner Stage 1 topic/format approval: Pending.
-- Next permitted stage: Stage 2 research and scripts only after explicit owner approval of the exact format(s).
+- Next permitted stage: Stage 2 research and scripts only after explicit owner approval of the exact topic and format(s).
 - No Stage 2 research brief, script, production assets, package, publication, scheduling or distribution is authorized yet.
+
+## Archived run
+- Run 004 — India's CBG scale-up / proposed Praj Industries–JK India eAgriTech JV: archived at owner request on 11 Dec 2026, 7:30 PM IST. Stage 1 approval had been pending. Original research and platform-scan artifacts remain unchanged. Archive note: archive/TSI-2026-12-11-004.md.
+- Archiving changed only the active-work pointer. It did not delete, approve or rewrite run 004.
+
+## Preserved pending runs — not cancelled or approved
+- Run 003 — Crude oil macro opportunity: Stage 2 artifact research/2026-12-11-crude-oil-stage-2.md; owner Stage 2 approval remains pending. Preserved and paused.
+- Run 002 — MTAR Technologies: Stage 2 artifact research/2026-12-11-mtar-stage-2.md; owner Stage 2 approval remains pending. Preserved and paused.
+- Run 001 — BESS: Stages 1–4 owner approvals remain preserved; Stage 5 creator-side exact 30-second Reel timing and export QC remain outstanding.
+
+## Project configuration and governance
+- Daily discovery proposes one primary short-form topic and one optional YouTube video concept (maximum 8 minutes).
+- Long-form suitability is scored separately from investment merit and audience attention.
+- Screener.in, StockEdge and Trendlyne remain mandatory discovery inputs. StockEdge High Volume and 52-Week High scans must be explicitly checked; access restrictions must be reported honestly.
+- Public-data value principle applies: independent research from accessible public information; no paywall bypass, copied paid content or claims of private access.
+- All active improvement lessons and the complete eight-persona scoring/voting protocol were applied to run 005.
+- Historical workflow notes below are retained as project history; this active-state header and archive record govern current routing.
+
+## Schedule
+- Daily automation remains not configured; 5:00 PM IST schedule still requires explicit confirmation and successful creation.
+
+- Last updated: 2026-12-11
 
 ## Preserved pending runs — not cancelled or approved
 - Run 003 — Crude oil macro opportunity: Stage 2 artifact research/2026-12-11-crude-oil-stage-2.md; owner Stage 2 approval remains pending. It remains preserved and paused while this fresh discovery is reviewed.
