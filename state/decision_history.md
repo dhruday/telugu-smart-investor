@@ -3,7 +3,7 @@
 ## Project configuration decisions
 - Project: Telugu Smart Investor — Investment Opportunity Intelligence Engine.
 - Scope: all seven approved categories (Indian equities/stocks; mutual funds/categories; emerging sectors/industries; long-term themes; macro developments; IPOs/emerging opportunities; global developments affecting Indian markets).
-- Primary objective: investment opportunity research and intelligent topic discovery.
+- Primary objective: investment opportunity research and intelligent content-topic discovery.
 - Daily discovery target: 16–20 credible candidates, subject to evidence quality; never pad.
 - Evaluation: eight permanent simulated personas, independent opinions/votes, discussion, transparent scoring and dissent.
 - Selection: exactly one winning recommendation for owner approval; no eligible candidate is an acceptable outcome.
@@ -14,5 +14,15 @@
 - Repository: `dhruday/telugu-smart-investor`, branch `main`.
 - Target schedule: 5:00 PM IST, pending explicit confirmation and successful automation setup.
 
+## Manual run — TSI-2026-12-11-001
+- Date/time: 11 December 2026; research cutoff 5:38 PM IST.
+- Stage 1 result: eight candidates screened; three finalists evaluated. Candidate target of 16–20 was not met; no weak candidates were added to fill the quota.
+- Winner recommended: grid-scale battery energy storage paired with utility solar, anchored by NLC India Renewables' 1,000 MW solar + 660 MW / 2,640 MWh BESS award.
+- Weighted score: 86.15 / 100.
+- Simulated panel vote: 7 Support, 0 Oppose, 1 Abstain.
+- Dissent: project economics, tariff, storage utilization, battery degradation, financing, execution and parent-company return attribution remain to be verified.
+- Owner decision: pending. No Stage 2 work authorized yet.
+- Full evidence pack: `runs/2026-12-11-run-001.md`.
+
 ## Owner approvals
-No stage-level approvals recorded yet.
+No stage-level owner approvals recorded yet.
