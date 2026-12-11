@@ -82,7 +82,7 @@ Fetch latest versions before every edit. Update only relevant files:
 - state/decision_history.md: winning topic, panel votes, dissent and owner decision.
 - state/project_history.csv: selected topic and status; retain rejected candidates and reasons. Append format_proposed, format_created, format_published, video_url, publication_date, content_angle, reused_topic and new_catalyst fields; preserve all existing rows and values.
 - state/publication_log.md: separate platform-specific publication permission and outcome.
-- The run's asset register: full provenance and rights for all production assets.
+- Create a per-run copy of `research/ASSET_REGISTER_TEMPLATE.md` under the dated content folder; maintain full provenance and rights for all production assets.
 - IMPROVEMENT_POINTS.md: owner feedback, analytics context, actions and next-video checks. Do not write to the obsolete DAILY_IMPROVEMENTS.md as the active feedback log.
 - Save approved deliverables under content/ using a dated run folder.
 
