@@ -1,148 +1,88 @@
 # IMPROVEMENT_POINTS.md
 ## Permanent video-quality and research improvement log
 
-**Purpose:** Capture owner feedback after each published or completed video, convert it into practical rules, and apply those rules to the next video. This file is a persistent learning loop for both the research process and the creator's delivery.
+**Purpose:** Convert owner feedback and available performance analytics into specific improvements for the next video. This file is mandatory reading before every discovery, research, script or production run.
 
-**Core rule:** Before preparing every new video, read this file from top to bottom. Treat active points as mandatory checks. Do not repeat a previously identified issue. If an issue cannot be fully fixed for a valid reason, record the reason and the mitigation.
-
----
+**Core rule:** Read the active lessons before starting. Do not repeat an issue marked Active. After each owner review, append feedback, identify root cause, define a measurable next-video action and verify whether it was applied.
 
 ## 1. Permanent content principles
 
-These are standing requirements for every video unless the owner explicitly changes them.
-
 ### 1.1 Every second must teach or engage
-- Every second must deliver at least one of: a useful fact, a clear explanation, a meaningful comparison, a visual proof point, a curiosity gap, a consequence, or a transition that makes the next point worth watching.
-- Remove filler, repeated context, greetings, slow introductions, and empty pauses.
-- Do not confuse fast pacing with useful information. Each line must earn its place.
-- Use simple Telugu-English phrasing and explain technical terms immediately.
-- Use on-screen text, numbers, charts, examples, or visual changes to reinforce the spoken point.
-- If a second adds neither learning nor engagement, tighten or remove it.
+Every second must deliver a useful fact, explanation, comparison, visual proof point, curiosity gap, consequence or meaningful transition. Remove filler, repeated context, greetings and empty pauses. Use plain Telugu-English. If a second adds neither learning nor engagement, rewrite or remove it.
 
-### 1.2 Strong retention from opening to ending
-- The first 1–3 seconds must stop the scroll with a specific, credible curiosity hook.
-- The first 5 seconds must establish why the viewer should care.
-- Build a clear sequence: hook → context → insight → evidence → implication → verdict.
-- Introduce new information, a question, contrast, or visual change throughout the video. Avoid repeating the same idea in different words.
-- Create an honest reason to stay until the end, such as a final verdict, beneficiary/non-beneficiary split, key risk, or thesis invalidation.
-- Do not use misleading cliffhangers or hide essential context just to manufacture retention.
-- Keep Instagram Reels strictly to 30 seconds and YouTube Shorts to 30–60 seconds, unless the owner changes the format.
+### 1.2 Retention from opening to ending
+- First 1–3 seconds: specific, credible, curiosity-driven hook.
+- First 5 seconds: make the viewer understand why they should care.
+- Progression: hook → context → mechanism → evidence → implication → beneficiary map → risk → verdict.
+- Introduce meaningful new information, contrast, question or visual change throughout.
+- Give viewers an honest reason to stay for the final verdict.
+- Never manufacture a misleading cliffhanger or hide essential context.
+- Reel exactly 30 seconds; Short 30–60 seconds; approved YouTube video maximum 8 minutes.
 
-### 1.3 Give a clear verdict
-Every video must end with a concise, evidence-based verdict. Avoid ending with a vague summary or only asking viewers what they think.
+### 1.3 Clear verdict and viewer learning
+End with an evidence-based verdict: opportunity, early signal, watchlist theme or mostly noise; what conditions matter; key risk; and what to monitor next. The viewer must leave with at least one concrete new insight. Do not turn education into a personalized buy/sell recommendation.
 
-The verdict should answer, where relevant:
-- What is actually happening?
-- Is this a meaningful investment opportunity, an early signal, a watchlist theme, or mostly noise?
-- Who may benefit, and under what conditions?
-- What is the main risk or what could invalidate the thesis?
-- What should an informed viewer watch next?
+### 1.4 Beneficiary and non-beneficiary map
+Where evidence supports it, show potential direct and indirect beneficiaries, non-beneficiaries or groups facing headwinds, and why. Verify company exposure, revenue linkage, announcements and materiality. If evidence is weak, say so rather than forcing stock names. A theme beneficiary is not automatically an attractively valued stock.
 
-Use calibrated language. Do not present a watchlist idea as a buy recommendation or imply guaranteed returns.
+## 2. Mandatory research improvements
 
-### 1.4 Show who benefits and who may not
-Where the topic supports it, end with a clear beneficiary map:
-- **Potential beneficiaries:** relevant listed companies, sectors, mutual fund categories, or market segments, with a short reason for each.
-- **Potential non-beneficiaries / at-risk groups:** companies, sectors, or segments that may face headwinds, with the reason.
-- **Indirect or uncertain impact:** label cases where the connection is weak, conditional, or not yet supported by evidence.
+### 2.1 Why now? Why today?
+For every candidate, explain what changed, the dated catalyst, why timing matters, whether the story is recycled or stale, and what would make the opportunity stale. No invented urgency.
 
-Distinguish direct beneficiaries from indirect beneficiaries. Do not force stock names into a video when evidence is insufficient. Verify company exposure, revenue linkage, announcements, and materiality before naming a stock. Make clear that being a beneficiary of a theme does not automatically make a stock attractive at its current valuation.
+### 2.2 Search-interest signals
+Consolidate Google Trends, available YouTube search-interest indicators, related/rising queries and other credible platform/search signals. Record exact query, geography, time window, metric/index, direction, date/time, source link and limitations. Do not invent search volume or claim access to unavailable private data. Attention is not investment merit.
 
-### 1.5 Topic-specific learning outcome
-A viewer should leave every video knowing at least one concrete new thing: a mechanism, relationship, risk, comparison, catalyst, valuation insight, or practical framework. State the central learning outcome clearly in the script and check that the video actually delivers it.
+### 2.3 Money Pars and Day Trader scan
+Review relevant current public videos/discussions from Money Pars and Day Trader. Verify each channel's canonical identity before attributing content. If identity is ambiguous, ask the owner for channel links rather than guessing. Record title, channel URL, video URL, publication date, key point, investment theme, what is new, independent verification and relevance. If no relevant discussion is found, record that fact. Never copy scripts, thumbnails or creative execution.
 
----
+### 2.4 Separate scoring
+Show:
+- Investment Opportunity Score: existing 100-point panel score.
+- Attention & Discovery Score: 0–10, based only on available search/discussion evidence.
+- Discovery Priority Index: 85% Investment Opportunity Score + 15% Attention score converted to 100.
 
-## 2. Research improvements required before panel evaluation
+The index orders discovery attention only. Eligibility, evidence, investment quality, risk review and owner approval remain decisive. High popularity cannot rescue a weak thesis. Mark unavailable components N/A and explain confidence; never silently score missing data as zero.
 
-### 2.1 The “Why now? Why today?” test
-Every candidate opportunity must answer:
-- Why is this relevant now rather than six months ago or six months from now?
-- What changed recently: data, policy, earnings, price/volume, regulation, technology, flows, capacity, supply/demand, or a company announcement?
-- What is the dated catalyst or trigger?
-- Is the development genuinely new, or is it an old story being recycled?
-- What evidence shows that the timing matters to investors?
-- What would make the opportunity stale?
+## 3. Mandatory script audit
+Before script approval:
+- [ ] Strong accurate hook in first 1–3 seconds; relevance clear within 5 seconds.
+- [ ] Every second teaches, proves, engages or transitions meaningfully.
+- [ ] One central insight is explained in plain Telugu-English.
+- [ ] “Why now?” is supported by a dated catalyst.
+- [ ] Concrete example, comparison, number or visual proof appears where useful.
+- [ ] Risks and thesis invalidation are not hidden.
+- [ ] Clear verdict and viewer takeaway are delivered.
+- [ ] Beneficiary/non-beneficiary impact is explained where supported.
+- [ ] Original, topic-linked Like + Subscribe CTA; no copied film dialogue.
+- [ ] Runtime fits approved format.
+- [ ] Material claims are source-checked.
 
-A candidate without a credible, dated “why now?” explanation should receive a lower score or be rejected. Do not invent urgency.
+**Second-by-second audit is mandatory:** For every second, record time, spoken message, learning/evidence, visual or engagement device, and reason to continue. Identify dead, repetitive, confusing or overloaded seconds and revise them. A broad segment outline is not sufficient.
 
-### 2.2 Consolidated search and attention-trend signals
-Collect available search and audience-interest signals in one place before final topic selection. Use sources such as:
-- Google Trends: India interest over time, regional interest where useful, related queries, and rising/breakout queries.
-- YouTube search trends and available YouTube search-interest indicators.
-- Search suggestions and related search queries, where accessible and reproducible.
-- Relevant platform trend signals and audience questions, where reliable.
-- News/search volume as supporting context, not as a substitute for investment evidence.
+## 4. Video analytics feedback
+When the owner provides analytics, capture:
+- Platform, video title/link, publish date and upload age.
+- Measurement date and time window.
+- Views and impressions.
+- CTR where the platform provides it and it is relevant.
+- Average view duration and average percentage viewed.
+- Retention curve and major drop-off/rewatch points.
+- Viewed-vs-swiped-away for Shorts where available.
+- Likes, comments, shares and subscribers gained.
 
-For each signal, record:
-- Platform/source and exact query or topic.
-- Geography and time window.
-- Current direction: rising, stable, falling, or insufficient data.
-- Relative score/index or other metric, if available.
-- Date checked and source link.
-- Limitations (for example, relative index rather than absolute search volume).
+Do not compare different formats or unequal measurement windows without caveats. Analytics are diagnostic signals, not proof of causation. If analytics are unavailable, mark N/A and continue using owner feedback.
 
-Do not fabricate search volume or claim access to unavailable private platform data. Search popularity measures attention, not investment merit.
+## 5. Owner feedback history
 
-### 2.3 Daily creator and competitor discussion scan
-During daily discovery, review relevant public videos/discussions from **Money Pars** and **Day Trader** for the current day, where accessible and clearly attributable.
-
-Capture:
-- Video title, creator/channel, publication date, and link.
-- Main point or question they are discussing.
-- The underlying investment theme, asset, sector, stock, fund, or macro factor.
-- What is new or useful in their discussion.
-- Whether the point is already widely covered or offers a distinct angle.
-- Evidence to independently verify the claim.
-- Potential relevance to Telugu Smart Investor's investment-opportunity focus.
-
-Do not copy their script, thumbnail, framing, or proprietary presentation. Use this scan to identify audience-relevant questions, overlooked implications, contrasting evidence, and opportunities for independent analysis. If no relevant video is available that day, record “No relevant discussion found” rather than inventing one.
-
-### 2.4 Add trend and discussion signals to the candidate score
-Before panel evaluation, score the following as an explicit **Attention & Discovery Signals** component:
-
-| Signal | Score | What to assess |
-|---|---:|---|
-| Google Trends | 0–5 | Search interest direction, related/rising queries, India relevance |
-| YouTube search interest | 0–5 | Evidence of growing viewer search interest; note data limitations |
-| Other search/platform signals | 0–5 | Corroborating interest from reliable, accessible sources |
-| Money Pars discussion relevance | 0–5 | Whether a current discussion reveals a relevant question or catalyst |
-| Day Trader discussion relevance | 0–5 | Whether a current discussion reveals a relevant question or catalyst |
-
-**Attention & Discovery score:** Convert the available signal scores into a normalized score out of 10. Record missing signals as “N/A”; do not treat missing data as zero or fabricate a score. Explain the calculation and confidence level.
-
-Use this score as an additional, visible input to the panel—not as proof that an investment opportunity is good. The existing investment-quality assessment remains decisive. A highly searched topic with a weak thesis must not outrank a well-supported opportunity merely because it is popular.
-
----
-
-## 3. Script and editing quality checklist
-
-Before marking a script ready:
-- [ ] The opening hook is specific, credible, and curiosity-driven.
-- [ ] The viewer understands why the topic matters within the first 5 seconds.
-- [ ] Every line adds learning, evidence, consequence, or engagement.
-- [ ] The story progresses logically and does not repeat itself.
-- [ ] The script explains the key mechanism in plain Telugu-English.
-- [ ] At least one concrete example, comparison, number, or visual proof point is included where appropriate.
-- [ ] The “why now?” catalyst is clear and dated.
-- [ ] The main risk and thesis invalidation are not hidden.
-- [ ] A clear verdict is delivered near the end.
-- [ ] Potential beneficiaries and non-beneficiaries are identified where evidence supports them.
-- [ ] The final seconds deliver useful closure, not a rushed disclaimer or unrelated CTA.
-- [ ] The Like + Subscribe CTA is brief, original, topic-connected, and does not copy copyrighted movie dialogue.
-- [ ] Runtime matches the platform requirement.
-- [ ] All material factual and financial claims are verified and sources are retained.
-
-## 4. Post-video owner feedback log
-
-After each video, append a dated entry below. Preserve the owner's wording where useful, then convert each point into a specific action that can be checked in the next video.
+Append one entry after every owner review. Preserve the owner's meaning and convert it into a checkable action.
 
 ### Feedback entry template
-
 #### Video: [topic/title]
 - Date reviewed:
-- Platform and final runtime:
-- Owner's feedback (verbatim or faithful summary):
+- Platform, URL and final runtime:
+- Owner feedback:
+- Analytics snapshot and measurement window (or N/A):
 - What worked:
 - What did not work:
 - Root cause:
@@ -153,43 +93,32 @@ After each video, append a dated entry below. Preserve the owner's wording where
 - Next-video check: Pass / Fail / Not applicable
 
 ### Feedback history
-_No owner video-review feedback has been logged yet. Add the first entry after the next video review._
+_No owner video-review feedback has been logged yet._
 
----
+## 6. Active lessons carried into every next video
 
-## 5. Active lessons carried into the next video
-
-This section is the operational checklist distilled from feedback history. Update it whenever new owner feedback is received.
-
-### Active mandatory lessons
 1. Every second must teach something or actively sustain engagement; remove filler.
-2. Maintain retention from the first second to the final verdict, with a meaningful progression of information.
-3. End with a clear, evidence-based verdict.
-4. Show potential beneficiaries and non-beneficiaries, including why, where the evidence supports naming them.
-5. Research must explicitly answer “Why now? Why today?”
-6. Consolidate Google Trends, YouTube search-interest, and other available search signals; expose their score and data limitations before panel evaluation.
-7. Scan current-day Money Pars and Day Trader discussions, record relevant points with links, and independently verify them.
-8. Read all new owner feedback before starting the next script; convert it into explicit checks and do not repeat the same issue.
+2. Maintain retention from first second to final verdict.
+3. End with a clear, evidence-based verdict and a concrete viewer learning outcome.
+4. Show potential beneficiaries and non-beneficiaries where evidence supports them.
+5. Answer “Why now? Why today?” with a dated catalyst.
+6. Consolidate available Google Trends, YouTube search-interest and other search signals; disclose limitations.
+7. Scan relevant current Money Pars and Day Trader discussions, verify channel identity and independently check claims.
+8. Complete the second-by-second script audit and remove dead seconds.
+9. Use owner feedback and available analytics to identify one or more measurable improvements.
+10. Read this file before every new video and verify all active lessons before approval.
+11. For an approved YouTube long-form video, keep runtime at or below 8 minutes and ensure the topic has enough substance; do not pad.
 
-### Applying feedback
-- At the start of each new run, read this file and copy applicable active lessons into the run's pre-production checklist.
-- After the owner reviews a completed video, append their feedback here before the next video is developed.
-- Update the active lessons so the next run can apply the feedback without relying on memory or chat history.
-- Mark a lesson “Applied” only after the next video has been checked against it.
-- Do not delete older feedback. If a lesson is retired or superseded, retain the history and explain why.
-- If two feedback points conflict, ask the owner or follow the more recent explicit instruction; do not silently discard either.
+## 7. Applying feedback
+- At the start of every run, copy applicable active lessons into that run's checklist.
+- After owner review, append feedback and analytics context before developing the next video.
+- Convert each issue into a root cause, action, priority and verification method.
+- Mark a lesson Applied only after the next video passes its check.
+- Preserve historical entries; do not delete old feedback.
+- If instructions conflict, follow the latest explicit owner instruction or ask for clarification.
+- If an active issue cannot be fixed, explain why and record a mitigation.
 
----
+## 8. Research integrity
+Trend scores measure attention, not returns. Creator discussions are discovery inputs, not authoritative evidence. Independently verify claims with primary sources where possible. Date-stamp data, separate fact from interpretation and estimate, disclose missing information, preserve downside risks and thesis invalidation. Never name a stock solely because another creator mentioned it.
 
-## 6. Research integrity and scoring safeguards
-- Trend scores measure attention, not expected returns or probability of success.
-- Creator discussions are idea-discovery inputs, not authoritative evidence.
-- Independently verify claims using primary sources where possible: company filings, NSE/BSE disclosures, SEBI, RBI, AMFI, government releases, earnings materials, and credible data providers.
-- Date-stamp every time-sensitive data point.
-- Separate fact, interpretation, estimate, and uncertainty.
-- Clearly disclose when data is unavailable or incomplete.
-- Do not name beneficiaries solely because another creator mentioned them.
-- Never imply a stock is a buy merely because its sector or theme may benefit.
-- Preserve balanced analysis, downside risks, and thesis invalidation conditions.
-
-**Owner approval remains mandatory:** This file improves research and content quality; it does not authorize automatic topic approval, investment recommendations, publication, or distribution.
+**Owner approval remains mandatory.** This file does not authorize topic approval, investment execution, publication or distribution.
