@@ -13,6 +13,8 @@ Record explicit owner approvals only. Each entry identifies the run, artifact/ve
 
 | 11 Dec 2026, 8:07 PM IST | TSI-2026-12-11-006 | Stage 1 — Topic and format selection | CUMI–Infineon proposed India SiC semiconductor materials opportunity | Stage 1 discovery artifact `research/2026-12-11-daily-discovery-006.md`; approved scope: YouTube Short | “Yt Short” (after prior assistant clarification of formats) | Authorizes Stage 2 deep research and one YouTube Short script (30–60 seconds) only. Instagram Reel and long-form YouTube video are excluded. No production, packaging, publication, scheduling or distribution approval. | RESEARCH |
 
+| 11 Dec 2026 | TSI-2026-12-11-006 | Stage 1 — Format-scope amendment | CUMI–Infineon proposed India SiC semiconductor materials opportunity | `research/2026-12-11-cumi-sic-stage-2.md` (Instagram Reel addition) | “Insta reel please” | Adds an Instagram Reel (exactly 30 seconds) to the previously approved YouTube Short (30–60 seconds). Authorizes Stage 2 script preparation for the Instagram Reel only. No production, packaging, publication, scheduling or distribution approval. | OWNER_RESEARCH_SCRIPT_APPROVAL |
+
 ## Stage 5 QC note — prior BESS run
 Primary-source checks passed for the 236 GWh BESS planning projection, the ₹14,500 crore VGF composition and the NLC project award. The Instagram Reel's exact 30-second duration remains unverified because no spoken recording/export was supplied. The BESS run is not marked completed until creator-side timing and remaining export checks are confirmed.
 
