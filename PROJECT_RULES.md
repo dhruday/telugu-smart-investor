@@ -25,9 +25,17 @@ Keep these measures separate and visible:
 
 A high attention or content-depth score cannot rescue a weak investment thesis. Mark unavailable signals N/A; never fabricate or silently score missing data as zero.
 
+## Deterministic scoring and attention methodology
+Use the exact evaluator assignments, 0–5 dimension ratings, weighted conversion and N/A substitution rules in PANEL.md for the Investment Opportunity Score. Report the seven dimension scores and evidence. Panel votes are independent qualitative judgments and do not alter the score.
+
+Use the four-component Attention & Discovery Score rubric in PANEL.md, including its 7-day default window, evidence metadata, N/A rescaling, coverage and confidence. If both Google Trends and YouTube discovery indicators are unavailable, mark Attention N/A and omit Discovery Priority Index. Creator uploads/views are not search-volume proxies. Do not compare differently covered scores without qualification.
+
 ## Evidence standards
 Prefer primary sources: NSE, BSE, SEBI, AMFI, RBI, official government/regulator releases, company filings, investor presentations, audited reports, IPO offer documents and official data. Use credible financial journalism as secondary context.
 For important claims record source URL, publisher, title, publication date, access date/time and what it verifies. Distinguish facts, estimates, forecasts, opinions and simulated panel judgments. Timestamp market, valuation, fund and IPO data. Cross-check material claims where practicable. State uncertainty and conflicts. Never invent analyst targets, flows, returns, trends, feedback or catalysts.
+
+## Analytics diagnosis
+Use same-format videos and comparable upload-age windows. Diagnose reach, CTR or viewed-vs-swiped-away, opening retention, mid-video drop-offs and engagement/conversion separately. Record a hypothesis, evidence, next-video test and verification metric; do not claim causation or apply universal benchmarks without a channel-specific baseline.
 
 ## Financial responsibility
 Educational content only; not personalized financial advice. No guaranteed-return language, urgency manipulation or unsupported price predictions. Explain downside, volatility, liquidity, valuation, concentration, regulatory, execution and time-horizon risks as relevant. Include thesis invalidation. Do not confuse a good company with an attractive price. Disclose sponsorship, affiliate relationships or conflicts if present.
