@@ -1,18 +1,22 @@
 # Current Weekend Track State
 
-- Active run: TSI-2026-12-12-WEEKEND-012
+- Active run: TSI-2026-12-12-WEEKEND-013
 - Date: 12 December 2026
 - Track: WEEKEND_INVESTMENT_OPPORTUNITY_DISCOVERY
-- Status: STAGE_2_DEEP_DIVE_AND_SCRIPT_READY_FOR_OWNER_REVIEW
-- Approved topic: AI growth beyond chips — India's data-centre power infrastructure
-- Theme verdict: credible long-term opportunity to research across transformers, power distribution, switchgear and backup power; not an automatic buy signal.
-- Featured research examples: Hitachi Energy India (data-centre order contribution disclosed); ABB India / ABB data-centre power solutions (product-market link; India listed-subsidiary revenue contribution not quantified); Quality Power Electrical Equipments (QPOWER; data centres listed as end market; revenue contribution not quantified).
-- Separate company-name graphic: prepared for editor use; labels clearly distinguish evidence strength. No price targets or buy arrows.
-- Script: 40-second conversational Telugu-English draft, first-listen simplicity, 3–5-second retention beats, explicit theme verdict, relevant tax note and topic-linked CTA.
-- Tax note: Income Tax Department guidance cited for listed-equity STCG/LTCG, STT and surcharge/cess caveats; date-stamped 12 Dec 2026.
-- Research report: research/2026-12-12-ai-data-centre-power-deep-dive-012.md
-- Permanent improvements updated: IMPROVEMENT_POINTS.md section 2.10 — plain-language first-listen test, tax note, strong first 3–4 seconds, retention refresh every 3–5 seconds, named-stock visual and clear final verdict.
-- Outstanding: full valuation checks; StockEdge High Volume / 52-Week High; Screener.in; Trendlyne; exact data-centre revenue share for ABB India and Quality Power; X/Twitter scan.
-- X/Twitter buzz: NOT VERIFIED. No social-trend claim made.
-- Owner approval boundary: script and editor graphic are drafts for review. No publication, upload, scheduling or distribution performed or authorized.
-- Previous run TSI-2026-12-12-WEEKEND-011 retained as historical.
+- Status: STAGE_2_ORIGINAL_PRIMARY_SOURCE_DISCOVERY_READY_FOR_OWNER_REVIEW
+- Topic: The disclosed supplier behind Vertiv Energy — Reliance Jio AI Factory, Jamnagar, and the cash-flow warning in the same company filing.
+- Featured company: Parth Electricals & Engineering Ltd. (NSE: PARTH), one-company case study.
+- Differentiated insight: Company-filed presentation identifies the project and a December 2026 delivery target; same presentation reports H1 FY27 operating cash flow of -₹6.45 crore and a 92-day cash conversion cycle. Key lesson: order book is not cash in bank.
+- Project order value: NOT DISCLOSED. Do not attribute the company's ₹470 crore total order book to this project.
+- Primary source: NSE-filed H1 FY27 investor presentation dated 2 Nov 2026.
+- Risks: delivery/collection confirmation outstanding; cash-flow conversion and receivable collection need subsequent filing checks; valuation and liquidity not assessed.
+- Script: 40-second plain Telugu-English draft; one company, clear counter-risk, Tax Note, clear watchlist-not-buy verdict and topic-linked CTA.
+- Worth-watching score: 10/10 editorial score, not investment rating.
+- Originality claim: no internet-wide exclusivity claimed; angle connects two disclosures from the same primary filing.
+- Tax note: Income Tax Department current public guidance for qualifying listed-equity capital gains cited; verify on actual transaction date.
+- Permanent guidelines: IMPROVEMENT_POINTS.md section 2.11 — original research value, primary-source-first, overlooked angle, evidence chain, counter-thesis, originality scan and 8/10 minimum worth-watching gate.
+- Report: research/2026-12-12-ai-data-centre-original-discovery-rerun-013.md
+- Publication gate: check subsequent filing for delivery completion and cash collection before publishing; December delivery is a company-stated target, not confirmed completion.
+- X/Twitter: NOT VERIFIED. No social trend claim made.
+- Owner approval boundary: Research and script are ready for review. No upload, scheduling or publication performed or authorized.
+- Previous run TSI-2026-12-12-WEEKEND-012 retained as historical.
