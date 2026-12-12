@@ -253,3 +253,56 @@ Trend scores measure attention, not returns. Creator discussions are discovery i
 - [ ] Last frame leaves the viewer with a complete lesson, not just a request for engagement.
 
 **Status:** Active — applies to every future Telugu Smart Investor Reel, Short, carousel and long-form video until the owner explicitly changes it.
+
+
+### 2.10 Plain-language storytelling, tax note, high-retention hook and named-stock verdict — owner instruction (Active, Critical)
+
+**Owner feedback (12 December 2026):** Viewers should understand the video immediately without having to work hard. The audience includes technical and non-technical viewers, businesspeople, educated viewers and small-shop owners. Use words and examples that an ordinary person can understand on the first listen. The opening 3–4 seconds must earn attention; retention must be maintained throughout. Every video must include a relevant tax note. When stocks are featured, name them clearly so the owner can show their names on screen during editing. The final words must give a clear verdict on the featured theme and/or stocks.
+
+**Root cause to prevent:** Overuse of technical jargon, unexplained acronyms, compressed explanations, generic endings and omission of tax implications make viewers feel the content is difficult or incomplete.
+
+**Mandatory plain-language rules**
+1. Write for the least finance/technology-experienced viewer in the audience without talking down to them. A kirana-shop owner should understand the central point on the first listen.
+2. Prefer common Telugu-English words. Replace jargon with a familiar phrase; if a technical term is essential, explain it immediately in one short line.
+3. One sentence = one idea. Avoid long sentences, stacked clauses, multiple acronyms and unexplained numbers.
+4. Explain the mechanism through a familiar real-world example or analogy before naming technical components. For example: “AI data centre ante chala powerful computers unna building. Avi 24 hours run avvalante uninterrupted current kavali.”
+5. Introduce no more than one or two new technical terms in a short video. Explain terms like data centre, transformer, switchgear, IT load and colocation in simple words when used.
+6. Run a “first-listen test”: read the script aloud once. If a person unfamiliar with the topic would need to pause, rewind or ask what a word means, rewrite it.
+7. Use short, conversational Telugu-English, not textbook translation. Keep the meaning accurate while simplifying the words.
+
+**Mandatory opening and retention**
+- First 3–4 seconds: a specific, surprising but verifiable hook. Avoid generic “today we will discuss” openings.
+- By second 5: viewer must know why this matters to their money or the Indian economy.
+- Every 3–5 seconds thereafter, introduce a new fact, visual, question, comparison or consequence. No information dumps.
+- Use curiosity gaps honestly: open a question, then answer it. Do not delay the core answer just to force watch time.
+- Show important numbers and company names as clean on-screen labels. Do not overload the spoken narration with every number.
+
+**Mandatory tax note**
+- Every video must have a clearly labelled “Tax Note” in the script/research/caption plan.
+- Explain the tax consequence that is genuinely relevant to the topic. For listed-equity examples, verify the current rules for the relevant financial year, holding period, STT conditions, exemptions/thresholds, surcharge and cess using the Income Tax Department/Finance Act or other official primary source.
+- If the tax treatment is not material or cannot be reliably established, explicitly say “Tax impact not covered / depends on investor and transaction; verify before investing” rather than inventing a rate.
+- Keep the spoken tax explanation simple; put detailed rates/conditions in an on-screen note or caption when runtime is tight.
+- Tax notes are educational, not individual tax advice. Date-stamp tax rules because they can change.
+
+**Named-stock / theme verdict**
+- When the video discusses individual listed companies, name every featured stock clearly in the script and provide an on-screen stock-name card for editing.
+- Distinguish a direct operator, a direct supplier/order winner, and an indirect ecosystem participant. Do not present all names as equally exposed.
+- Name a stock only after checking a company filing, investor presentation, annual report, exchange disclosure or other credible primary source that establishes a real business connection.
+- Explain in simple words what each company does in the theme. Avoid unsupported claims about revenue contribution, market share or future earnings.
+- End with a direct verdict: what the theme is, which verified companies are examples to research, what is not yet proven, and the key risk. Say “watchlist for further research, not a buy recommendation” when appropriate.
+- Never force a stock list to satisfy the ending. If evidence supports only one or two names, show only those names. If no company passes verification, give a theme-only verdict.
+
+**Mandatory final audit additions**
+- [ ] A first-time viewer can explain the topic after one listen.
+- [ ] No unexplained jargon, acronym or overloaded sentence remains.
+- [ ] First 3–4 seconds contain a specific, credible hook.
+- [ ] A new fact, visual or question refreshes attention every 3–5 seconds.
+- [ ] A relevant Tax Note is included in script and caption/on-screen plan, or explicitly marked not applicable with reason.
+- [ ] Every featured stock name is spoken or clearly shown on screen and backed by primary evidence.
+- [ ] Direct operators, suppliers and indirect participants are labelled accurately.
+- [ ] Final verdict names the theme and verified stock examples, states what is still uncertain and gives the key risk.
+- [ ] The final verdict does not imply a buy recommendation or guaranteed return.
+
+**Verification method:** Apply the first-listen test to the full script; ask a non-technical reader to explain the hook, mechanism and verdict in their own words; check every company name against primary evidence; independently verify the tax note; and complete a 3–5-second retention map.
+
+**Status:** Active — applies to every future Telugu Smart Investor Reel, Short, carousel and long-form video until the owner explicitly changes it.
