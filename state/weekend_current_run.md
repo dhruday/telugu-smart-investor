@@ -1,19 +1,22 @@
 # Current Weekend Track State
 
-- Active run: TSI-2026-12-12-WEEKEND-011
+- Active run: TSI-2026-12-12-WEEKEND-012
 - Date: 12 December 2026
 - Track: WEEKEND_INVESTMENT_OPPORTUNITY_DISCOVERY
-- Status: STAGE_1_DISCOVERY_READY_FOR_OWNER_REVIEW
-- Primary topic: AI boom beyond chips — India's data-centre power and electrical infrastructure value chain
-- Recommendation Score: 92/100
-- Panel Votes: 8/8 simulated specialist perspectives
-- Editorial verdict: Credible long-term theme worth researching; not an automatic buy signal. Validate company-level revenue exposure, order quality, margins, cash flow, valuation and downside risks before naming stocks.
-- Other shortlisted topics: clean-energy manufacturing; small/mid/flexi-cap fund flows; 2027 sector outlook; gold vs silver ETFs; IPO due-diligence; GDP growth vs household inflation; asset allocation.
-- Seven-bucket opportunity map: completed with limitations explicitly recorded in the report.
-- StockEdge High Volume / 52-Week High, Screener.in and Trendlyne: NOT VERIFIED in this run; next-stage validation required.
-- X/Twitter and Money Pars / Day Trader creator scans: NOT VERIFIED; no trend or creator-consensus claims made.
-- Search-interest metrics: NOT VERIFIED; no Google Trends or YouTube search-volume claim made.
-- Report: research/2026-12-12-weekend-topic-discovery-011.md
-- Next stage: after owner selects/approves a topic, verify listed-company exposure and financial quality before writing scripts.
-- Owner approval boundary: No script production, design, export, upload, scheduling or publication has been performed or authorized.
-- Previous run TSI-2026-12-12-WEEKEND-010 retained as historical.
+- Status: STAGE_2_DEEP_RESEARCH_AND_SCRIPTS_READY_FOR_OWNER_REVIEW
+- Approved topic: AI boom beyond chips — India's data-centre power and electrical infrastructure value chain
+- Owner feedback applied: plain-language first-listen standard; mandatory tax note; strong first 3–4 seconds and 3–5 second retention refresh; clear featured stock names; direct final theme/stock verdict.
+- Permanent improvement log: IMPROVEMENT_POINTS.md section 2.10 appended.
+- Verified listed-company examples:
+  - ANANTRAJ — data-centre operator; company presentation reported 21 MW at Manesar + 7 MW at Panchkula operational, with 63 MW FY27-end target and 357 MW FY32 target.
+  - TECHNOE — power engineering company with data-centre projects; Q2 FY27 presentation says Noida Phase 0 500 kW operational/customer onboarded; Andhra Pradesh 2 MW is an MoU/target, not operational.
+  - CGPOWER — company disclosed ~₹900 crore transformer order for a US data-centre project; label it as a US project, not an Indian data-centre order.
+- Company evidence boundary: These are examples to research, not a buy list. Current valuation/attractiveness has not been established.
+- Tax note: Listed-equity STCG 20%; eligible LTCG 12.5% above ₹1.25 lakh aggregate annual threshold, subject to STT/other conditions; surcharge and cess may apply. Official Income Tax Department sources cited in report; recheck at publication.
+- Instagram Reel: 30 seconds.
+- YouTube Short: approximately 56 seconds.
+- Report: research/2026-12-12-ai-data-centre-power-infrastructure-deep-research-012.md
+- Previous Stage 1 report: research/2026-12-12-weekend-topic-discovery-011.md
+- Outstanding before publication: recheck latest company filings and tax rules; complete valuation/financial quality review if making comparative stock claims; mobile legibility check; non-technical first-listen test.
+- No design, export, upload, scheduling or publication has been performed or authorized.
+- Previous run TSI-2026-12-12-WEEKEND-011 retained as history.
