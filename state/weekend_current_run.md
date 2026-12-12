@@ -1,22 +1,23 @@
 # Current Weekend Track State
 
-- Active run: TSI-2026-12-12-WEEKEND-013
+- Active run: TSI-2026-12-12-WEEKEND-014
 - Date: 12 December 2026
 - Track: WEEKEND_INVESTMENT_OPPORTUNITY_DISCOVERY
-- Status: STAGE_2_ORIGINAL_PRIMARY_SOURCE_DISCOVERY_READY_FOR_OWNER_REVIEW
-- Topic: The disclosed supplier behind Vertiv Energy — Reliance Jio AI Factory, Jamnagar, and the cash-flow warning in the same company filing.
-- Featured company: Parth Electricals & Engineering Ltd. (NSE: PARTH), one-company case study.
-- Differentiated insight: Company-filed presentation identifies the project and a December 2026 delivery target; same presentation reports H1 FY27 operating cash flow of -₹6.45 crore and a 92-day cash conversion cycle. Key lesson: order book is not cash in bank.
-- Project order value: NOT DISCLOSED. Do not attribute the company's ₹470 crore total order book to this project.
-- Primary source: NSE-filed H1 FY27 investor presentation dated 2 Nov 2026.
-- Risks: delivery/collection confirmation outstanding; cash-flow conversion and receivable collection need subsequent filing checks; valuation and liquidity not assessed.
-- Script: 40-second plain Telugu-English draft; one company, clear counter-risk, Tax Note, clear watchlist-not-buy verdict and topic-linked CTA.
-- Worth-watching score: 10/10 editorial score, not investment rating.
-- Originality claim: no internet-wide exclusivity claimed; angle connects two disclosures from the same primary filing.
-- Tax note: Income Tax Department current public guidance for qualifying listed-equity capital gains cited; verify on actual transaction date.
-- Permanent guidelines: IMPROVEMENT_POINTS.md section 2.11 — original research value, primary-source-first, overlooked angle, evidence chain, counter-thesis, originality scan and 8/10 minimum worth-watching gate.
-- Report: research/2026-12-12-ai-data-centre-original-discovery-rerun-013.md
-- Publication gate: check subsequent filing for delivery completion and cash collection before publishing; December delivery is a company-stated target, not confirmed completion.
-- X/Twitter: NOT VERIFIED. No social trend claim made.
-- Owner approval boundary: Research and script are ready for review. No upload, scheduling or publication performed or authorized.
-- Previous run TSI-2026-12-12-WEEKEND-012 retained as historical.
+- Status: STAGE_1_FRESH_TOPIC_SHORTLIST_READY_FOR_OWNER_SELECTION
+- Owner instruction: Research and present options only; owner will select the topic. Do not choose or script before selection.
+- Shortlist report: research/2026-12-12-weekend-fresh-topic-discovery-014.md
+- Candidate 1: Gold + silver ETF flows vs equity mutual-fund flows — 94/100, 8/8 simulated panel votes, worth-watching 9.5/10.
+- Candidate 2: PARTH / Reliance Jio AI Factory project + negative operating cash flow / 92-day cash conversion — 93/100, 8/8 simulated panel votes, worth-watching 10/10. ₹45.4 crore order detail is secondary-source lead and must be verified in primary filing before use.
+- Candidate 3: Data-centre growth bottleneck — grid, water and location readiness — 91/100, 7/8 votes, worth-watching 9/10.
+- Candidate 4: Equity mutual-fund inflow slowdown vs category/SIP behaviour — 88/100, 7/8 votes, worth-watching 9/10.
+- Candidate 5: GDP growth vs household purchasing power — 86/100, 7/8 votes, worth-watching 8.5/10.
+- Candidate 6: IPO due-diligence explainer — 82/100, 6/8 votes, worth-watching 8/10; live issue status not verified.
+- Seven-bucket coverage: documented in report; multiple mandatory screens remain Limited/unverified.
+- StockEdge High Volume / 52-Week High, Screener.in and Trendlyne: NOT VERIFIED in this run.
+- X/Twitter scan: NOT VERIFIED; no social-trend claims.
+- Money Pars / Day Trader creator scan: NOT VERIFIED.
+- Google Trends / YouTube search-volume: NOT VERIFIED.
+- Tax note: topic-specific tax routing included; rates must be checked after topic selection.
+- Permanent improvement standard 2.11 applies: original primary-source insight, evidence chain, counter-risk, originality scan and minimum 8/10 worth-watching gate.
+- Owner selection pending. No script, graphic, upload, scheduling or publication is authorized.
+- Previous run TSI-2026-12-12-WEEKEND-013 retained as historical.
