@@ -131,7 +131,7 @@ This is general education, not individual tax advice. Tax law and interpretation
 | 04–09 | “AI data centre ante powerful computers unna pedda building. Avi 24 hours run avvali.” | Simple building full of servers; clock runs all day |
 | 09–14 | “Current aagithe services aagipothayi. Anduke transformers, power control equipment, backup systems chaala important.” | Grid → transformer → switchgear → backup battery, with simple labels |
 | 14–20 | “India lo data-centre power capacity 2020 lo 375 MW. August 2026 ki 1.57 GW ayyindi.” | Two clear bars: 375 MW → 1.57 GW; source label: PIB |
-| 20–26 | “Ee supply chain lo Hitachi Energy India, ABB India, Quality Power lanti listed companies ni research cheyyachu.” | Separate company-name visual appears; labels show their verified connection. No prices or buy arrows |
+| 20–26 | “Ee supply chain lo konni Indian listed companies kuda unnayi. Names screen meeda chudandi.” | Separate company-name visual appears; labels show their verified connection. No prices or buy arrows |
 | 26–32 | “Kaani theme bagundi ani stock automatic ga manchidi avvadu. Orders, profits, debt, price anni check cheyyali.” | Green opportunity icon, then valuation/risk checklist |
 | 32–36 | “Shares sell chesinappudu tax rules kuda apply avuthayi. Details caption lo.” | Tax Note card; small “rules as of 12 Dec 2026” |
 | 36–40 | “Final verdict: AI power infrastructure watchlist lo pettandi—blind ga buy cheyyakandi. Save cheskondi; current bill matram save avvakapovachu!” | Final verdict + Save animation synced to “Save cheskondi”; light electricity-bill joke |
@@ -156,7 +156,7 @@ This is general education, not individual tax advice. Tax law and interpretation
 - No more than two new technical ideas are introduced in one spoken segment.
 - Every 3–5 seconds a new fact, image or consequence appears.
 - The government capacity number is dated and sourced.
-- Company names are placed in a separate visual rather than crammed into narration.
+- Company names are placed in a separate visual rather than crammed into narration; the voiceover does not read out the list.
 - Risks and tax note are included.
 - Final verdict is explicit: watchlist the theme, do not blindly buy.
 - CTA is topic-linked and the Save animation is synchronized.
