@@ -82,6 +82,46 @@ Show:
 
 The index orders discovery attention only. Eligibility, evidence, investment quality, risk review and owner approval remain decisive. High popularity cannot rescue a weak thesis. Mark unavailable components N/A and explain confidence; never silently score missing data as zero.
 
+
+### 2.7 Weekend personal-finance education series — owner instruction (Active)
+
+**Owner clarification (12 December 2026):** Saturday and Sunday content should be a separate editorial track from the weekday investment-opportunity discovery engine. Weekend topics may cover practical personal finance, investing calculations, SIP growth, home loans and other useful money decisions. The creator expects the researcher to proactively discover and propose useful topics, not restrict weekends to stock or sector news.
+
+**Editorial split**
+- Weekdays: retain the existing investment-opportunity workflow and seven-bucket scan (equities, mutual funds, emerging sectors, long-term themes, macro, IPOs and global-to-India developments).
+- Weekends: run a separate **Personal Finance & Money Maths** discovery. Do not force a stock, sector, market-news or investment-opportunity angle into a weekend topic.
+- Weekend topics can include mutual-fund/SIP education, long-horizon compounding (including 20- and 30-year illustrations), step-up SIPs, inflation-adjusted corpus, retirement and FIRE planning, SWP/drawdown, goal planning, emergency funds, home-loan EMI/amortisation/prepayment versus investing, rent-versus-buy, car/personal loans, credit-card interest and repayment, salary/in-hand calculations, tax-regime comparisons, EPF/VPF/PPF/NPS, insurance basics, education-cost planning, FD/RD and household budgeting.
+- These are topic families, not a mandatory checklist. Find the most useful, timely and explainable subject for that weekend; do not repeat the same calculator story without a new insight.
+
+**Required format for a weekend discovery**
+1. Generate a shortlist of practical questions an Indian household or salaried person genuinely asks.
+2. Prefer topics that can be demonstrated with a transparent calculation, comparison, scenario table or simple visual.
+3. For every calculation, show inputs and assumptions (amount, frequency, tenure, rate, compounding convention, inflation, tax and fees where relevant), formula/method, outputs and at least one sensitivity scenario.
+4. Separate nominal future value from today's purchasing power. Explain that SIP/mutual-fund returns are market-linked and assumed rates are not guaranteed; never present a calculator projection as a promise.
+5. For loan comparisons, model the amortisation schedule and total interest, distinguish guaranteed interest saved from uncertain investment returns, include tax and liquidity where relevant, and compare like-for-like cash outflows.
+6. Use credible India-specific primary sources for current tax rules, RBI/bank loan terms, EPFO/PPF/NPS rules, AMFI/mutual-fund disclosures and insurance regulation. Date-stamp rules and rates; do not assume an old tax rule or rate remains current.
+7. Give a clear educational takeaway, limitations and the variables that change the answer. Avoid personalised buy/sell, borrow/repay or product recommendations without sufficient user context.
+8. A weekend post may be a 30-second Reel, 30–60-second Short, carousel/status explainer or a longer tutorial (up to 8 minutes), but propose exact format(s) and stop for owner approval before research/scripts or production beyond the approved stage.
+
+**Potential recurring weekend formats**
+- “30 Years Later”: SIP/step-up SIP and inflation-adjusted corpus scenarios.
+- “Money Maths”: EMI, loan amortisation, prepayment, credit-card interest and compounding explained visually.
+- “Which Option Costs More?”: fair, like-for-like comparisons such as prepay loan vs invest surplus, rent vs buy or old vs new tax regime.
+- “One Calculator, One Lesson”: explain one useful calculator, its assumptions and common traps.
+- “Family Goal Planner”: education, retirement, emergency reserve and insurance-gap calculations.
+
+**Research and quality safeguards**
+- Never use one assumed return (for example, 12%) as a forecast. Show conservative/base/optimistic scenarios and clearly label them as illustrations.
+- For a 30-year SIP, show total contributions, projected corpus, estimated gains and inflation-adjusted purchasing power; explain that actual sequence of returns and investor behaviour can change outcomes.
+- Do not compare a guaranteed loan-rate saving directly with an uncertain equity return without explaining risk, tax, time horizon and liquidity.
+- Check arithmetic independently, preferably with a second calculation method. Include the exact formula or calculation logic in the research artifact.
+- Cite official or authoritative sources for current facts. Secondary articles can inspire questions but should not be the sole authority for rules or calculations.
+- Avoid sensational hooks such as “₹500 makes you a crorepati” unless the assumptions and realistic range are immediately disclosed.
+
+**Verification:** Each weekend run must be labelled WEEKEND_PERSONAL_FINANCE, remain separate from weekday run IDs and seven-bucket investment-opportunity ranking, record the calculation assumptions and sources, and stop at the appropriate owner approval gate.
+
+**Status:** Active — applies to Saturday/Sunday discovery unless the owner explicitly changes it.
+
 ## 3. Mandatory script audit
 Before script approval:
 - [ ] Strong accurate hook in first 1–3 seconds; relevance clear within 5 seconds.
