@@ -222,3 +222,34 @@ _No owner video-review feedback has been logged yet._
 Trend scores measure attention, not returns. Creator discussions are discovery inputs, not authoritative evidence. Independently verify claims with primary sources where possible. Date-stamp data, separate fact from interpretation and estimate, disclose missing information, preserve downside risks and thesis invalidation. Never name a stock solely because another creator mentioned it.
 
 **Owner approval remains mandatory.** This file does not authorize topic approval, investment execution, publication or distribution.
+
+
+### 2.9 Clear learning, decisive conditional verdict and entertaining CTA — owner instruction (Active, Critical)
+
+**Owner feedback (12 December 2026):** A video must not end with a comparison that leaves viewers wondering what they should learn or which option is better. The channel is an exclusive investment and money-education channel: every video must deliver a clear lesson, plain-language conclusion and memorable final wording. The conversation must be engaging, interesting and entertaining, and the like/share CTA must be integrated into the script with a funny, topic-linked finish.
+
+**Mandatory ending structure for every video**
+1. **Answer the question directly.** State which option wins under the exact base-case assumptions, or state clearly that the evidence is insufficient to name a winner. Never hide behind “it depends” without explaining precisely what it depends on.
+2. **Give a conditional decision rule.** Explain who is better served by option A, who by option B, and the key measurable conditions that flip the result. Use the model's actual figures/thresholds where available. Do not turn an illustrative model into a universal or personalized recommendation.
+3. **State the learning in one memorable sentence.** The viewer should be able to repeat the core insight after the video. Example: “ఇల్లు కొనడం vs rent అనేది EMI vs rent కాదు; upfront money, monthly cash flow, appreciation, investment return, and holding period మధ్య comparison.”
+4. **Make the final 3–6 seconds useful and entertaining.** Connect the like/share/follow CTA to the topic's insight; avoid generic “like, share, subscribe” endings. Use a light, relevant joke or wordplay, never a distracting or insulting joke. The spoken CTA and on-screen Like/Share animation must appear together and be specified in the script/timing plan.
+5. **End on a complete thought.** No abrupt cutoff, vague teaser, generic “calculation matters,” or CTA that replaces the educational conclusion. The verdict and lesson must come before or be naturally combined with the funny CTA.
+
+**For comparisons and calculator-led videos**
+- Display a clear base-case winner with the exact assumptions and outcome difference.
+- Immediately show at least one scenario where the result changes, if it does. State the variable and the direction of the flip.
+- Separate the mathematical winner from non-financial preferences such as stability, control, family needs and mobility.
+- If no robust winner exists, say “no universal winner” but still provide a usable decision rule and identify the break-even variable(s).
+- Never create false certainty merely to sound decisive. Precision is more important than declaring a universal winner.
+
+**Mandatory script audit additions**
+- [ ] The final verdict directly answers the title/question.
+- [ ] The base-case winner and amount of advantage are spoken or clearly displayed.
+- [ ] The condition that flips the result is explained in simple language.
+- [ ] One explicit, memorable learning sentence is included.
+- [ ] Like/share/follow CTA is naturally linked to the topic and spoken in the video.
+- [ ] The final CTA has a light, topic-related funny line.
+- [ ] On-screen Like/Share animation is synchronized with the spoken CTA.
+- [ ] Last frame leaves the viewer with a complete lesson, not just a request for engagement.
+
+**Status:** Active — applies to every future Telugu Smart Investor Reel, Short, carousel and long-form video until the owner explicitly changes it.
