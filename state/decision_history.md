@@ -150,3 +150,18 @@ All approval records are stored in state/approval_log.md. No approval is inferre
 - This explicitly adds Instagram Reel (exactly 30 seconds) to the previously approved YouTube Short (30–60 seconds).
 - Stage 2 Instagram Reel script and timing/retention plan added to `research/2026-12-11-cumi-sic-stage-2.md`.
 - No Stage 3 production, recording, packaging, publishing, scheduling or distribution permission is implied.
+
+
+## Run 007 — fresh seven-bucket discovery
+- Date: 12 December 2026; research cutoff 7:02 AM IST; market closed for Saturday.
+- Completed all seven required opportunity buckets before selecting a topic; 12 evidence-backed leads recorded without padding.
+- Primary Stage 1 proposal: India's transmission and grid-integration buildout as renewable capacity scales, distinct from the previously covered NLC BESS award in Run 001.
+- Evidence: IEA India Renewable Energy Market Report 2026 reports renewable capacity above 300 GW in Q4 2026 and identifies transmission, storage, forecasting and system flexibility as requirements; Business Standard 9 Dec 2026 reports 5–6% annual power-demand growth and cites CEA's ₹7.9 trillion transmission investment estimate.
+- Investment Opportunity Score: 74.75/100; simulated panel vote 6 Support, 1 Oppose, 1 Abstain. Score is for the sector-level thesis, not a listed-stock recommendation.
+- Optional long-form editorial score: 8.0/10; proposed runtime 7:20–7:50.
+- Attention score and Discovery Priority Index: N/A/not calculated because auditable Google Trends and YouTube search-interest metrics were unavailable.
+- Platform limits: Screener public user-created Sep 2026 financial screen accessible; StockEdge authenticated High Volume and 52-Week High scans NOT VERIFIED; Trendlyne page retrieval failed and search-indexed 52-week-high screen was stale as of 7 Dec 2026.
+- November MF flow divergence retained as a duplicate/follow-up, not selected, because similar topic already appears in Runs 001 and 006. BESS, CUMI–Infineon, MTAR, crude oil, CBG and Patel Engineering prior-run topics were not repeated.
+- Owner topic/format decision: pending. No Stage 2 research or scripts authorized.
+- Full artifacts: research/2026-12-12-daily-discovery-007.md and research/2026-12-12-platform-scan-007.md.
+- Run 006 CUMI–Infineon remains preserved and paused at Stage 2 owner review; not cancelled or rejected.
