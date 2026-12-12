@@ -83,6 +83,28 @@ Show:
 The index orders discovery attention only. Eligibility, evidence, investment quality, risk review and owner approval remain decisive. High popularity cannot rescue a weak thesis. Mark unavailable components N/A and explain confidence; never silently score missing data as zero.
 
 
+### 2.8 Weekend expert-panel voting, score and social-listening requirements — owner instruction (Active, Critical)
+
+**Owner feedback (12 December 2026):** Weekend research must also use a panel of seven or eight specialist agents. Each panel member must assess the shortlisted topics and cast an explicit vote. Every research report must show a recommendation score and panel vote count in two separate columns so the owner can compare evidence quality and panel consensus quickly. Weekend research must also inspect public X/Twitter discussion for relevant, on-scope buzz.
+
+**Mandatory weekend panel**
+- Use eight distinct analytical roles (or seven if one role is genuinely not applicable): (1) Indian household financial planner, (2) mutual-fund/SIP and long-term investing specialist, (3) home-loan/credit and amortisation specialist, (4) real-estate/rent-vs-buy analyst, (5) tax and regulatory researcher, (6) behavioural-finance/consumer educator, (7) data/calculation and evidence auditor, and (8) Telugu Smart Investor content/retention and audience strategist.
+- Each agent must independently evaluate every serious candidate against the same rubric before the panel vote. Do not have one agent impersonate consensus or count multiple versions of the same view as separate votes.
+- Record each agent's role, score, vote (yes/no/abstain), concise rationale, key objection and evidence gap. Votes are simulated analytical perspectives, not real people or external expert endorsements; disclose this clearly.
+- Show a candidate-level **Recommendation Score (/100)** and a separate **Panel Votes (yes/total eligible)** column in the main shortlist table. These are the two required visible columns. Also include a concise vote breakdown and dissent. Do not combine the score and vote count into one metric.
+- Score using a disclosed rubric: practical household relevance (20), evidence quality/currentness (20), calculation/comparison potential (20), timeliness/why-now (15), distinctiveness and audience learning (15), risk/accuracy/manageability (10). Total 100. Score is editorial recommendation quality, not an investment return forecast.
+- A high score does not override panel dissent, missing evidence or owner approval. Explain why a topic with a lower score may still be chosen. No topic proceeds without the owner's explicit approval of its exact subject and format.
+
+**Mandatory X/Twitter social-listening scan**
+- Search public X/Twitter posts for current discussion relevant to Indian household finance and the candidate topics. Record exact queries, scan date/time, visible post URLs, post dates, authors/handles when verifiable, engagement signals visible (likes/reposts/replies/views), recurring questions, sentiment and what is genuinely new.
+- Separate organic audience questions from creator promotion, sponsored content, spam, recycled claims and unverified financial advice. Independently fact-check claims. X buzz measures attention, not correctness or financial merit.
+- If X results are inaccessible, not indexed, login-gated or insufficiently verifiable, explicitly mark **X/Twitter: NOT VERIFIED / limited access**. Do not invent posts, engagement figures or a claim that a topic is trending. Use Reddit or other public communities only as separately labelled supplementary signals, never as a substitute for X.
+- Include a short “Social pulse” subsection in every weekend report with evidence, limitations and audience questions.
+
+**Report-table requirement:** The candidate shortlist must include at least these columns: Rank, Topic, Recommendation Score (/100), Panel Votes (yes/eligible), Why now / audience relevance, evidence status. Show all eight panel votes in a separate panel table.
+
+**Status:** Active — mandatory for every Saturday/Sunday WEEKEND_PERSONAL_FINANCE discovery run until the owner explicitly changes it.
+
 ### 2.7 Weekend personal-finance education series — owner instruction (Active)
 
 **Owner clarification (12 December 2026):** Saturday and Sunday content should be a separate editorial track from the weekday investment-opportunity discovery engine. Weekend topics may cover practical personal finance, investing calculations, SIP growth, home loans and other useful money decisions. The creator expects the researcher to proactively discover and propose useful topics, not restrict weekends to stock or sector news.
