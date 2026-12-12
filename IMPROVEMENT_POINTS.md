@@ -359,3 +359,53 @@ Trend scores measure attention, not returns. Creator discussions are discovery i
 **Verification method:** Apply the first-listen test to the full script; ask a non-technical reader to explain the hook, mechanism and verdict in their own words; check every company name against primary evidence; independently verify the tax note; and complete a 3–5-second retention map.
 
 **Status:** Active — applies to every future Telugu Smart Investor Reel, Short, carousel and long-form video until the owner explicitly changes it.
+
+
+### 2.11 Original research value, primary-source discoveries and audience-worthy exclusivity — owner instruction (Active, Critical)
+
+**Owner feedback (12 December 2026):** A Reel must offer a real reason to watch. Repeating information already common across websites, news headlines or other creators is not enough. The audience should receive a useful, specific insight that feels newly discovered, independently checked and worth saving or sharing. The owner expects first-hand research from primary documents and meaningful analysis—not a generic list of familiar stocks.
+
+**Root cause to prevent:** Topic selection based only on a popular theme, and scripts that simply repeat familiar company names or market narratives, create little incremental value for viewers.
+
+**Mandatory original-value workflow**
+1. **Find the overlooked question:** Before writing, identify what most coverage is missing. Examples: a disclosed customer/project hidden in an exchange-filed investor deck; an order's exact delivery milestone; the difference between order book and cash received; a capacity bottleneck; a segment-level mix change; a mismatch between management claims and cash flow; or a surprising risk that changes the investment interpretation.
+2. **Primary-source-first research:** Start with NSE/BSE filings, company investor presentations, annual reports, earnings calls/transcripts, government documents, regulatory orders, tender documents and official datasets. Use news and creator videos as discovery leads only. Link every important claim to the original source and record the page/slide/date.
+3. **Create an evidence chain:** Show the chain from the real-world development → customer/project or policy → exact product/service needed → named listed company → disclosed proof of exposure → financial impact (only if quantifiable) → risk or counter-evidence. If one link is missing, state it.
+4. **Find the non-obvious angle:** Look for the second-order effect, hidden supplier, less-discussed beneficiary, project-specific milestone, unit economics, cash conversion, working-capital burden, capacity constraint, valuation mismatch or downside. A generic sector forecast or list of obvious companies is not a differentiated story.
+5. **Quantify the insight:** Where possible, calculate a simple comparison, percentage, timeline, unit economics, order-book share, cash conversion or scenario from disclosed figures. Show inputs and formula. Do not reverse-engineer undisclosed revenue or invent customer-level contribution.
+6. **Add the counter-thesis:** For every positive discovery, look for evidence that could weaken it—delays, concentration, margins, cash flow, receivables, debt, dilution, capex, valuation, regulation or execution. A story becomes more valuable when it shows both the opportunity and what the market may be overlooking.
+7. **Originality check:** Search the exact insight, project/customer, company disclosure and key phrase across web search, news, public social posts and the channel's own content history. Record whether the exact angle appears widely, appears only in scattered specialist sources, or could not be found. Do not claim “nobody on the internet has covered this” unless a defensible comprehensive search could establish it—which is rarely possible. Prefer wording such as “an overlooked detail from the company's exchange filing” or “a finding we independently connected from primary disclosures.”
+8. **Audience-value test:** Before approval, answer: What will a viewer know after 40 seconds that they did not know before? Can they repeat the insight in one sentence? Does it change how they assess a theme/company? Would they save/share it? If the answer is weak, reject the angle and research further.
+9. **Do not confuse novelty with usefulness:** A rare fact is not automatically useful. It must change understanding, improve due diligence or reveal a practical decision variable. Avoid obscure trivia, unverified leaks, private information, rumours or sensational claims.
+10. **Do not force stock names:** One genuinely evidenced company and one important hidden risk are better than ten familiar names. Name only companies with a material, primary-source-backed link. If the best finding is a theme or process rather than a stock, make that the content.
+11. **No false exclusivity:** Never claim proprietary access, inside information, confidential knowledge, or that no one else has published a fact. Use public information, add original synthesis and transparent calculations, and state the evidence date.
+12. **Keep audience language simple:** The exclusive insight must still pass the first-listen test in section 2.10. Explain the finding in ordinary Telugu-English; show technical detail and company names in clean on-screen cards when speech time is limited.
+
+**Mandatory “worth watching” gate — score each proposed Reel / Short out of 10**
+- Originality of angle / overlooked evidence: 0–2
+- Primary-source strength and traceability: 0–2
+- Practical investor usefulness: 0–2
+- Quantified insight or meaningful comparison: 0–2
+- Clear counter-risk / decision impact: 0–2
+
+A topic needs at least **8/10** to proceed to script production. If it scores below 8, do not pad it with generic facts or more stock names; return to research and find a stronger angle. A score is an editorial gate, not an investment rating.
+
+**Mandatory research report additions**
+- “What most coverage misses” / differentiated angle.
+- Primary-source evidence ledger with exact dates and pages/slides.
+- The calculation or inference that creates incremental value.
+- Counter-evidence and the key risk.
+- Originality scan: what exact searches were run, what similar coverage was found, and what cannot be claimed.
+- One-sentence viewer takeaway.
+- “Worth watching” score /10 with rationale.
+
+**Mandatory script audit additions**
+- [ ] The video contains at least one non-obvious, verifiable insight—not just generic theme context.
+- [ ] The insight is traced to a primary document or official source.
+- [ ] The audience can explain why this detail matters to an investor.
+- [ ] At least one counter-risk or overlooked weakness is shown.
+- [ ] No unsupported claim of exclusivity or “nobody has covered this” is made.
+- [ ] The content passes the worth-watching score threshold of 8/10.
+- [ ] If the topic cannot pass, script production is paused and research continues.
+
+**Status:** Active — applies to every Telugu Smart Investor research report, Reel, Short, carousel and long-form video until the owner explicitly changes it.
