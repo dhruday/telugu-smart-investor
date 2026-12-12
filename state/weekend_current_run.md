@@ -1,23 +1,20 @@
 # Current Weekend Track State
 
-- Active run: TSI-2026-12-12-WEEKEND-014
+- Active run: TSI-2026-12-12-WEEKEND-015
 - Date: 12 December 2026
 - Track: WEEKEND_INVESTMENT_OPPORTUNITY_DISCOVERY
-- Status: STAGE_1_FRESH_TOPIC_SHORTLIST_READY_FOR_OWNER_SELECTION
-- Owner instruction: Research and present options only; owner will select the topic. Do not choose or script before selection.
-- Shortlist report: research/2026-12-12-weekend-fresh-topic-discovery-014.md
-- Candidate 1: Gold + silver ETF flows vs equity mutual-fund flows — 94/100, 8/8 simulated panel votes, worth-watching 9.5/10.
-- Candidate 2: PARTH / Reliance Jio AI Factory project + negative operating cash flow / 92-day cash conversion — 93/100, 8/8 simulated panel votes, worth-watching 10/10. ₹45.4 crore order detail is secondary-source lead and must be verified in primary filing before use.
-- Candidate 3: Data-centre growth bottleneck — grid, water and location readiness — 91/100, 7/8 votes, worth-watching 9/10.
-- Candidate 4: Equity mutual-fund inflow slowdown vs category/SIP behaviour — 88/100, 7/8 votes, worth-watching 9/10.
-- Candidate 5: GDP growth vs household purchasing power — 86/100, 7/8 votes, worth-watching 8.5/10.
-- Candidate 6: IPO due-diligence explainer — 82/100, 6/8 votes, worth-watching 8/10; live issue status not verified.
-- Seven-bucket coverage: documented in report; multiple mandatory screens remain Limited/unverified.
-- StockEdge High Volume / 52-Week High, Screener.in and Trendlyne: NOT VERIFIED in this run.
-- X/Twitter scan: NOT VERIFIED; no social-trend claims.
-- Money Pars / Day Trader creator scan: NOT VERIFIED.
-- Google Trends / YouTube search-volume: NOT VERIFIED.
-- Tax note: topic-specific tax routing included; rates must be checked after topic selection.
-- Permanent improvement standard 2.11 applies: original primary-source insight, evidence chain, counter-risk, originality scan and minimum 8/10 worth-watching gate.
-- Owner selection pending. No script, graphic, upload, scheduling or publication is authorized.
-- Previous run TSI-2026-12-12-WEEKEND-013 retained as historical.
+- Status: STAGE_2_DEEP_RESEARCH_AND_SCRIPT_DRAFT_READY_FOR_OWNER_REVIEW
+- Owner-selected topic: November 2026 gold/silver ETF flows vs equity mutual-fund flows.
+- Core editorial angle: Equity net inflows fell 79%, but SIP contributions barely changed month-on-month and were higher year-on-year; new SIP registrations were lower than discontinued/tenure-completed counts. Gold and silver ETF net flows were 2.65x open-ended equity scheme net flows. Do not claim direct investor switching.
+- Primary data: AMFI November 2026 monthly report and AMFI official SIP dashboard.
+- Key numbers: gold ETF +₹9,076.77 cr; silver ETF +₹9,278.28 cr; combined +₹18,355.05 cr; open-ended equity schemes +₹6,929.26 cr; SIP contribution ₹31,965 cr (vs ₹32,160 cr October; ₹29,445 cr Nov 2025); new SIP registrations 49.62 lakh; discontinued/tenure completed 50.87 lakh.
+- Worth-watching score: 10/10 editorial score, not investment rating.
+- Tax note: gold/silver ETF listed units generally slab-rate STCG at <=12 months; 12.5% LTCG after >12 months; equity ₹1.25L exemption does not apply. Recheck scheme SID and law at publication.
+- Script: 40-second plain Telugu-English draft with hook, SIP nuance, category-flow comparison, no unsupported investor-transfer claim, clear verdict and CTA.
+- Separate visual: editor graphic brief prepared; actual image generation not performed.
+- Research report: research/2026-12-12-november-mutual-fund-flow-deep-dive-015.md
+- Originality: 2.65x headline is already reported widely; differentiation is gross/net-flow explanation + SIP contribution/account divergence + warning against causal inference.
+- Publication gate: recheck December AMFI data before trend claims; verify tax treatment on publication date.
+- X/Twitter: NOT VERIFIED; no social-trend claim made.
+- Owner approval boundary: No upload, scheduling or publication performed or authorized.
+- Previous run TSI-2026-12-12-WEEKEND-014 retained as historical.
